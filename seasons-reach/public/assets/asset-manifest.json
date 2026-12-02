@@ -1,0 +1,1523 @@
+{
+  "schema_version": 1,
+  "art_direction_brief": "docs/ART-DIRECTION.md",
+  "assets": [
+    {
+      "id": "seoyeon-neutral",
+      "role": "seoyeon 표정 neutral",
+      "path": "public/assets/characters/seoyeon/neutral.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "seoyeon-happy",
+      "role": "seoyeon 표정 happy",
+      "path": "public/assets/characters/seoyeon/happy.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "seoyeon-shy",
+      "role": "seoyeon 표정 shy",
+      "path": "public/assets/characters/seoyeon/shy.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "seoyeon-surprised",
+      "role": "seoyeon 표정 surprised",
+      "path": "public/assets/characters/seoyeon/surprised.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "seoyeon-worried",
+      "role": "seoyeon 표정 worried",
+      "path": "public/assets/characters/seoyeon/worried.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "seoyeon-sad",
+      "role": "seoyeon 표정 sad",
+      "path": "public/assets/characters/seoyeon/sad.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "seoyeon-angry",
+      "role": "seoyeon 표정 angry",
+      "path": "public/assets/characters/seoyeon/angry.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "seoyeon-affectionate",
+      "role": "seoyeon 표정 affectionate",
+      "path": "public/assets/characters/seoyeon/affectionate.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "jiwoo-neutral",
+      "role": "jiwoo 표정 neutral",
+      "path": "public/assets/characters/jiwoo/neutral.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "jiwoo-happy",
+      "role": "jiwoo 표정 happy",
+      "path": "public/assets/characters/jiwoo/happy.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "jiwoo-shy",
+      "role": "jiwoo 표정 shy",
+      "path": "public/assets/characters/jiwoo/shy.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "jiwoo-surprised",
+      "role": "jiwoo 표정 surprised",
+      "path": "public/assets/characters/jiwoo/surprised.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "jiwoo-worried",
+      "role": "jiwoo 표정 worried",
+      "path": "public/assets/characters/jiwoo/worried.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "jiwoo-sad",
+      "role": "jiwoo 표정 sad",
+      "path": "public/assets/characters/jiwoo/sad.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "jiwoo-angry",
+      "role": "jiwoo 표정 angry",
+      "path": "public/assets/characters/jiwoo/angry.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "jiwoo-affectionate",
+      "role": "jiwoo 표정 affectionate",
+      "path": "public/assets/characters/jiwoo/affectionate.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "harin-neutral",
+      "role": "harin 표정 neutral",
+      "path": "public/assets/characters/harin/neutral.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "harin-happy",
+      "role": "harin 표정 happy",
+      "path": "public/assets/characters/harin/happy.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "harin-shy",
+      "role": "harin 표정 shy",
+      "path": "public/assets/characters/harin/shy.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "harin-surprised",
+      "role": "harin 표정 surprised",
+      "path": "public/assets/characters/harin/surprised.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "harin-worried",
+      "role": "harin 표정 worried",
+      "path": "public/assets/characters/harin/worried.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "harin-sad",
+      "role": "harin 표정 sad",
+      "path": "public/assets/characters/harin/sad.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "harin-angry",
+      "role": "harin 표정 angry",
+      "path": "public/assets/characters/harin/angry.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "harin-affectionate",
+      "role": "harin 표정 affectionate",
+      "path": "public/assets/characters/harin/affectionate.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "doyoon-neutral",
+      "role": "doyoon 표정 neutral",
+      "path": "public/assets/characters/doyoon/neutral.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "doyoon-happy",
+      "role": "doyoon 표정 happy",
+      "path": "public/assets/characters/doyoon/happy.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "doyoon-shy",
+      "role": "doyoon 표정 shy",
+      "path": "public/assets/characters/doyoon/shy.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "doyoon-surprised",
+      "role": "doyoon 표정 surprised",
+      "path": "public/assets/characters/doyoon/surprised.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "doyoon-worried",
+      "role": "doyoon 표정 worried",
+      "path": "public/assets/characters/doyoon/worried.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "doyoon-sad",
+      "role": "doyoon 표정 sad",
+      "path": "public/assets/characters/doyoon/sad.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "doyoon-angry",
+      "role": "doyoon 표정 angry",
+      "path": "public/assets/characters/doyoon/angry.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "doyoon-affectionate",
+      "role": "doyoon 표정 affectionate",
+      "path": "public/assets/characters/doyoon/affectionate.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "600x900",
+        "alpha": true,
+        "anchor": "bottom-center",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "silhouette",
+        "proportions",
+        "facing",
+        "light-direction"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/character.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "bg-bookstore_evening",
+      "role": "배경 bookstore_evening",
+      "path": "public/assets/backgrounds/bookstore_evening.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "1600x900",
+        "alpha": false,
+        "anchor": "full-frame",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "light-direction",
+        "horizon"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/backgrounds.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "bg-bookstore_night",
+      "role": "배경 bookstore_night",
+      "path": "public/assets/backgrounds/bookstore_night.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "1600x900",
+        "alpha": false,
+        "anchor": "full-frame",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "light-direction",
+        "horizon"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/backgrounds.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "bg-bookstore_reading",
+      "role": "배경 bookstore_reading",
+      "path": "public/assets/backgrounds/bookstore_reading.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "1600x900",
+        "alpha": false,
+        "anchor": "full-frame",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "light-direction",
+        "horizon"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/backgrounds.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "bg-bookstore_counter",
+      "role": "배경 bookstore_counter",
+      "path": "public/assets/backgrounds/bookstore_counter.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "1600x900",
+        "alpha": false,
+        "anchor": "full-frame",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "light-direction",
+        "horizon"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/backgrounds.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "bg-street_rain",
+      "role": "배경 street_rain",
+      "path": "public/assets/backgrounds/street_rain.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "1600x900",
+        "alpha": false,
+        "anchor": "full-frame",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "light-direction",
+        "horizon"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/backgrounds.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "bg-street_night",
+      "role": "배경 street_night",
+      "path": "public/assets/backgrounds/street_night.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "1600x900",
+        "alpha": false,
+        "anchor": "full-frame",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "light-direction",
+        "horizon"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/backgrounds.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "bg-home_evening",
+      "role": "배경 home_evening",
+      "path": "public/assets/backgrounds/home_evening.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "1600x900",
+        "alpha": false,
+        "anchor": "full-frame",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "light-direction",
+        "horizon"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/backgrounds.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "bg-cafe",
+      "role": "배경 cafe",
+      "path": "public/assets/backgrounds/cafe.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "1600x900",
+        "alpha": false,
+        "anchor": "full-frame",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "light-direction",
+        "horizon"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/backgrounds.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "bg-riverside",
+      "role": "배경 riverside",
+      "path": "public/assets/backgrounds/riverside.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "1600x900",
+        "alpha": false,
+        "anchor": "full-frame",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "light-direction",
+        "horizon"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/backgrounds.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "bg-alley",
+      "role": "배경 alley",
+      "path": "public/assets/backgrounds/alley.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "1600x900",
+        "alpha": false,
+        "anchor": "full-frame",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "light-direction",
+        "horizon"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/backgrounds.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "bg-cinema",
+      "role": "배경 cinema",
+      "path": "public/assets/backgrounds/cinema.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "1600x900",
+        "alpha": false,
+        "anchor": "full-frame",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "light-direction",
+        "horizon"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/backgrounds.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    },
+    {
+      "id": "bg-map",
+      "role": "배경 map",
+      "path": "public/assets/backgrounds/map.svg",
+      "status": "placeholder",
+      "technical": {
+        "dimensions": "1600x900",
+        "alpha": false,
+        "anchor": "full-frame",
+        "frames": 1,
+        "filtering": "vector (SVG)"
+      },
+      "visual_locks": [
+        "palette",
+        "light-direction",
+        "horizon"
+      ],
+      "source": {
+        "kind": "procedural-svg",
+        "url_or_tool": "scripts/art/backgrounds.ts",
+        "creator": "seasons-reach 프로젝트",
+        "created_at": "2026-11-22",
+        "license": "저장소와 같은 조건 (프로젝트 자체 제작)",
+        "attribution": "",
+        "prompt_or_source_record": "매개변수형 SVG 생성기. 생성형 AI 이미지는 쓰지 않았다."
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    }
+  ],
+  "last_qa": "2026-11-22"
+}

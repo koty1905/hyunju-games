@@ -1,0 +1,351 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Gowun Batang", "Noto Serif KR", "AppleMyungjo", serif;
+  --font-sans: "Gowun Dodum", "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+  --color-ink: #3b2a2f;
+  --color-cream: #fff8ef;
+  --color-paper: #fbf1e4;
+  --color-blush: #f3c8b8;
+  --color-rose: #d98c8c;
+  --color-dusk: #2b2230;
+  --color-free: #6f8fb8;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #1d1820;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+/* ── 무대 ─────────────────────────────── */
+.stage-layer {
+  transition:
+    transform 900ms cubic-bezier(0.22, 0.8, 0.3, 1),
+    filter 900ms ease,
+    opacity 700ms ease;
+  will-change: transform;
+}
+
+.bg-fade-enter {
+  animation: bgIn 900ms ease both;
+}
+@keyframes bgIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.dip {
+  animation: dip 1100ms ease both;
+}
+@keyframes dip {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.sprite-enter {
+  animation: spriteIn 600ms ease both;
+}
+@keyframes spriteIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.expr-img {
+  transition: opacity 260ms ease;
+}
+
+/* 숨쉬기: 정지 화면이 살아 있는 느낌 */
+.breathe {
+  animation: breathe 5.5s ease-in-out infinite;
+  transform-origin: 50% 100%;
+}
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(1.006);
+  }
+}
+
+/* 동작(gesture) */
+.g-nod {
+  animation: nod 700ms ease;
+}
+@keyframes nod {
+  30% {
+    transform: translateY(10px);
+  }
+  60% {
+    transform: translateY(-2px);
+  }
+}
+.g-tilt_head {
+  animation: tilt 900ms ease forwards;
+  transform-origin: 50% 70%;
+}
+@keyframes tilt {
+  to {
+    transform: rotate(-3deg);
+  }
+}
+.g-look_away {
+  animation: lookAway 900ms ease forwards;
+}
+@keyframes lookAway {
+  to {
+    transform: translateX(-14px) rotate(1.5deg);
+  }
+}
+.g-lean_in {
+  animation: leanIn 900ms ease forwards;
+  transform-origin: 50% 100%;
+}
+@keyframes leanIn {
+  to {
+    transform: scale(1.06) translateY(6px);
+  }
+}
+.g-step_back {
+  animation: stepBack 700ms ease forwards;
+  transform-origin: 50% 100%;
+}
+@keyframes stepBack {
+  to {
+    transform: scale(0.94) translateY(-4px);
+  }
+}
+.g-small_laugh {
+  animation: laugh 800ms ease;
+}
+@keyframes laugh {
+  20%,
+  60% {
+    transform: translateY(-5px);
+  }
+  40%,
+  80% {
+    transform: translateY(0);
+  }
+}
+.g-sigh {
+  animation: sigh 1400ms ease;
+}
+@keyframes sigh {
+  40% {
+    transform: translateY(6px) scaleY(0.99);
+  }
+}
+.g-fidget {
+  animation: fidget 1000ms ease;
+}
+@keyframes fidget {
+  20% {
+    transform: translateX(-4px);
+  }
+  50% {
+    transform: translateX(4px);
+  }
+  80% {
+    transform: translateX(-2px);
+  }
+}
+
+/* ── 대화창 ─────────────────────────────── */
+.textbox {
+  background: linear-gradient(180deg, rgb(255 250 243 / 0.94), rgb(251 240 228 / 0.96));
+  box-shadow:
+    0 10px 40px rgb(30 20 25 / 0.35),
+    inset 0 0 0 1px rgb(255 255 255 / 0.7);
+  backdrop-filter: blur(6px);
+}
+
+.caret {
+  display: inline-block;
+  animation: caret 1s ease-in-out infinite;
+}
+@keyframes caret {
+  50% {
+    transform: translateY(3px);
+    opacity: 0.5;
+  }
+}
+
+.title-card {
+  animation: titleCard 3000ms ease both;
+}
+@keyframes titleCard {
+  0% {
+    opacity: 0;
+    letter-spacing: 0.4em;
+  }
+  20%,
+  75% {
+    opacity: 1;
+    letter-spacing: 0.12em;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.typing-dot {
+  animation: typing 1.2s infinite ease-in-out;
+}
+.typing-dot:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.typing-dot:nth-child(3) {
+  animation-delay: 0.3s;
+}
+@keyframes typing {
+  0%,
+  80%,
+  100% {
+    opacity: 0.25;
+    transform: translateY(0);
+  }
+  40% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+.fade-in {
+  animation: bgIn 400ms ease both;
+}
+
+.petal {
+  position: absolute;
+  top: -20px;
+  width: 12px;
+  height: 9px;
+  border-radius: 60% 0 60% 0;
+  background: #f6c9d4;
+  opacity: 0.8;
+  animation: petal linear infinite;
+}
+@keyframes petal {
+  to {
+    transform: translate(-120px, 110vh) rotate(540deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
+  }
+}
+
+/* ── 포커스 표시 (game-ui-ux 스킬: 키보드·게임패드 포커스는 마우스 올림과 구별되게) ── */
+.btn-focus:focus-visible,
+input:focus-visible,
+[data-scroll]:focus-visible {
+  outline: 3px solid #ffd27a;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px rgb(255 210 122 / 0.25);
+}
+
+/* ── 선택지 느낌 (game-feel: 작은 단계의 피드백) ── */
+.choice {
+  transition:
+    transform 160ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    background-color 160ms ease,
+    box-shadow 160ms ease;
+}
+.choice:hover,
+.choice:focus-visible {
+  transform: translateX(-4px);
+  background-color: #fff;
+  box-shadow: 0 8px 24px rgb(40 20 30 / 0.3);
+}
+.choice:active {
+  transform: scale(0.97);
+}
+
+.meeting-card {
+  animation: cardIn 520ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.title-logo {
+  text-shadow:
+    0 0 24px rgb(255 214 170 / 0.45),
+    0 4px 24px rgb(20 10 20 / 0.6);
+}
+
+/* 감정 파티클 */
+.heart {
+  position: absolute;
+  bottom: 30%;
+  color: #ff9fb2;
+  text-shadow: 0 0 8px rgb(255 160 180 / 0.6);
+  animation: heartUp 2200ms ease-out both;
+}
+@keyframes heartUp {
+  0% {
+    opacity: 0;
+    transform: translateY(0) scale(0.6);
+  }
+  15% {
+    opacity: 1;
+    transform: translateY(-20px) scale(1.1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-180px) translateX(20px) scale(0.9);
+  }
+}
+
+/* 움직임 줄이기 설정 */
+html[data-reduce-motion="true"] .breathe,
+html[data-reduce-motion="true"] :is(.g-nod, .g-tilt_head, .g-look_away, .g-lean_in, .g-step_back, .g-small_laugh, .g-sigh, .g-fidget),
+html[data-reduce-motion="true"] .petal,
+html[data-reduce-motion="true"] .heart {
+  animation: none !important;
+}
+html[data-reduce-motion="true"] .stage-layer {
+  transition-duration: 1ms !important;
+}

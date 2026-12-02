@@ -1,0 +1,827 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740">
+  <rect width="100%" height="100%" fill="#fbf4ea"/>
+  <text x="20" y="40" font-family="sans-serif" font-size="26" fill="#5b3a33">강도윤 — 표정 디자인 시트</text>
+  <g transform="translate(0 60)"><g transform="translate(0 0)"><rect width="300" height="330" fill="#fffaf4" stroke="#eadfce"/><g transform="translate(-75 -40) scale(0.75)">
+  <defs>
+    <radialGradient id="iris-doyoon-neutral" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#5a5048" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#5a5048"/>
+      <stop offset="100%" stop-color="#241e1a"/>
+    </radialGradient>
+    <linearGradient id="faceShade-doyoon-neutral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e6bea6" stop-opacity="0.9"/>
+      <stop offset="28%" stop-color="#e6bea6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="face-doyoon-neutral"><path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z"/></clipPath>
+    <clipPath id="torso-doyoon-neutral"><path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z"/></clipPath>
+    <linearGradient id="hair-doyoon-neutral" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#474c57"/>
+      <stop offset="30%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <linearGradient id="hairBack-doyoon-neutral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <!-- 주광은 왼쪽 위(서점 조명). 오른쪽으로 갈수록 그늘이 진다 -->
+    <linearGradient id="side-doyoon-neutral" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff6e8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3a1f2a" stop-opacity="0.28"/>
+    </linearGradient>
+    <filter id="soft-doyoon-neutral" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <path d="M 300 116 C 170 116 168 250 182 330 L 418 330 C 432 250 430 116 300 116 Z" fill="url(#hairBack-doyoon-neutral)"/>
+  <path d="M 262 430 L 258 548 L 342 548 L 338 430 Z" fill="#f8e0cf"/>
+    <path d="M 262 450 Q 300 486 338 450 L 338 470 Q 300 500 262 470 Z" fill="#e6bea6" opacity="0.7"/>
+    <path d="M 324 440 L 330 546" stroke="#e6bea6" stroke-width="10" opacity="0.45"/>
+        <path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z" fill="#3d4a5c"/>
+        <path d="M 252 548 L 300 660 L 348 548 Z" fill="#f4f5f7"/>
+        <path d="M 262 548 L 282 600 L 300 560 L 318 600 L 338 548" fill="#f4f5f7" stroke="#d9dce2" stroke-width="2"/>
+        <path d="M 250 548 L 300 700 L 222 620 Z" fill="#2b3544"/>
+        <path d="M 350 548 L 300 700 L 378 620 Z" fill="#2b3544"/>
+        <path d="M 300 700 L 300 900" stroke="#2b3544" stroke-width="3"/>
+        <g fill="none" stroke="#2b3544" stroke-linecap="round" opacity="0.45">
+    <path d="M 205 640 C 222 690 228 750 222 820" stroke-width="2.5"/>
+    <path d="M 392 628 C 380 690 382 760 392 840" stroke-width="3"/>
+    <path d="M 420 690 C 410 730 412 780 424 830" stroke-width="2"/>
+    <path d="M 238 600 C 250 612 258 630 262 652" stroke-width="2"/>
+  </g>
+  <rect x="0" y="540" width="600" height="360" fill="url(#side-doyoon-neutral)" clip-path="url(#torso-doyoon-neutral)"/>
+  <ellipse cx="194" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <ellipse cx="406" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z" fill="#f8e0cf" stroke="#5b3a33" stroke-width="2"/>
+  <g clip-path="url(#face-doyoon-neutral)">
+    <rect x="180" y="200" width="240" height="300" fill="url(#faceShade-doyoon-neutral)"/>
+    <path d="M 210 300 C 214 400 250 446 300 470 C 260 430 236 380 230 300 Z" fill="#e6bea6" opacity="0.25"/>
+    <rect x="180" y="200" width="240" height="300" fill="url(#side-doyoon-neutral)"/>
+    <ellipse cx="300" cy="312" rx="110" ry="20" fill="#e6bea6" opacity="0.45" filter="url(#soft-doyoon-neutral)"/>
+    <ellipse cx="262" cy="372" rx="14" ry="6" fill="#fffaf3" opacity="0.35" filter="url(#soft-doyoon-neutral)"/>
+  </g>
+  <g filter="url(#soft-doyoon-neutral)" opacity="0.12">
+    <ellipse cx="240" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+    <ellipse cx="360" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+  </g>
+  
+  <clipPath id="eye-doyoon-neutral-l"><path d="M 275 340 C 269 317, 229 317, 215 334 C 223 357, 265 357, 275 340 Z"/></clipPath>
+    <path d="M 275 340 C 269 317, 229 317, 215 334 C 223 357, 265 357, 275 340 Z" fill="#fffdfb"/>
+    <g clip-path="url(#eye-doyoon-neutral-l)">
+      <path d="M 265 307 H 225 V 326 H 265 Z" fill="#e6bea6" opacity="0.35"/>
+      <ellipse cx="245" cy="341" rx="18.06" ry="23.520000000000003" fill="url(#iris-doyoon-neutral)"/>
+      <ellipse cx="245" cy="343" rx="8.4" ry="11.55" fill="#241e1a"/>
+      <ellipse cx="245" cy="325.25" rx="19.95" ry="10.5" fill="#1a0f0c" opacity="0.32"/>
+      <ellipse cx="245" cy="354.02" rx="12.6" ry="5.880000000000001" fill="#ffffff" opacity="0.18"/>
+      <circle cx="238" cy="332" r="6.3" fill="#ffffff"/>
+      <circle cx="252" cy="350" r="2.73" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <path d="M 277 341 C 269 315, 229 314, 211 333" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 271 308 C 263 299, 231 299, 217 324" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.35" stroke-linecap="round"/>
+    
+    <path d="M 265 356 Q 245 361 221 351" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.55"/>
+  <clipPath id="eye-doyoon-neutral-r"><path d="M 325 340 C 331 317, 371 317, 385 334 C 377 357, 335 357, 325 340 Z"/></clipPath>
+    <path d="M 325 340 C 331 317, 371 317, 385 334 C 377 357, 335 357, 325 340 Z" fill="#fffdfb"/>
+    <g clip-path="url(#eye-doyoon-neutral-r)">
+      <path d="M 315 307 H 395 V 326 H 315 Z" fill="#e6bea6" opacity="0.35"/>
+      <ellipse cx="355" cy="341" rx="18.06" ry="23.520000000000003" fill="url(#iris-doyoon-neutral)"/>
+      <ellipse cx="355" cy="343" rx="8.4" ry="11.55" fill="#241e1a"/>
+      <ellipse cx="355" cy="325.25" rx="19.95" ry="10.5" fill="#1a0f0c" opacity="0.32"/>
+      <ellipse cx="355" cy="354.02" rx="12.6" ry="5.880000000000001" fill="#ffffff" opacity="0.18"/>
+      <circle cx="348" cy="332" r="6.3" fill="#ffffff"/>
+      <circle cx="362" cy="350" r="2.73" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <path d="M 323 341 C 331 315, 371 314, 389 333" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 329 308 C 337 299, 369 299, 383 324" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.35" stroke-linecap="round"/>
+    
+    <path d="M 335 356 Q 355 361 379 351" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.55"/>
+  <path d="M 301 372 q -4 9 1 12" fill="none" stroke="#5b3a33" stroke-width="1.8" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 289 419 Q 300 423 311 419" fill="none" stroke="#a64b52" stroke-width="2.6" stroke-linecap="round"/>
+  
+  <path d="M 190 300 C 178 190 250 128 304 130 C 362 132 428 190 412 300 C 404 280 398 268 392 262 C 388 280 380 290 370 296 C 368 274 362 258 352 248 C 344 272 330 286 314 292 C 316 270 312 254 304 244 C 294 268 276 284 256 292 C 260 272 258 258 252 250 C 240 272 222 290 206 298 C 206 284 204 274 200 268 C 196 280 192 292 190 300 Z" fill="url(#hair-doyoon-neutral)"/>
+        <path d="M 192 280 C 184 320 188 352 198 372 C 200 346 200 316 204 292 Z" fill="url(#hair-doyoon-neutral)"/>
+        <path d="M 410 280 C 418 320 414 352 404 372 C 402 346 402 316 398 292 Z" fill="url(#hair-doyoon-neutral)"/>
+        <path d="M 232 170 C 262 150 330 148 368 166" fill="none" stroke="#474c57" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <g fill="none" stroke="#474c57" stroke-linecap="round" opacity="0.35">
+    <path d="M 246 160 C 236 200 232 240 236 268" stroke-width="2"/>
+    <path d="M 330 158 C 342 196 348 232 344 262" stroke-width="2"/>
+    <path d="M 214 196 C 204 236 202 270 206 300" stroke-width="1.6"/>
+  </g>
+  <g opacity="0.78"><path d="M 271 294 Q 241 287 215 298" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/><path d="M 329 294 Q 359 287 385 298" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/></g>
+  
+</g><rect y="300" width="300" height="30" fill="#f3e6d6"/><text x="150" y="321" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#5b3a33">neutral</text></g><g transform="translate(300 0)"><rect width="300" height="330" fill="#fffaf4" stroke="#eadfce"/><g transform="translate(-75 -40) scale(0.75)">
+  <defs>
+    <radialGradient id="iris-doyoon-happy" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#5a5048" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#5a5048"/>
+      <stop offset="100%" stop-color="#241e1a"/>
+    </radialGradient>
+    <linearGradient id="faceShade-doyoon-happy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e6bea6" stop-opacity="0.9"/>
+      <stop offset="28%" stop-color="#e6bea6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="face-doyoon-happy"><path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z"/></clipPath>
+    <clipPath id="torso-doyoon-happy"><path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z"/></clipPath>
+    <linearGradient id="hair-doyoon-happy" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#474c57"/>
+      <stop offset="30%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <linearGradient id="hairBack-doyoon-happy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <!-- 주광은 왼쪽 위(서점 조명). 오른쪽으로 갈수록 그늘이 진다 -->
+    <linearGradient id="side-doyoon-happy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff6e8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3a1f2a" stop-opacity="0.28"/>
+    </linearGradient>
+    <filter id="soft-doyoon-happy" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <path d="M 300 116 C 170 116 168 250 182 330 L 418 330 C 432 250 430 116 300 116 Z" fill="url(#hairBack-doyoon-happy)"/>
+  <path d="M 262 430 L 258 548 L 342 548 L 338 430 Z" fill="#f8e0cf"/>
+    <path d="M 262 450 Q 300 486 338 450 L 338 470 Q 300 500 262 470 Z" fill="#e6bea6" opacity="0.7"/>
+    <path d="M 324 440 L 330 546" stroke="#e6bea6" stroke-width="10" opacity="0.45"/>
+        <path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z" fill="#3d4a5c"/>
+        <path d="M 252 548 L 300 660 L 348 548 Z" fill="#f4f5f7"/>
+        <path d="M 262 548 L 282 600 L 300 560 L 318 600 L 338 548" fill="#f4f5f7" stroke="#d9dce2" stroke-width="2"/>
+        <path d="M 250 548 L 300 700 L 222 620 Z" fill="#2b3544"/>
+        <path d="M 350 548 L 300 700 L 378 620 Z" fill="#2b3544"/>
+        <path d="M 300 700 L 300 900" stroke="#2b3544" stroke-width="3"/>
+        <g fill="none" stroke="#2b3544" stroke-linecap="round" opacity="0.45">
+    <path d="M 205 640 C 222 690 228 750 222 820" stroke-width="2.5"/>
+    <path d="M 392 628 C 380 690 382 760 392 840" stroke-width="3"/>
+    <path d="M 420 690 C 410 730 412 780 424 830" stroke-width="2"/>
+    <path d="M 238 600 C 250 612 258 630 262 652" stroke-width="2"/>
+  </g>
+  <rect x="0" y="540" width="600" height="360" fill="url(#side-doyoon-happy)" clip-path="url(#torso-doyoon-happy)"/>
+  <ellipse cx="194" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <ellipse cx="406" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z" fill="#f8e0cf" stroke="#5b3a33" stroke-width="2"/>
+  <g clip-path="url(#face-doyoon-happy)">
+    <rect x="180" y="200" width="240" height="300" fill="url(#faceShade-doyoon-happy)"/>
+    <path d="M 210 300 C 214 400 250 446 300 470 C 260 430 236 380 230 300 Z" fill="#e6bea6" opacity="0.25"/>
+    <rect x="180" y="200" width="240" height="300" fill="url(#side-doyoon-happy)"/>
+    <ellipse cx="300" cy="312" rx="110" ry="20" fill="#e6bea6" opacity="0.45" filter="url(#soft-doyoon-happy)"/>
+    <ellipse cx="262" cy="372" rx="14" ry="6" fill="#fffaf3" opacity="0.35" filter="url(#soft-doyoon-happy)"/>
+  </g>
+  <g filter="url(#soft-doyoon-happy)" opacity="0.3">
+    <ellipse cx="240" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+    <ellipse cx="360" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+  </g>
+  
+  <path d="M 215 344 Q 245 316 275 344" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M 217 340 l -9 -5" stroke="#2a1b18" stroke-width="2.6999999999999997" stroke-linecap="round"/>
+  <path d="M 325 344 Q 355 316 385 344" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M 383 340 l 9 -5" stroke="#2a1b18" stroke-width="2.6999999999999997" stroke-linecap="round"/>
+  <path d="M 301 372 q -4 9 1 12" fill="none" stroke="#5b3a33" stroke-width="1.8" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 281 412 Q 300 440 319 412 Q 300 420 281 412 Z" fill="#9c3f48"/><path d="M 290 425 Q 300 433 310 425 Q 300 428 290 425 Z" fill="#e88c8f"/>
+  
+  <path d="M 190 300 C 178 190 250 128 304 130 C 362 132 428 190 412 300 C 404 280 398 268 392 262 C 388 280 380 290 370 296 C 368 274 362 258 352 248 C 344 272 330 286 314 292 C 316 270 312 254 304 244 C 294 268 276 284 256 292 C 260 272 258 258 252 250 C 240 272 222 290 206 298 C 206 284 204 274 200 268 C 196 280 192 292 190 300 Z" fill="url(#hair-doyoon-happy)"/>
+        <path d="M 192 280 C 184 320 188 352 198 372 C 200 346 200 316 204 292 Z" fill="url(#hair-doyoon-happy)"/>
+        <path d="M 410 280 C 418 320 414 352 404 372 C 402 346 402 316 398 292 Z" fill="url(#hair-doyoon-happy)"/>
+        <path d="M 232 170 C 262 150 330 148 368 166" fill="none" stroke="#474c57" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <g fill="none" stroke="#474c57" stroke-linecap="round" opacity="0.35">
+    <path d="M 246 160 C 236 200 232 240 236 268" stroke-width="2"/>
+    <path d="M 330 158 C 342 196 348 232 344 262" stroke-width="2"/>
+    <path d="M 214 196 C 204 236 202 270 206 300" stroke-width="1.6"/>
+  </g>
+  <g opacity="0.78"><path d="M 271 290 Q 241 283 215 296" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/><path d="M 329 290 Q 359 283 385 296" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/></g>
+  
+</g><rect y="300" width="300" height="30" fill="#f3e6d6"/><text x="150" y="321" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#5b3a33">happy</text></g><g transform="translate(600 0)"><rect width="300" height="330" fill="#fffaf4" stroke="#eadfce"/><g transform="translate(-75 -40) scale(0.75)">
+  <defs>
+    <radialGradient id="iris-doyoon-shy" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#5a5048" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#5a5048"/>
+      <stop offset="100%" stop-color="#241e1a"/>
+    </radialGradient>
+    <linearGradient id="faceShade-doyoon-shy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e6bea6" stop-opacity="0.9"/>
+      <stop offset="28%" stop-color="#e6bea6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="face-doyoon-shy"><path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z"/></clipPath>
+    <clipPath id="torso-doyoon-shy"><path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z"/></clipPath>
+    <linearGradient id="hair-doyoon-shy" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#474c57"/>
+      <stop offset="30%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <linearGradient id="hairBack-doyoon-shy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <!-- 주광은 왼쪽 위(서점 조명). 오른쪽으로 갈수록 그늘이 진다 -->
+    <linearGradient id="side-doyoon-shy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff6e8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3a1f2a" stop-opacity="0.28"/>
+    </linearGradient>
+    <filter id="soft-doyoon-shy" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <path d="M 300 116 C 170 116 168 250 182 330 L 418 330 C 432 250 430 116 300 116 Z" fill="url(#hairBack-doyoon-shy)"/>
+  <path d="M 262 430 L 258 548 L 342 548 L 338 430 Z" fill="#f8e0cf"/>
+    <path d="M 262 450 Q 300 486 338 450 L 338 470 Q 300 500 262 470 Z" fill="#e6bea6" opacity="0.7"/>
+    <path d="M 324 440 L 330 546" stroke="#e6bea6" stroke-width="10" opacity="0.45"/>
+        <path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z" fill="#3d4a5c"/>
+        <path d="M 252 548 L 300 660 L 348 548 Z" fill="#f4f5f7"/>
+        <path d="M 262 548 L 282 600 L 300 560 L 318 600 L 338 548" fill="#f4f5f7" stroke="#d9dce2" stroke-width="2"/>
+        <path d="M 250 548 L 300 700 L 222 620 Z" fill="#2b3544"/>
+        <path d="M 350 548 L 300 700 L 378 620 Z" fill="#2b3544"/>
+        <path d="M 300 700 L 300 900" stroke="#2b3544" stroke-width="3"/>
+        <g fill="none" stroke="#2b3544" stroke-linecap="round" opacity="0.45">
+    <path d="M 205 640 C 222 690 228 750 222 820" stroke-width="2.5"/>
+    <path d="M 392 628 C 380 690 382 760 392 840" stroke-width="3"/>
+    <path d="M 420 690 C 410 730 412 780 424 830" stroke-width="2"/>
+    <path d="M 238 600 C 250 612 258 630 262 652" stroke-width="2"/>
+  </g>
+  <rect x="0" y="540" width="600" height="360" fill="url(#side-doyoon-shy)" clip-path="url(#torso-doyoon-shy)"/>
+  <ellipse cx="194" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <ellipse cx="406" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z" fill="#f8e0cf" stroke="#5b3a33" stroke-width="2"/>
+  <g clip-path="url(#face-doyoon-shy)">
+    <rect x="180" y="200" width="240" height="300" fill="url(#faceShade-doyoon-shy)"/>
+    <path d="M 210 300 C 214 400 250 446 300 470 C 260 430 236 380 230 300 Z" fill="#e6bea6" opacity="0.25"/>
+    <rect x="180" y="200" width="240" height="300" fill="url(#side-doyoon-shy)"/>
+    <ellipse cx="300" cy="312" rx="110" ry="20" fill="#e6bea6" opacity="0.45" filter="url(#soft-doyoon-shy)"/>
+    <ellipse cx="262" cy="372" rx="14" ry="6" fill="#fffaf3" opacity="0.35" filter="url(#soft-doyoon-shy)"/>
+  </g>
+  <g filter="url(#soft-doyoon-shy)" opacity="0.6">
+    <ellipse cx="240" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+    <ellipse cx="360" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+  </g>
+  <g stroke="#e57373" stroke-width="2" opacity="0.55" stroke-linecap="round"><path d="M 226 384 l 6 -8"/><path d="M 238 386 l 6 -8"/><path d="M 250 388 l 6 -8"/><path d="M 350 388 l 6 -8"/><path d="M 362 386 l 6 -8"/><path d="M 374 384 l 6 -8"/></g>
+  <clipPath id="eye-doyoon-shy-l"><path d="M 275 340 C 269 331, 229 331, 215 334 C 223 357, 265 357, 275 340 Z"/></clipPath>
+    <path d="M 275 340 C 269 331, 229 331, 215 334 C 223 357, 265 357, 275 340 Z" fill="#fffdfb"/>
+    <g clip-path="url(#eye-doyoon-shy-l)">
+      <path d="M 265 321 H 225 V 340 H 265 Z" fill="#e6bea6" opacity="0.35"/>
+      <ellipse cx="233.8" cy="345" rx="18.06" ry="23.520000000000003" fill="url(#iris-doyoon-shy)"/>
+      <ellipse cx="233.8" cy="347" rx="8.4" ry="11.55" fill="#241e1a"/>
+      <ellipse cx="233.8" cy="329.25" rx="19.95" ry="10.5" fill="#1a0f0c" opacity="0.32"/>
+      <ellipse cx="233.8" cy="358.02" rx="12.6" ry="5.880000000000001" fill="#ffffff" opacity="0.18"/>
+      <circle cx="226.8" cy="336" r="6.3" fill="#ffffff"/>
+      <circle cx="240.8" cy="354" r="2.73" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <path d="M 277 341 C 269 329, 229 328, 211 333" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 271 322 C 263 313, 231 313, 217 324" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.35" stroke-linecap="round"/>
+    
+    <path d="M 265 356 Q 245 361 221 351" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.55"/>
+  <clipPath id="eye-doyoon-shy-r"><path d="M 325 340 C 331 331, 371 331, 385 334 C 377 357, 335 357, 325 340 Z"/></clipPath>
+    <path d="M 325 340 C 331 331, 371 331, 385 334 C 377 357, 335 357, 325 340 Z" fill="#fffdfb"/>
+    <g clip-path="url(#eye-doyoon-shy-r)">
+      <path d="M 315 321 H 395 V 340 H 315 Z" fill="#e6bea6" opacity="0.35"/>
+      <ellipse cx="343.8" cy="345" rx="18.06" ry="23.520000000000003" fill="url(#iris-doyoon-shy)"/>
+      <ellipse cx="343.8" cy="347" rx="8.4" ry="11.55" fill="#241e1a"/>
+      <ellipse cx="343.8" cy="329.25" rx="19.95" ry="10.5" fill="#1a0f0c" opacity="0.32"/>
+      <ellipse cx="343.8" cy="358.02" rx="12.6" ry="5.880000000000001" fill="#ffffff" opacity="0.18"/>
+      <circle cx="336.8" cy="336" r="6.3" fill="#ffffff"/>
+      <circle cx="350.8" cy="354" r="2.73" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <path d="M 323 341 C 331 329, 371 328, 389 333" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 329 322 C 337 313, 369 313, 383 324" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.35" stroke-linecap="round"/>
+    
+    <path d="M 335 356 Q 355 361 379 351" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.55"/>
+  <path d="M 301 372 q -4 9 1 12" fill="none" stroke="#5b3a33" stroke-width="1.8" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 289 420 q 5 -4 11 0 q 6 4 11 0" fill="none" stroke="#a64b52" stroke-width="2.6" stroke-linecap="round"/>
+  
+  <path d="M 190 300 C 178 190 250 128 304 130 C 362 132 428 190 412 300 C 404 280 398 268 392 262 C 388 280 380 290 370 296 C 368 274 362 258 352 248 C 344 272 330 286 314 292 C 316 270 312 254 304 244 C 294 268 276 284 256 292 C 260 272 258 258 252 250 C 240 272 222 290 206 298 C 206 284 204 274 200 268 C 196 280 192 292 190 300 Z" fill="url(#hair-doyoon-shy)"/>
+        <path d="M 192 280 C 184 320 188 352 198 372 C 200 346 200 316 204 292 Z" fill="url(#hair-doyoon-shy)"/>
+        <path d="M 410 280 C 418 320 414 352 404 372 C 402 346 402 316 398 292 Z" fill="url(#hair-doyoon-shy)"/>
+        <path d="M 232 170 C 262 150 330 148 368 166" fill="none" stroke="#474c57" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <g fill="none" stroke="#474c57" stroke-linecap="round" opacity="0.35">
+    <path d="M 246 160 C 236 200 232 240 236 268" stroke-width="2"/>
+    <path d="M 330 158 C 342 196 348 232 344 262" stroke-width="2"/>
+    <path d="M 214 196 C 204 236 202 270 206 300" stroke-width="1.6"/>
+  </g>
+  <g opacity="0.78"><path d="M 271 288 Q 241 281 215 300" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/><path d="M 329 288 Q 359 281 385 300" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/></g>
+  
+</g><rect y="300" width="300" height="30" fill="#f3e6d6"/><text x="150" y="321" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#5b3a33">shy</text></g><g transform="translate(900 0)"><rect width="300" height="330" fill="#fffaf4" stroke="#eadfce"/><g transform="translate(-75 -40) scale(0.75)">
+  <defs>
+    <radialGradient id="iris-doyoon-surprised" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#5a5048" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#5a5048"/>
+      <stop offset="100%" stop-color="#241e1a"/>
+    </radialGradient>
+    <linearGradient id="faceShade-doyoon-surprised" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e6bea6" stop-opacity="0.9"/>
+      <stop offset="28%" stop-color="#e6bea6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="face-doyoon-surprised"><path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z"/></clipPath>
+    <clipPath id="torso-doyoon-surprised"><path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z"/></clipPath>
+    <linearGradient id="hair-doyoon-surprised" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#474c57"/>
+      <stop offset="30%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <linearGradient id="hairBack-doyoon-surprised" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <!-- 주광은 왼쪽 위(서점 조명). 오른쪽으로 갈수록 그늘이 진다 -->
+    <linearGradient id="side-doyoon-surprised" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff6e8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3a1f2a" stop-opacity="0.28"/>
+    </linearGradient>
+    <filter id="soft-doyoon-surprised" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <path d="M 300 116 C 170 116 168 250 182 330 L 418 330 C 432 250 430 116 300 116 Z" fill="url(#hairBack-doyoon-surprised)"/>
+  <path d="M 262 430 L 258 548 L 342 548 L 338 430 Z" fill="#f8e0cf"/>
+    <path d="M 262 450 Q 300 486 338 450 L 338 470 Q 300 500 262 470 Z" fill="#e6bea6" opacity="0.7"/>
+    <path d="M 324 440 L 330 546" stroke="#e6bea6" stroke-width="10" opacity="0.45"/>
+        <path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z" fill="#3d4a5c"/>
+        <path d="M 252 548 L 300 660 L 348 548 Z" fill="#f4f5f7"/>
+        <path d="M 262 548 L 282 600 L 300 560 L 318 600 L 338 548" fill="#f4f5f7" stroke="#d9dce2" stroke-width="2"/>
+        <path d="M 250 548 L 300 700 L 222 620 Z" fill="#2b3544"/>
+        <path d="M 350 548 L 300 700 L 378 620 Z" fill="#2b3544"/>
+        <path d="M 300 700 L 300 900" stroke="#2b3544" stroke-width="3"/>
+        <g fill="none" stroke="#2b3544" stroke-linecap="round" opacity="0.45">
+    <path d="M 205 640 C 222 690 228 750 222 820" stroke-width="2.5"/>
+    <path d="M 392 628 C 380 690 382 760 392 840" stroke-width="3"/>
+    <path d="M 420 690 C 410 730 412 780 424 830" stroke-width="2"/>
+    <path d="M 238 600 C 250 612 258 630 262 652" stroke-width="2"/>
+  </g>
+  <rect x="0" y="540" width="600" height="360" fill="url(#side-doyoon-surprised)" clip-path="url(#torso-doyoon-surprised)"/>
+  <ellipse cx="194" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <ellipse cx="406" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z" fill="#f8e0cf" stroke="#5b3a33" stroke-width="2"/>
+  <g clip-path="url(#face-doyoon-surprised)">
+    <rect x="180" y="200" width="240" height="300" fill="url(#faceShade-doyoon-surprised)"/>
+    <path d="M 210 300 C 214 400 250 446 300 470 C 260 430 236 380 230 300 Z" fill="#e6bea6" opacity="0.25"/>
+    <rect x="180" y="200" width="240" height="300" fill="url(#side-doyoon-surprised)"/>
+    <ellipse cx="300" cy="312" rx="110" ry="20" fill="#e6bea6" opacity="0.45" filter="url(#soft-doyoon-surprised)"/>
+    <ellipse cx="262" cy="372" rx="14" ry="6" fill="#fffaf3" opacity="0.35" filter="url(#soft-doyoon-surprised)"/>
+  </g>
+  <g filter="url(#soft-doyoon-surprised)" opacity="0.15">
+    <ellipse cx="240" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+    <ellipse cx="360" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+  </g>
+  
+  <clipPath id="eye-doyoon-surprised-l"><path d="M 275 340 C 269 312, 229 312, 215 334 C 223 361, 265 361, 275 340 Z"/></clipPath>
+    <path d="M 275 340 C 269 312, 229 312, 215 334 C 223 361, 265 361, 275 340 Z" fill="#fffdfb"/>
+    <g clip-path="url(#eye-doyoon-surprised-l)">
+      <path d="M 265 302 H 225 V 321 H 265 Z" fill="#e6bea6" opacity="0.35"/>
+      <ellipse cx="245" cy="341" rx="14.62" ry="19.040000000000003" fill="url(#iris-doyoon-surprised)"/>
+      <ellipse cx="245" cy="343" rx="6.800000000000001" ry="9.350000000000001" fill="#241e1a"/>
+      <ellipse cx="245" cy="328.25" rx="16.15" ry="8.5" fill="#1a0f0c" opacity="0.32"/>
+      <ellipse cx="245" cy="351.54" rx="10.2" ry="4.760000000000001" fill="#ffffff" opacity="0.18"/>
+      <circle cx="238" cy="332" r="5.1" fill="#ffffff"/>
+      <circle cx="252" cy="350" r="2.21" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <path d="M 277 341 C 269 310, 229 309, 211 333" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 271 303 C 263 294, 231 294, 217 324" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.35" stroke-linecap="round"/>
+    
+    <path d="M 265 360 Q 245 365 221 355" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.55"/>
+  <clipPath id="eye-doyoon-surprised-r"><path d="M 325 340 C 331 312, 371 312, 385 334 C 377 361, 335 361, 325 340 Z"/></clipPath>
+    <path d="M 325 340 C 331 312, 371 312, 385 334 C 377 361, 335 361, 325 340 Z" fill="#fffdfb"/>
+    <g clip-path="url(#eye-doyoon-surprised-r)">
+      <path d="M 315 302 H 395 V 321 H 315 Z" fill="#e6bea6" opacity="0.35"/>
+      <ellipse cx="355" cy="341" rx="14.62" ry="19.040000000000003" fill="url(#iris-doyoon-surprised)"/>
+      <ellipse cx="355" cy="343" rx="6.800000000000001" ry="9.350000000000001" fill="#241e1a"/>
+      <ellipse cx="355" cy="328.25" rx="16.15" ry="8.5" fill="#1a0f0c" opacity="0.32"/>
+      <ellipse cx="355" cy="351.54" rx="10.2" ry="4.760000000000001" fill="#ffffff" opacity="0.18"/>
+      <circle cx="348" cy="332" r="5.1" fill="#ffffff"/>
+      <circle cx="362" cy="350" r="2.21" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <path d="M 323 341 C 331 310, 371 309, 389 333" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 329 303 C 337 294, 369 294, 383 324" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.35" stroke-linecap="round"/>
+    
+    <path d="M 335 360 Q 355 365 379 355" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.55"/>
+  <path d="M 301 372 q -4 9 1 12" fill="none" stroke="#5b3a33" stroke-width="1.8" opacity="0.5" stroke-linecap="round"/>
+  <ellipse cx="300" cy="421" rx="7" ry="9" fill="#8d3a42"/>
+  
+  <path d="M 190 300 C 178 190 250 128 304 130 C 362 132 428 190 412 300 C 404 280 398 268 392 262 C 388 280 380 290 370 296 C 368 274 362 258 352 248 C 344 272 330 286 314 292 C 316 270 312 254 304 244 C 294 268 276 284 256 292 C 260 272 258 258 252 250 C 240 272 222 290 206 298 C 206 284 204 274 200 268 C 196 280 192 292 190 300 Z" fill="url(#hair-doyoon-surprised)"/>
+        <path d="M 192 280 C 184 320 188 352 198 372 C 200 346 200 316 204 292 Z" fill="url(#hair-doyoon-surprised)"/>
+        <path d="M 410 280 C 418 320 414 352 404 372 C 402 346 402 316 398 292 Z" fill="url(#hair-doyoon-surprised)"/>
+        <path d="M 232 170 C 262 150 330 148 368 166" fill="none" stroke="#474c57" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <g fill="none" stroke="#474c57" stroke-linecap="round" opacity="0.35">
+    <path d="M 246 160 C 236 200 232 240 236 268" stroke-width="2"/>
+    <path d="M 330 158 C 342 196 348 232 344 262" stroke-width="2"/>
+    <path d="M 214 196 C 204 236 202 270 206 300" stroke-width="1.6"/>
+  </g>
+  <g opacity="0.78"><path d="M 271 280 Q 241 273 215 286" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/><path d="M 329 280 Q 359 273 385 286" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/></g>
+  
+</g><rect y="300" width="300" height="30" fill="#f3e6d6"/><text x="150" y="321" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#5b3a33">surprised</text></g><g transform="translate(0 340)"><rect width="300" height="330" fill="#fffaf4" stroke="#eadfce"/><g transform="translate(-75 -40) scale(0.75)">
+  <defs>
+    <radialGradient id="iris-doyoon-worried" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#5a5048" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#5a5048"/>
+      <stop offset="100%" stop-color="#241e1a"/>
+    </radialGradient>
+    <linearGradient id="faceShade-doyoon-worried" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e6bea6" stop-opacity="0.9"/>
+      <stop offset="28%" stop-color="#e6bea6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="face-doyoon-worried"><path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z"/></clipPath>
+    <clipPath id="torso-doyoon-worried"><path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z"/></clipPath>
+    <linearGradient id="hair-doyoon-worried" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#474c57"/>
+      <stop offset="30%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <linearGradient id="hairBack-doyoon-worried" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <!-- 주광은 왼쪽 위(서점 조명). 오른쪽으로 갈수록 그늘이 진다 -->
+    <linearGradient id="side-doyoon-worried" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff6e8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3a1f2a" stop-opacity="0.28"/>
+    </linearGradient>
+    <filter id="soft-doyoon-worried" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <path d="M 300 116 C 170 116 168 250 182 330 L 418 330 C 432 250 430 116 300 116 Z" fill="url(#hairBack-doyoon-worried)"/>
+  <path d="M 262 430 L 258 548 L 342 548 L 338 430 Z" fill="#f8e0cf"/>
+    <path d="M 262 450 Q 300 486 338 450 L 338 470 Q 300 500 262 470 Z" fill="#e6bea6" opacity="0.7"/>
+    <path d="M 324 440 L 330 546" stroke="#e6bea6" stroke-width="10" opacity="0.45"/>
+        <path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z" fill="#3d4a5c"/>
+        <path d="M 252 548 L 300 660 L 348 548 Z" fill="#f4f5f7"/>
+        <path d="M 262 548 L 282 600 L 300 560 L 318 600 L 338 548" fill="#f4f5f7" stroke="#d9dce2" stroke-width="2"/>
+        <path d="M 250 548 L 300 700 L 222 620 Z" fill="#2b3544"/>
+        <path d="M 350 548 L 300 700 L 378 620 Z" fill="#2b3544"/>
+        <path d="M 300 700 L 300 900" stroke="#2b3544" stroke-width="3"/>
+        <g fill="none" stroke="#2b3544" stroke-linecap="round" opacity="0.45">
+    <path d="M 205 640 C 222 690 228 750 222 820" stroke-width="2.5"/>
+    <path d="M 392 628 C 380 690 382 760 392 840" stroke-width="3"/>
+    <path d="M 420 690 C 410 730 412 780 424 830" stroke-width="2"/>
+    <path d="M 238 600 C 250 612 258 630 262 652" stroke-width="2"/>
+  </g>
+  <rect x="0" y="540" width="600" height="360" fill="url(#side-doyoon-worried)" clip-path="url(#torso-doyoon-worried)"/>
+  <ellipse cx="194" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <ellipse cx="406" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z" fill="#f8e0cf" stroke="#5b3a33" stroke-width="2"/>
+  <g clip-path="url(#face-doyoon-worried)">
+    <rect x="180" y="200" width="240" height="300" fill="url(#faceShade-doyoon-worried)"/>
+    <path d="M 210 300 C 214 400 250 446 300 470 C 260 430 236 380 230 300 Z" fill="#e6bea6" opacity="0.25"/>
+    <rect x="180" y="200" width="240" height="300" fill="url(#side-doyoon-worried)"/>
+    <ellipse cx="300" cy="312" rx="110" ry="20" fill="#e6bea6" opacity="0.45" filter="url(#soft-doyoon-worried)"/>
+    <ellipse cx="262" cy="372" rx="14" ry="6" fill="#fffaf3" opacity="0.35" filter="url(#soft-doyoon-worried)"/>
+  </g>
+  <g filter="url(#soft-doyoon-worried)" opacity="0.12">
+    <ellipse cx="240" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+    <ellipse cx="360" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+  </g>
+  
+  <clipPath id="eye-doyoon-worried-l"><path d="M 275 340 C 269 317, 229 317, 215 334 C 223 357, 265 357, 275 340 Z"/></clipPath>
+    <path d="M 275 340 C 269 317, 229 317, 215 334 C 223 357, 265 357, 275 340 Z" fill="#fffdfb"/>
+    <g clip-path="url(#eye-doyoon-worried-l)">
+      <path d="M 265 307 H 225 V 326 H 265 Z" fill="#e6bea6" opacity="0.35"/>
+      <ellipse cx="240.2" cy="344" rx="18.06" ry="23.520000000000003" fill="url(#iris-doyoon-worried)"/>
+      <ellipse cx="240.2" cy="346" rx="8.4" ry="11.55" fill="#241e1a"/>
+      <ellipse cx="240.2" cy="328.25" rx="19.95" ry="10.5" fill="#1a0f0c" opacity="0.32"/>
+      <ellipse cx="240.2" cy="357.02" rx="12.6" ry="5.880000000000001" fill="#ffffff" opacity="0.18"/>
+      <circle cx="233.2" cy="335" r="6.3" fill="#ffffff"/>
+      <circle cx="247.2" cy="353" r="2.73" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <path d="M 277 341 C 269 315, 229 314, 211 333" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 271 308 C 263 299, 231 299, 217 324" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.35" stroke-linecap="round"/>
+    
+    <path d="M 265 356 Q 245 361 221 351" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.55"/>
+  <clipPath id="eye-doyoon-worried-r"><path d="M 325 340 C 331 317, 371 317, 385 334 C 377 357, 335 357, 325 340 Z"/></clipPath>
+    <path d="M 325 340 C 331 317, 371 317, 385 334 C 377 357, 335 357, 325 340 Z" fill="#fffdfb"/>
+    <g clip-path="url(#eye-doyoon-worried-r)">
+      <path d="M 315 307 H 395 V 326 H 315 Z" fill="#e6bea6" opacity="0.35"/>
+      <ellipse cx="350.2" cy="344" rx="18.06" ry="23.520000000000003" fill="url(#iris-doyoon-worried)"/>
+      <ellipse cx="350.2" cy="346" rx="8.4" ry="11.55" fill="#241e1a"/>
+      <ellipse cx="350.2" cy="328.25" rx="19.95" ry="10.5" fill="#1a0f0c" opacity="0.32"/>
+      <ellipse cx="350.2" cy="357.02" rx="12.6" ry="5.880000000000001" fill="#ffffff" opacity="0.18"/>
+      <circle cx="343.2" cy="335" r="6.3" fill="#ffffff"/>
+      <circle cx="357.2" cy="353" r="2.73" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <path d="M 323 341 C 331 315, 371 314, 389 333" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 329 308 C 337 299, 369 299, 383 324" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.35" stroke-linecap="round"/>
+    
+    <path d="M 335 356 Q 355 361 379 351" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.55"/>
+  <path d="M 301 372 q -4 9 1 12" fill="none" stroke="#5b3a33" stroke-width="1.8" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 287 423 q 7 -6 13 -1 q 6 4 13 -1" fill="none" stroke="#a64b52" stroke-width="2.6" stroke-linecap="round"/>
+  
+  <path d="M 190 300 C 178 190 250 128 304 130 C 362 132 428 190 412 300 C 404 280 398 268 392 262 C 388 280 380 290 370 296 C 368 274 362 258 352 248 C 344 272 330 286 314 292 C 316 270 312 254 304 244 C 294 268 276 284 256 292 C 260 272 258 258 252 250 C 240 272 222 290 206 298 C 206 284 204 274 200 268 C 196 280 192 292 190 300 Z" fill="url(#hair-doyoon-worried)"/>
+        <path d="M 192 280 C 184 320 188 352 198 372 C 200 346 200 316 204 292 Z" fill="url(#hair-doyoon-worried)"/>
+        <path d="M 410 280 C 418 320 414 352 404 372 C 402 346 402 316 398 292 Z" fill="url(#hair-doyoon-worried)"/>
+        <path d="M 232 170 C 262 150 330 148 368 166" fill="none" stroke="#474c57" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <g fill="none" stroke="#474c57" stroke-linecap="round" opacity="0.35">
+    <path d="M 246 160 C 236 200 232 240 236 268" stroke-width="2"/>
+    <path d="M 330 158 C 342 196 348 232 344 262" stroke-width="2"/>
+    <path d="M 214 196 C 204 236 202 270 206 300" stroke-width="1.6"/>
+  </g>
+  <g opacity="0.78"><path d="M 271 284 Q 241 277 215 302" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/><path d="M 329 284 Q 359 277 385 302" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/></g>
+  <path d="M 410 270 q 8 14 0 22 q -8 -8 0 -22 Z" fill="#bfe3f5" stroke="#7fb6d3" stroke-width="1.5"/>
+</g><rect y="300" width="300" height="30" fill="#f3e6d6"/><text x="150" y="321" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#5b3a33">worried</text></g><g transform="translate(300 340)"><rect width="300" height="330" fill="#fffaf4" stroke="#eadfce"/><g transform="translate(-75 -40) scale(0.75)">
+  <defs>
+    <radialGradient id="iris-doyoon-sad" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#5a5048" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#5a5048"/>
+      <stop offset="100%" stop-color="#241e1a"/>
+    </radialGradient>
+    <linearGradient id="faceShade-doyoon-sad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e6bea6" stop-opacity="0.9"/>
+      <stop offset="28%" stop-color="#e6bea6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="face-doyoon-sad"><path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z"/></clipPath>
+    <clipPath id="torso-doyoon-sad"><path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z"/></clipPath>
+    <linearGradient id="hair-doyoon-sad" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#474c57"/>
+      <stop offset="30%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <linearGradient id="hairBack-doyoon-sad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <!-- 주광은 왼쪽 위(서점 조명). 오른쪽으로 갈수록 그늘이 진다 -->
+    <linearGradient id="side-doyoon-sad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff6e8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3a1f2a" stop-opacity="0.28"/>
+    </linearGradient>
+    <filter id="soft-doyoon-sad" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <path d="M 300 116 C 170 116 168 250 182 330 L 418 330 C 432 250 430 116 300 116 Z" fill="url(#hairBack-doyoon-sad)"/>
+  <path d="M 262 430 L 258 548 L 342 548 L 338 430 Z" fill="#f8e0cf"/>
+    <path d="M 262 450 Q 300 486 338 450 L 338 470 Q 300 500 262 470 Z" fill="#e6bea6" opacity="0.7"/>
+    <path d="M 324 440 L 330 546" stroke="#e6bea6" stroke-width="10" opacity="0.45"/>
+        <path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z" fill="#3d4a5c"/>
+        <path d="M 252 548 L 300 660 L 348 548 Z" fill="#f4f5f7"/>
+        <path d="M 262 548 L 282 600 L 300 560 L 318 600 L 338 548" fill="#f4f5f7" stroke="#d9dce2" stroke-width="2"/>
+        <path d="M 250 548 L 300 700 L 222 620 Z" fill="#2b3544"/>
+        <path d="M 350 548 L 300 700 L 378 620 Z" fill="#2b3544"/>
+        <path d="M 300 700 L 300 900" stroke="#2b3544" stroke-width="3"/>
+        <g fill="none" stroke="#2b3544" stroke-linecap="round" opacity="0.45">
+    <path d="M 205 640 C 222 690 228 750 222 820" stroke-width="2.5"/>
+    <path d="M 392 628 C 380 690 382 760 392 840" stroke-width="3"/>
+    <path d="M 420 690 C 410 730 412 780 424 830" stroke-width="2"/>
+    <path d="M 238 600 C 250 612 258 630 262 652" stroke-width="2"/>
+  </g>
+  <rect x="0" y="540" width="600" height="360" fill="url(#side-doyoon-sad)" clip-path="url(#torso-doyoon-sad)"/>
+  <ellipse cx="194" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <ellipse cx="406" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z" fill="#f8e0cf" stroke="#5b3a33" stroke-width="2"/>
+  <g clip-path="url(#face-doyoon-sad)">
+    <rect x="180" y="200" width="240" height="300" fill="url(#faceShade-doyoon-sad)"/>
+    <path d="M 210 300 C 214 400 250 446 300 470 C 260 430 236 380 230 300 Z" fill="#e6bea6" opacity="0.25"/>
+    <rect x="180" y="200" width="240" height="300" fill="url(#side-doyoon-sad)"/>
+    <ellipse cx="300" cy="312" rx="110" ry="20" fill="#e6bea6" opacity="0.45" filter="url(#soft-doyoon-sad)"/>
+    <ellipse cx="262" cy="372" rx="14" ry="6" fill="#fffaf3" opacity="0.35" filter="url(#soft-doyoon-sad)"/>
+  </g>
+  <g filter="url(#soft-doyoon-sad)" opacity="0.1">
+    <ellipse cx="240" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+    <ellipse cx="360" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+  </g>
+  
+  <clipPath id="eye-doyoon-sad-l"><path d="M 275 340 C 269 329, 229 329, 215 334 C 223 357, 265 357, 275 340 Z"/></clipPath>
+    <path d="M 275 340 C 269 329, 229 329, 215 334 C 223 357, 265 357, 275 340 Z" fill="#fffdfb"/>
+    <g clip-path="url(#eye-doyoon-sad-l)">
+      <path d="M 265 319 H 225 V 338 H 265 Z" fill="#e6bea6" opacity="0.35"/>
+      <ellipse cx="245" cy="347" rx="18.06" ry="23.520000000000003" fill="url(#iris-doyoon-sad)"/>
+      <ellipse cx="245" cy="349" rx="8.4" ry="11.55" fill="#241e1a"/>
+      <ellipse cx="245" cy="331.25" rx="19.95" ry="10.5" fill="#1a0f0c" opacity="0.32"/>
+      <ellipse cx="245" cy="360.02" rx="12.6" ry="5.880000000000001" fill="#ffffff" opacity="0.18"/>
+      <circle cx="238" cy="338" r="6.3" fill="#ffffff"/>
+      <circle cx="252" cy="356" r="2.73" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <path d="M 277 341 C 269 327, 229 326, 211 333" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 271 320 C 263 311, 231 311, 217 324" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.35" stroke-linecap="round"/>
+    
+    <path d="M 265 356 Q 245 361 221 351" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.55"/>
+  <clipPath id="eye-doyoon-sad-r"><path d="M 325 340 C 331 329, 371 329, 385 334 C 377 357, 335 357, 325 340 Z"/></clipPath>
+    <path d="M 325 340 C 331 329, 371 329, 385 334 C 377 357, 335 357, 325 340 Z" fill="#fffdfb"/>
+    <g clip-path="url(#eye-doyoon-sad-r)">
+      <path d="M 315 319 H 395 V 338 H 315 Z" fill="#e6bea6" opacity="0.35"/>
+      <ellipse cx="355" cy="347" rx="18.06" ry="23.520000000000003" fill="url(#iris-doyoon-sad)"/>
+      <ellipse cx="355" cy="349" rx="8.4" ry="11.55" fill="#241e1a"/>
+      <ellipse cx="355" cy="331.25" rx="19.95" ry="10.5" fill="#1a0f0c" opacity="0.32"/>
+      <ellipse cx="355" cy="360.02" rx="12.6" ry="5.880000000000001" fill="#ffffff" opacity="0.18"/>
+      <circle cx="348" cy="338" r="6.3" fill="#ffffff"/>
+      <circle cx="362" cy="356" r="2.73" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <path d="M 323 341 C 331 327, 371 326, 389 333" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 329 320 C 337 311, 369 311, 383 324" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.35" stroke-linecap="round"/>
+    
+    <path d="M 335 356 Q 355 361 379 351" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.55"/>
+  <path d="M 301 372 q -4 9 1 12" fill="none" stroke="#5b3a33" stroke-width="1.8" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 287 425 Q 300 414 313 425" fill="none" stroke="#a64b52" stroke-width="2.6" stroke-linecap="round"/>
+  
+  <path d="M 190 300 C 178 190 250 128 304 130 C 362 132 428 190 412 300 C 404 280 398 268 392 262 C 388 280 380 290 370 296 C 368 274 362 258 352 248 C 344 272 330 286 314 292 C 316 270 312 254 304 244 C 294 268 276 284 256 292 C 260 272 258 258 252 250 C 240 272 222 290 206 298 C 206 284 204 274 200 268 C 196 280 192 292 190 300 Z" fill="url(#hair-doyoon-sad)"/>
+        <path d="M 192 280 C 184 320 188 352 198 372 C 200 346 200 316 204 292 Z" fill="url(#hair-doyoon-sad)"/>
+        <path d="M 410 280 C 418 320 414 352 404 372 C 402 346 402 316 398 292 Z" fill="url(#hair-doyoon-sad)"/>
+        <path d="M 232 170 C 262 150 330 148 368 166" fill="none" stroke="#474c57" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <g fill="none" stroke="#474c57" stroke-linecap="round" opacity="0.35">
+    <path d="M 246 160 C 236 200 232 240 236 268" stroke-width="2"/>
+    <path d="M 330 158 C 342 196 348 232 344 262" stroke-width="2"/>
+    <path d="M 214 196 C 204 236 202 270 206 300" stroke-width="1.6"/>
+  </g>
+  <g opacity="0.78"><path d="M 271 282 Q 241 275 215 304" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/><path d="M 329 282 Q 359 275 385 304" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/></g>
+  
+</g><rect y="300" width="300" height="30" fill="#f3e6d6"/><text x="150" y="321" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#5b3a33">sad</text></g><g transform="translate(600 340)"><rect width="300" height="330" fill="#fffaf4" stroke="#eadfce"/><g transform="translate(-75 -40) scale(0.75)">
+  <defs>
+    <radialGradient id="iris-doyoon-angry" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#5a5048" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#5a5048"/>
+      <stop offset="100%" stop-color="#241e1a"/>
+    </radialGradient>
+    <linearGradient id="faceShade-doyoon-angry" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e6bea6" stop-opacity="0.9"/>
+      <stop offset="28%" stop-color="#e6bea6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="face-doyoon-angry"><path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z"/></clipPath>
+    <clipPath id="torso-doyoon-angry"><path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z"/></clipPath>
+    <linearGradient id="hair-doyoon-angry" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#474c57"/>
+      <stop offset="30%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <linearGradient id="hairBack-doyoon-angry" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <!-- 주광은 왼쪽 위(서점 조명). 오른쪽으로 갈수록 그늘이 진다 -->
+    <linearGradient id="side-doyoon-angry" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff6e8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3a1f2a" stop-opacity="0.28"/>
+    </linearGradient>
+    <filter id="soft-doyoon-angry" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <path d="M 300 116 C 170 116 168 250 182 330 L 418 330 C 432 250 430 116 300 116 Z" fill="url(#hairBack-doyoon-angry)"/>
+  <path d="M 262 430 L 258 548 L 342 548 L 338 430 Z" fill="#f8e0cf"/>
+    <path d="M 262 450 Q 300 486 338 450 L 338 470 Q 300 500 262 470 Z" fill="#e6bea6" opacity="0.7"/>
+    <path d="M 324 440 L 330 546" stroke="#e6bea6" stroke-width="10" opacity="0.45"/>
+        <path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z" fill="#3d4a5c"/>
+        <path d="M 252 548 L 300 660 L 348 548 Z" fill="#f4f5f7"/>
+        <path d="M 262 548 L 282 600 L 300 560 L 318 600 L 338 548" fill="#f4f5f7" stroke="#d9dce2" stroke-width="2"/>
+        <path d="M 250 548 L 300 700 L 222 620 Z" fill="#2b3544"/>
+        <path d="M 350 548 L 300 700 L 378 620 Z" fill="#2b3544"/>
+        <path d="M 300 700 L 300 900" stroke="#2b3544" stroke-width="3"/>
+        <g fill="none" stroke="#2b3544" stroke-linecap="round" opacity="0.45">
+    <path d="M 205 640 C 222 690 228 750 222 820" stroke-width="2.5"/>
+    <path d="M 392 628 C 380 690 382 760 392 840" stroke-width="3"/>
+    <path d="M 420 690 C 410 730 412 780 424 830" stroke-width="2"/>
+    <path d="M 238 600 C 250 612 258 630 262 652" stroke-width="2"/>
+  </g>
+  <rect x="0" y="540" width="600" height="360" fill="url(#side-doyoon-angry)" clip-path="url(#torso-doyoon-angry)"/>
+  <ellipse cx="194" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <ellipse cx="406" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z" fill="#f8e0cf" stroke="#5b3a33" stroke-width="2"/>
+  <g clip-path="url(#face-doyoon-angry)">
+    <rect x="180" y="200" width="240" height="300" fill="url(#faceShade-doyoon-angry)"/>
+    <path d="M 210 300 C 214 400 250 446 300 470 C 260 430 236 380 230 300 Z" fill="#e6bea6" opacity="0.25"/>
+    <rect x="180" y="200" width="240" height="300" fill="url(#side-doyoon-angry)"/>
+    <ellipse cx="300" cy="312" rx="110" ry="20" fill="#e6bea6" opacity="0.45" filter="url(#soft-doyoon-angry)"/>
+    <ellipse cx="262" cy="372" rx="14" ry="6" fill="#fffaf3" opacity="0.35" filter="url(#soft-doyoon-angry)"/>
+  </g>
+  <g filter="url(#soft-doyoon-angry)" opacity="0.08">
+    <ellipse cx="240" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+    <ellipse cx="360" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+  </g>
+  
+  <clipPath id="eye-doyoon-angry-l"><path d="M 275 340 C 269 336, 229 324.3, 215 334 C 223 357, 265 357, 275 340 Z"/></clipPath>
+    <path d="M 275 340 C 269 336, 229 324.3, 215 334 C 223 357, 265 357, 275 340 Z" fill="#fffdfb"/>
+    <g clip-path="url(#eye-doyoon-angry-l)">
+      <path d="M 265 317 H 225 V 336 H 265 Z" fill="#e6bea6" opacity="0.35"/>
+      <ellipse cx="245" cy="341" rx="16.34" ry="21.28" fill="url(#iris-doyoon-angry)"/>
+      <ellipse cx="245" cy="343" rx="7.6000000000000005" ry="10.450000000000001" fill="#241e1a"/>
+      <ellipse cx="245" cy="326.75" rx="18.05" ry="9.5" fill="#1a0f0c" opacity="0.32"/>
+      <ellipse cx="245" cy="352.78" rx="11.4" ry="5.32" fill="#ffffff" opacity="0.18"/>
+      <circle cx="238" cy="332" r="5.7" fill="#ffffff"/>
+      <circle cx="252" cy="350" r="2.47" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <path d="M 277 341 C 269 334, 229 321.3, 211 333" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+    
+    
+    <path d="M 265 356 Q 245 361 221 351" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.55"/>
+  <clipPath id="eye-doyoon-angry-r"><path d="M 325 340 C 331 336, 371 324.3, 385 334 C 377 357, 335 357, 325 340 Z"/></clipPath>
+    <path d="M 325 340 C 331 336, 371 324.3, 385 334 C 377 357, 335 357, 325 340 Z" fill="#fffdfb"/>
+    <g clip-path="url(#eye-doyoon-angry-r)">
+      <path d="M 315 317 H 395 V 336 H 315 Z" fill="#e6bea6" opacity="0.35"/>
+      <ellipse cx="355" cy="341" rx="16.34" ry="21.28" fill="url(#iris-doyoon-angry)"/>
+      <ellipse cx="355" cy="343" rx="7.6000000000000005" ry="10.450000000000001" fill="#241e1a"/>
+      <ellipse cx="355" cy="326.75" rx="18.05" ry="9.5" fill="#1a0f0c" opacity="0.32"/>
+      <ellipse cx="355" cy="352.78" rx="11.4" ry="5.32" fill="#ffffff" opacity="0.18"/>
+      <circle cx="348" cy="332" r="5.7" fill="#ffffff"/>
+      <circle cx="362" cy="350" r="2.47" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <path d="M 323 341 C 331 334, 371 321.3, 389 333" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+    
+    
+    <path d="M 335 356 Q 355 361 379 351" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.55"/>
+  <path d="M 301 372 q -4 9 1 12" fill="none" stroke="#5b3a33" stroke-width="1.8" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 285 421 Q 300 417 315 422" fill="none" stroke="#a64b52" stroke-width="3" stroke-linecap="round"/>
+  
+  <path d="M 190 300 C 178 190 250 128 304 130 C 362 132 428 190 412 300 C 404 280 398 268 392 262 C 388 280 380 290 370 296 C 368 274 362 258 352 248 C 344 272 330 286 314 292 C 316 270 312 254 304 244 C 294 268 276 284 256 292 C 260 272 258 258 252 250 C 240 272 222 290 206 298 C 206 284 204 274 200 268 C 196 280 192 292 190 300 Z" fill="url(#hair-doyoon-angry)"/>
+        <path d="M 192 280 C 184 320 188 352 198 372 C 200 346 200 316 204 292 Z" fill="url(#hair-doyoon-angry)"/>
+        <path d="M 410 280 C 418 320 414 352 404 372 C 402 346 402 316 398 292 Z" fill="url(#hair-doyoon-angry)"/>
+        <path d="M 232 170 C 262 150 330 148 368 166" fill="none" stroke="#474c57" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <g fill="none" stroke="#474c57" stroke-linecap="round" opacity="0.35">
+    <path d="M 246 160 C 236 200 232 240 236 268" stroke-width="2"/>
+    <path d="M 330 158 C 342 196 348 232 344 262" stroke-width="2"/>
+    <path d="M 214 196 C 204 236 202 270 206 300" stroke-width="1.6"/>
+  </g>
+  <g opacity="0.78"><path d="M 271 303 Q 241 286 215 293" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/><path d="M 329 303 Q 359 286 385 293" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/></g>
+  
+</g><rect y="300" width="300" height="30" fill="#f3e6d6"/><text x="150" y="321" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#5b3a33">angry</text></g><g transform="translate(900 340)"><rect width="300" height="330" fill="#fffaf4" stroke="#eadfce"/><g transform="translate(-75 -40) scale(0.75)">
+  <defs>
+    <radialGradient id="iris-doyoon-affectionate" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#5a5048" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#5a5048"/>
+      <stop offset="100%" stop-color="#241e1a"/>
+    </radialGradient>
+    <linearGradient id="faceShade-doyoon-affectionate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e6bea6" stop-opacity="0.9"/>
+      <stop offset="28%" stop-color="#e6bea6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="face-doyoon-affectionate"><path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z"/></clipPath>
+    <clipPath id="torso-doyoon-affectionate"><path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z"/></clipPath>
+    <linearGradient id="hair-doyoon-affectionate" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#474c57"/>
+      <stop offset="30%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <linearGradient id="hairBack-doyoon-affectionate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <!-- 주광은 왼쪽 위(서점 조명). 오른쪽으로 갈수록 그늘이 진다 -->
+    <linearGradient id="side-doyoon-affectionate" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff6e8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3a1f2a" stop-opacity="0.28"/>
+    </linearGradient>
+    <filter id="soft-doyoon-affectionate" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <path d="M 300 116 C 170 116 168 250 182 330 L 418 330 C 432 250 430 116 300 116 Z" fill="url(#hairBack-doyoon-affectionate)"/>
+  <path d="M 262 430 L 258 548 L 342 548 L 338 430 Z" fill="#f8e0cf"/>
+    <path d="M 262 450 Q 300 486 338 450 L 338 470 Q 300 500 262 470 Z" fill="#e6bea6" opacity="0.7"/>
+    <path d="M 324 440 L 330 546" stroke="#e6bea6" stroke-width="10" opacity="0.45"/>
+        <path d="M 112 900 C 112 690 152 600 250 548 L 350 548 C 448 600 488 690 488 900 Z" fill="#3d4a5c"/>
+        <path d="M 252 548 L 300 660 L 348 548 Z" fill="#f4f5f7"/>
+        <path d="M 262 548 L 282 600 L 300 560 L 318 600 L 338 548" fill="#f4f5f7" stroke="#d9dce2" stroke-width="2"/>
+        <path d="M 250 548 L 300 700 L 222 620 Z" fill="#2b3544"/>
+        <path d="M 350 548 L 300 700 L 378 620 Z" fill="#2b3544"/>
+        <path d="M 300 700 L 300 900" stroke="#2b3544" stroke-width="3"/>
+        <g fill="none" stroke="#2b3544" stroke-linecap="round" opacity="0.45">
+    <path d="M 205 640 C 222 690 228 750 222 820" stroke-width="2.5"/>
+    <path d="M 392 628 C 380 690 382 760 392 840" stroke-width="3"/>
+    <path d="M 420 690 C 410 730 412 780 424 830" stroke-width="2"/>
+    <path d="M 238 600 C 250 612 258 630 262 652" stroke-width="2"/>
+  </g>
+  <rect x="0" y="540" width="600" height="360" fill="url(#side-doyoon-affectionate)" clip-path="url(#torso-doyoon-affectionate)"/>
+  <ellipse cx="194" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <ellipse cx="406" cy="345" rx="13" ry="24" fill="#f8e0cf" stroke="#5b3a33" stroke-width="1.5" opacity="0.95"/>
+  <path d="M 196 296 C 194 380 222 436 300 474 C 378 436 406 380 404 296 C 404 196 196 196 196 296 Z" fill="#f8e0cf" stroke="#5b3a33" stroke-width="2"/>
+  <g clip-path="url(#face-doyoon-affectionate)">
+    <rect x="180" y="200" width="240" height="300" fill="url(#faceShade-doyoon-affectionate)"/>
+    <path d="M 210 300 C 214 400 250 446 300 470 C 260 430 236 380 230 300 Z" fill="#e6bea6" opacity="0.25"/>
+    <rect x="180" y="200" width="240" height="300" fill="url(#side-doyoon-affectionate)"/>
+    <ellipse cx="300" cy="312" rx="110" ry="20" fill="#e6bea6" opacity="0.45" filter="url(#soft-doyoon-affectionate)"/>
+    <ellipse cx="262" cy="372" rx="14" ry="6" fill="#fffaf3" opacity="0.35" filter="url(#soft-doyoon-affectionate)"/>
+  </g>
+  <g filter="url(#soft-doyoon-affectionate)" opacity="0.45">
+    <ellipse cx="240" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+    <ellipse cx="360" cy="386" rx="27" ry="11" fill="#f48f8f"/>
+  </g>
+  <g stroke="#e57373" stroke-width="2" opacity="0.55" stroke-linecap="round"><path d="M 226 384 l 6 -8"/><path d="M 238 386 l 6 -8"/><path d="M 250 388 l 6 -8"/><path d="M 350 388 l 6 -8"/><path d="M 362 386 l 6 -8"/><path d="M 374 384 l 6 -8"/></g>
+  <clipPath id="eye-doyoon-affectionate-l"><path d="M 275 340 C 269 328, 229 328, 215 334 C 223 357, 265 357, 275 340 Z"/></clipPath>
+    <path d="M 275 340 C 269 328, 229 328, 215 334 C 223 357, 265 357, 275 340 Z" fill="#fffdfb"/>
+    <g clip-path="url(#eye-doyoon-affectionate-l)">
+      <path d="M 265 318 H 225 V 337 H 265 Z" fill="#e6bea6" opacity="0.35"/>
+      <ellipse cx="245" cy="343" rx="18.06" ry="23.520000000000003" fill="url(#iris-doyoon-affectionate)"/>
+      <ellipse cx="245" cy="345" rx="8.4" ry="11.55" fill="#241e1a"/>
+      <ellipse cx="245" cy="327.25" rx="19.95" ry="10.5" fill="#1a0f0c" opacity="0.32"/>
+      <ellipse cx="245" cy="356.02" rx="12.6" ry="5.880000000000001" fill="#ffffff" opacity="0.18"/>
+      <circle cx="238" cy="334" r="6.3" fill="#ffffff"/>
+      <circle cx="252" cy="352" r="2.73" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <path d="M 277 341 C 269 326, 229 325, 211 333" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 271 319 C 263 310, 231 310, 217 324" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.35" stroke-linecap="round"/>
+    
+    <path d="M 265 356 Q 245 361 221 351" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.55"/>
+  <clipPath id="eye-doyoon-affectionate-r"><path d="M 325 340 C 331 328, 371 328, 385 334 C 377 357, 335 357, 325 340 Z"/></clipPath>
+    <path d="M 325 340 C 331 328, 371 328, 385 334 C 377 357, 335 357, 325 340 Z" fill="#fffdfb"/>
+    <g clip-path="url(#eye-doyoon-affectionate-r)">
+      <path d="M 315 318 H 395 V 337 H 315 Z" fill="#e6bea6" opacity="0.35"/>
+      <ellipse cx="355" cy="343" rx="18.06" ry="23.520000000000003" fill="url(#iris-doyoon-affectionate)"/>
+      <ellipse cx="355" cy="345" rx="8.4" ry="11.55" fill="#241e1a"/>
+      <ellipse cx="355" cy="327.25" rx="19.95" ry="10.5" fill="#1a0f0c" opacity="0.32"/>
+      <ellipse cx="355" cy="356.02" rx="12.6" ry="5.880000000000001" fill="#ffffff" opacity="0.18"/>
+      <circle cx="348" cy="334" r="6.3" fill="#ffffff"/>
+      <circle cx="362" cy="352" r="2.73" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <path d="M 323 341 C 331 326, 371 325, 389 333" fill="none" stroke="#2a1b18" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 329 319 C 337 310, 369 310, 383 324" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.35" stroke-linecap="round"/>
+    
+    <path d="M 335 356 Q 355 361 379 351" fill="none" stroke="#5b3a33" stroke-width="1.6" opacity="0.55"/>
+  <path d="M 301 372 q -4 9 1 12" fill="none" stroke="#5b3a33" stroke-width="1.8" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 285 415 Q 300 429 315 415" fill="none" stroke="#a64b52" stroke-width="2.8" stroke-linecap="round"/>
+  
+  <path d="M 190 300 C 178 190 250 128 304 130 C 362 132 428 190 412 300 C 404 280 398 268 392 262 C 388 280 380 290 370 296 C 368 274 362 258 352 248 C 344 272 330 286 314 292 C 316 270 312 254 304 244 C 294 268 276 284 256 292 C 260 272 258 258 252 250 C 240 272 222 290 206 298 C 206 284 204 274 200 268 C 196 280 192 292 190 300 Z" fill="url(#hair-doyoon-affectionate)"/>
+        <path d="M 192 280 C 184 320 188 352 198 372 C 200 346 200 316 204 292 Z" fill="url(#hair-doyoon-affectionate)"/>
+        <path d="M 410 280 C 418 320 414 352 404 372 C 402 346 402 316 398 292 Z" fill="url(#hair-doyoon-affectionate)"/>
+        <path d="M 232 170 C 262 150 330 148 368 166" fill="none" stroke="#474c57" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <g fill="none" stroke="#474c57" stroke-linecap="round" opacity="0.35">
+    <path d="M 246 160 C 236 200 232 240 236 268" stroke-width="2"/>
+    <path d="M 330 158 C 342 196 348 232 344 262" stroke-width="2"/>
+    <path d="M 214 196 C 204 236 202 270 206 300" stroke-width="1.6"/>
+  </g>
+  <g opacity="0.78"><path d="M 271 289 Q 241 282 215 298" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/><path d="M 329 289 Q 359 282 385 298" fill="none" stroke="#121418" stroke-width="6" stroke-linecap="round" opacity="0.9"/></g>
+  
+</g><rect y="300" width="300" height="30" fill="#f3e6d6"/><text x="150" y="321" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#5b3a33">affectionate</text></g></g>
+</svg>
