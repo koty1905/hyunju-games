@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { useGame } from "../store/game";
 import { deleteSave, listSaves, MANUAL_SLOTS, SLOT_LABEL, wipeAll, type SaveMeta, type SlotId, type Volumes } from "../lib/storage";
-import { bgUrl, charUrl } from "../lib/assets";
+import { bgUrl, charUrl, portraitUrl } from "../lib/assets";
 import { useAutoFocus } from "../lib/input";
 import { emit } from "../lib/events";
 import { CodeForm } from "./GameScreen";
@@ -74,6 +74,9 @@ export function TitleScreen() {
             이어하기
           </button>
           <div className="flex gap-3">
+            <button className="btn-focus rounded-full bg-white/10 px-4 py-2 text-white/90" onClick={() => s.push("daily")} data-testid="open-daily">
+              윤서의 하루
+            </button>
             <button className="btn-focus rounded-full bg-white/10 px-4 py-2 text-white/90" onClick={() => s.push("album")}>
               추억 앨범
             </button>
@@ -105,7 +108,7 @@ function Thumb({ meta }: { meta?: SaveMeta }) {
   return (
     <div className="relative h-full w-full overflow-hidden">
       <img src={bgUrl(meta.thumb.background)} alt="" className="absolute inset-0 h-full w-full object-cover" />
-      {meta.thumb.character && <img src={charUrl(meta.thumb.character, meta.thumb.expression)} alt="" className="absolute bottom-0 left-1/2 h-[135%] max-w-none -translate-x-1/2 translate-y-[22%]" />}
+      {meta.thumb.character && <img src={portraitUrl(meta.thumb.character, meta.thumb.expression, meta.thumb.background)} alt="" className="absolute bottom-0 left-1/2 h-[135%] max-w-none -translate-x-1/2 translate-y-[22%]" />}
       {night && <div className="absolute inset-0 bg-[#141a38]/30" />}
     </div>
   );

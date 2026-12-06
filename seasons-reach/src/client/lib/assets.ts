@@ -1,5 +1,7 @@
-// 에셋 목록. public/assets/manifest.json의 경로를 바꾸면 임시 SVG를 실제 일러스트로 교체할 수 있다.
+/// <reference types="vite/client" />
+// 기본 배경은 manifest, 확정된 PNG 인물·장면은 아래의 일러스트 경로를 사용한다.
 import type { Expression } from "../../shared/schema";
+import type { Presentation } from "../../engine/state";
 
 interface Manifest {
   characters: Record<string, Record<string, string>>;
@@ -22,7 +24,31 @@ export function bgUrl(id: string): string {
 }
 
 export function charUrl(id: string, expr: Expression): string {
+  if (id === "seoyeon") return illustrationUrl(`seoyeon-${expr === "neutral" ? "default" : expr}`);
+  if (expr === "neutral" && ["jiwoo", "harin", "doyoon"].includes(id)) return illustrationUrl(`${id}-default`);
   return base + (manifest?.characters[id]?.[expr] ?? `assets/characters/${id}/${expr}.svg`);
+}
+
+export function illustrationUrl(id: string): string {
+  return `${base}assets/illustrations/${id}.png`;
+}
+
+// 차분한 대화에서만 추천·외출 자세를 쓰고, 갈등 장면에서는 해당 표정을 우선한다.
+// 저장 썸네일과 본 무대에서 같은 선택 규칙을 쓴다.
+export function portraitUrl(id: string, expr: Expression, background: string): string {
+  if (id === "seoyeon" && ["neutral", "happy", "shy", "affectionate"].includes(expr)) {
+    if (background.startsWith("street")) return illustrationUrl("seoyeon-rain");
+    if (background === "bookstore_evening" && expr !== "shy") return illustrationUrl("seoyeon-recommend");
+  }
+  return charUrl(id, expr);
+}
+
+export function stageIllustration(p: Pick<Presentation, "background" | "character" | "music">): string | null {
+  // 같은 배경을 쓰는 약속 불이행 장면과 구별하고, 문장마다 표정이 바뀌어도 차림을 유지한다.
+  if (p.character === "seoyeon" && p.background === "bookstore_reading" && p.music === "reading") {
+    return illustrationUrl("seoyeon-reading");
+  }
+  return null;
 }
 
 export function sheetUrl(id: string): string {
@@ -34,9 +60,9 @@ export const CG: Record<string, { background: string; character?: string; expres
   cg_card: { background: "bookstore_evening" },
   cg_tea: { background: "bookstore_counter", character: "seoyeon", expression: "happy" },
   cg_door: { background: "street_night", character: "seoyeon", expression: "neutral" },
-  cg_reading: { background: "bookstore_reading", character: "seoyeon", expression: "affectionate" },
+  cg_reading: { background: "bookstore_reading", character: "seoyeon", expression: "affectionate", image: illustrationUrl("seoyeon-reading") },
   cg_empty_chair: { background: "bookstore_reading", character: "seoyeon", expression: "sad" },
-  cg_end_next: { background: "bookstore_night", character: "seoyeon", expression: "affectionate" },
+  cg_end_next: { background: "bookstore_night", character: "seoyeon", expression: "affectionate", image: illustrationUrl("seoyeon-reading") },
   cg_end_umbrella: { background: "street_night", character: "seoyeon", expression: "shy" },
   cg_end_after: { background: "street_rain" },
 };

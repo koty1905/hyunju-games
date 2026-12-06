@@ -34,7 +34,7 @@ import { emit } from "../lib/events";
 
 // 화면은 스택으로 관리한다 (game-ui-ux 스킬). 맨 위 화면만 입력을 받고, 닫으면 아래 화면으로 돌아간다.
 // menu와 backlog는 게임 위에 겹쳐 뜨는 모달이다.
-export type Screen = "title" | "slots" | "setup" | "map" | "game" | "record" | "album" | "settings" | "ending" | "menu" | "backlog";
+export type Screen = "title" | "slots" | "setup" | "map" | "game" | "record" | "album" | "daily" | "settings" | "ending" | "menu" | "backlog";
 export const MODAL_SCREENS: Screen[] = ["menu", "backlog"];
 
 type PendingTurn = { kind: "free"; start: FreeTurnStart } | { kind: "choice"; start: ChoiceFreeStart };

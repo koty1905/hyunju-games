@@ -9,6 +9,7 @@ import { textboxControl } from "./components/TextBox";
 import { BacklogModal, currentOptions, GameScreen, MenuModal } from "./screens/GameScreen";
 import { SettingsScreen, SetupScreen, SlotsScreen, TitleScreen } from "./screens/MenuScreens";
 import { AlbumScreen, CityMapScreen, EndingScreen, RecordScreen } from "./screens/WorldScreens";
+import { DailyScreen } from "./screens/DailyScreen";
 
 const EXTERIOR = (bg: string) => bg.startsWith("street") || bg === "riverside" || bg === "alley" || bg === "cinema";
 
@@ -161,6 +162,8 @@ function renderScreen(screen: Screen) {
       return <RecordScreen />;
     case "album":
       return <AlbumScreen />;
+    case "daily":
+      return <DailyScreen />;
     case "settings":
       return <SettingsScreen />;
     case "ending":
