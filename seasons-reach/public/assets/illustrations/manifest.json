@@ -1,0 +1,446 @@
+{
+  "version": 1,
+  "created_at": "2026-12-06",
+  "tool": "OpenAI image_gen (built-in)",
+  "prompts": "docs/ART-PROMPTS.json",
+  "approved_identity": "서연·지우 v2, 하린·도윤 v3",
+  "assets": [
+    {
+      "id": "doyoon-default",
+      "path": "assets/illustrations/doyoon-default.png",
+      "role": "approved-portrait",
+      "character": "doyoon",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 1931110,
+      "sha256": "3e4a3177f8fd659289da30cdd6d6e70e2f0af320a275d55a36d6a9c04026f357",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "doyoon-office",
+      "path": "assets/illustrations/doyoon-office.png",
+      "role": "sprite",
+      "character": "doyoon",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 1964767,
+      "sha256": "c6cfe4533a6299ac3c4498135d66824bfabcc2ba57a0a3410a5dec0c566f4d36",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "doyoon-sketch",
+      "path": "assets/illustrations/doyoon-sketch.png",
+      "role": "scene",
+      "character": "doyoon",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "transparent": false,
+      "bytes": 2680305,
+      "sha256": "92dd0ae230ab56faa0dabba2abaf8279a3eeb397396679a7e742bc9ad105e0ab",
+      "checks": {
+        "corner_alpha": 255,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "doyoon-weekend",
+      "path": "assets/illustrations/doyoon-weekend.png",
+      "role": "sprite",
+      "character": "doyoon",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2219474,
+      "sha256": "775b124f4e05fa0cb1065b8109a232a95c57967dfaaf265cb5817cfb5b3685d3",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "harin-cinema",
+      "path": "assets/illustrations/harin-cinema.png",
+      "role": "sprite",
+      "character": "harin",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2149876,
+      "sha256": "10031a839a79d957e64b092c4ea34da7559249b858720a3d8a8960554bdac20a",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "harin-credits",
+      "path": "assets/illustrations/harin-credits.png",
+      "role": "scene",
+      "character": "harin",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "transparent": false,
+      "bytes": 2215915,
+      "sha256": "21dbd8e5f6d23c5ce10663645b6de5f420411389f21d29a746fc846d38b3fe68",
+      "checks": {
+        "corner_alpha": 255,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "harin-default",
+      "path": "assets/illustrations/harin-default.png",
+      "role": "approved-portrait",
+      "character": "harin",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2138939,
+      "sha256": "6f05754b432f5d77d21e3355473ab2aaa08895866dcf1c1b5d9e58e799a28b98",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "harin-fieldwork",
+      "path": "assets/illustrations/harin-fieldwork.png",
+      "role": "sprite",
+      "character": "harin",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2325546,
+      "sha256": "d5d5334dc7f2388e7481dc1d25b81031353efc8233a1c959c91b32d6554ef56f",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "jiwoo-casual",
+      "path": "assets/illustrations/jiwoo-casual.png",
+      "role": "sprite",
+      "character": "jiwoo",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2477028,
+      "sha256": "61f081d7f71d0490eca877928ffc83938938910f02937fbbec5280e78aa61a55",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "jiwoo-default",
+      "path": "assets/illustrations/jiwoo-default.png",
+      "role": "approved-portrait",
+      "character": "jiwoo",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2317910,
+      "sha256": "6a6ab14e71d1b58729640dadb627f6352b2ced1672b854c5a38a409b931f2f35",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "jiwoo-roasting",
+      "path": "assets/illustrations/jiwoo-roasting.png",
+      "role": "scene",
+      "character": "jiwoo",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "transparent": false,
+      "bytes": 2519921,
+      "sha256": "e6c3c4b627e261cb01dadd5b1a4e0d7a5c80c65a6b07647b2268f1ff7da46e29",
+      "checks": {
+        "corner_alpha": 255,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "jiwoo-running",
+      "path": "assets/illustrations/jiwoo-running.png",
+      "role": "sprite",
+      "character": "jiwoo",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2338024,
+      "sha256": "7ccbc660e19ebecb9161cbab6bcbad62ea1241be96a20fba6be58fe85d38137f",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "seoyeon-affectionate",
+      "path": "assets/illustrations/seoyeon-affectionate.png",
+      "role": "expression",
+      "character": "seoyeon",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2177551,
+      "sha256": "1600aadc8b9c76db421ca3347c6f2a1b24ceb8eaa63daacbda130550fce43ace",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "seoyeon-angry",
+      "path": "assets/illustrations/seoyeon-angry.png",
+      "role": "expression",
+      "character": "seoyeon",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2176148,
+      "sha256": "52e5c25504ab3e644d01155cfe482bf41fc833fdfbdd83da1d50a1170323c10d",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "seoyeon-default",
+      "path": "assets/illustrations/seoyeon-default.png",
+      "role": "approved-portrait",
+      "character": "seoyeon",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2272310,
+      "sha256": "3ecab256ef2bef5131a6052b2e89d0a93399e566b96262241c1e6df7c1482b54",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "seoyeon-happy",
+      "path": "assets/illustrations/seoyeon-happy.png",
+      "role": "expression",
+      "character": "seoyeon",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2180492,
+      "sha256": "bee3513566d278a08c8c8899ab643ae4c47baeb5aa58087b2eb6d6de08cbd1c6",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "seoyeon-rain",
+      "path": "assets/illustrations/seoyeon-rain.png",
+      "role": "sprite",
+      "character": "seoyeon",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2130163,
+      "sha256": "646e3f87a50e228ddf3fa2d524c54c39f7781a7be620b3c2c5dd3204edfd000a",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "seoyeon-reading",
+      "path": "assets/illustrations/seoyeon-reading.png",
+      "role": "scene",
+      "character": "seoyeon",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "transparent": false,
+      "bytes": 2427424,
+      "sha256": "2145693af58fc5b81e8c1cbd7a6b8514f69f773049dc660f5254f6169d42766b",
+      "checks": {
+        "corner_alpha": 255,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "seoyeon-recommend",
+      "path": "assets/illustrations/seoyeon-recommend.png",
+      "role": "sprite",
+      "character": "seoyeon",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2394101,
+      "sha256": "ee3bf58812aff5a62edb303f688c41994d3070e7fbf93058b464812ed2ef31c4",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "seoyeon-sad",
+      "path": "assets/illustrations/seoyeon-sad.png",
+      "role": "expression",
+      "character": "seoyeon",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2144033,
+      "sha256": "783bc644dc7730e719401b91a73c4cea043ec968cd9df4a566134eea32fe5695",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "seoyeon-shy",
+      "path": "assets/illustrations/seoyeon-shy.png",
+      "role": "expression",
+      "character": "seoyeon",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2126067,
+      "sha256": "e5c464949588722d16d8e4245e95be5b966b50e5b0a471025db66e4d13106109",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "seoyeon-surprised",
+      "path": "assets/illustrations/seoyeon-surprised.png",
+      "role": "expression",
+      "character": "seoyeon",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2171033,
+      "sha256": "2665badc5a930bf1ca6dafb5bb26cebaa4d71a18d99c81c39ede7d92fb18745d",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    },
+    {
+      "id": "seoyeon-worried",
+      "path": "assets/illustrations/seoyeon-worried.png",
+      "role": "expression",
+      "character": "seoyeon",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "transparent": true,
+      "bytes": 2186001,
+      "sha256": "3f807dd3b500b10a25a0b6a945415b2253a1cd5ad146b815dadc862bac68aad5",
+      "checks": {
+        "corner_alpha": 0,
+        "dimensions_verified": true,
+        "visually_reviewed": true,
+        "in_engine_reviewed": true
+      }
+    }
+  ]
+}

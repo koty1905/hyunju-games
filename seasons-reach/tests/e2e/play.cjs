@@ -25,7 +25,8 @@ async function shot(page, name) {
 async function startServer() {
   const proc = spawn(process.execPath, [path.join(root, "node_modules/tsx/dist/cli.mjs"), "server/index.ts"], {
     cwd: root,
-    detached: true,
+    detached: process.platform !== "win32",
+    windowsHide: true,
     env: { ...process.env, NODE_ENV: "production", AI_PROVIDER: "offline", API_PORT: String(PORT) },
     stdio: ["ignore", "pipe", "inherit"],
   });
@@ -400,7 +401,7 @@ async function readerRun(browser) {
 
 (async () => {
   const server = await startServer();
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
   try {
     await desktopFullRun(browser);
     await saveLoadRun(browser);
@@ -413,7 +414,8 @@ async function readerRun(browser) {
     console.error(e);
   } finally {
     await browser.close();
-    process.kill(-server.pid, "SIGTERM");
+    if (process.platform === "win32") server.kill();
+    else process.kill(-server.pid, "SIGTERM");
   }
   console.log(failures ? `\n실패 ${failures}건` : "\n모든 종단 간 검사 통과");
   process.exit(failures ? 1 : 0);

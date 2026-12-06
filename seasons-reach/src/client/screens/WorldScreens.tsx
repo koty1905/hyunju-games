@@ -8,7 +8,7 @@ import { describeAttitude, STAGE_LABEL } from "../../engine/relationship";
 import { whereIs } from "../../engine/schedule";
 import { factToText } from "../../engine/turn";
 import { useGame } from "../store/game";
-import { bgUrl, CG, charUrl, sheetUrl } from "../lib/assets";
+import { bgUrl, CG, charUrl } from "../lib/assets";
 import { Header, Shell } from "./MenuScreens";
 import { useAutoFocus } from "../lib/input";
 
@@ -93,6 +93,7 @@ export function CityMapScreen() {
           ))}
         </details>
         <div className="mt-auto flex gap-2">
+          <button className="flex-1 rounded-full bg-white px-3 py-2 text-[13px] text-ink shadow" onClick={() => s.push("daily")}>윤서의 하루</button>
           <button className="flex-1 rounded-full bg-white px-3 py-2 text-[13px] text-ink shadow" onClick={() => s.push("record")}>
             관계 기록
           </button>
@@ -258,14 +259,8 @@ export function AlbumScreen() {
         })}
       </div>
       <div className="mx-auto w-full max-w-4xl px-4 pb-6">
-        <h3 className="mb-2 font-serif text-white">인물 디자인 시트</h3>
-        <div className="grid grid-cols-2 gap-2 md:grid-cols-4">
-          {CHARACTER_IDS.map((id) => (
-            <a key={id} href={sheetUrl(id)} target="_blank" rel="noreferrer" className="rounded-xl bg-white/90 p-2 text-center text-[13px] text-ink">
-              {CHARACTERS[id].name}
-            </a>
-          ))}
-        </div>
+        <h3 className="mb-2 font-serif text-white">다른 날, 다른 모습</h3>
+        <button onClick={() => s.push("daily")} className="btn-focus rounded-xl bg-white/90 px-5 py-3 text-[14px] text-ink">윤서의 하루 만나기 →</button>
       </div>
       {open && (
         <div className="fade-in fixed inset-0 z-40 flex flex-col items-center justify-center gap-3 bg-black/85 p-4" onClick={() => setOpen(null)}>

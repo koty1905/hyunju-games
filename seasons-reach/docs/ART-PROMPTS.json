@@ -1,0 +1,208 @@
+{
+  "tool": "OpenAI image_gen (built-in)",
+  "date": "2026-12-06",
+  "assets": [
+    {
+      "id": "seoyeon-recommend",
+      "character": "seoyeon",
+      "kind": "sprite",
+      "title": "책을 권하는 서연",
+      "background": "bookstore_evening",
+      "outfit": "cream",
+      "prompt": "Use case: identity-preserve. Asset for the Korean contemporary literary-romance visual novel \"너에게 닿는 계절\".\nInput image1 is the approved CHARACTER IDENTITY reference. Preserve this EXACT adult face, eye shape, nose, jaw, skin tone, hairstyle/color and natural body proportions. The cast has already been refined: do not exaggerate faces, necks, shoulders or muscles, and do not turn different people into the same generic model.\nKeep the polished warm hand-drawn2D visual-novel art with delicate linework, subtle painterly-cel shading, natural fabric texture and finely drawn hair. New pose and outfit as specified below. Natural anatomically correct hands, restrained believable expressions. Original character design; no named artist imitation. No lettering, logos, signatures, collage or multiple versions.\n\nFormat: ONE isolated character sprite, portrait2:3,1024x1536 preferred, genuine fully transparent alpha background. Eye-level, head through upper thighs, complete hair and both shoulders/arms inside clear transparent side margins. Bottom-center anchor. No scenery, ground, card or colored haze outside silhouette. Warm soft upper-left key light, fine cool shadows. The pose must differ clearly from the reference's idle standing pose.\nHan Seoyeon,27, petite softly rounded build, kind soft oval face, small gently downturned brown eyes, long dark-brown low ponytail and brass clip. Same cream knit cardigan, ivory blouse, muted terracotta skirt. New pose: one forearm extends toward viewer offering an open slim book supported in one hand while the other index finger gently indicates a page. Elbows plausibly bent, shoulders relaxed, a small welcoming smile, head gently tilted. No printed text on book pages.",
+      "reference": "assets/illustrations/seoyeon-default.png",
+      "transparent_background": true
+    },
+    {
+      "id": "seoyeon-rain",
+      "character": "seoyeon",
+      "kind": "sprite",
+      "title": "비 갠 골목의 서연",
+      "background": "street_rain",
+      "outfit": "trench",
+      "prompt": "Use case: identity-preserve. Asset for the Korean contemporary literary-romance visual novel \"너에게 닿는 계절\".\nInput image1 is the approved CHARACTER IDENTITY reference. Preserve this EXACT adult face, eye shape, nose, jaw, skin tone, hairstyle/color and natural body proportions. The cast has already been refined: do not exaggerate faces, necks, shoulders or muscles, and do not turn different people into the same generic model.\nKeep the polished warm hand-drawn2D visual-novel art with delicate linework, subtle painterly-cel shading, natural fabric texture and finely drawn hair. New pose and outfit as specified below. Natural anatomically correct hands, restrained believable expressions. Original character design; no named artist imitation. No lettering, logos, signatures, collage or multiple versions.\n\nFormat: ONE isolated character sprite, portrait2:3,1024x1536 preferred, genuine fully transparent alpha background. Eye-level, head through upper thighs, complete hair and both shoulders/arms inside clear transparent side margins. Bottom-center anchor. No scenery, ground, card or colored haze outside silhouette. Warm soft upper-left key light, fine cool shadows. The pose must differ clearly from the reference's idle standing pose.\nHan Seoyeon,27: preserve petite softly rounded body and exact approved soft face, long brown low ponytail and brass clip. New outfit: light oatmeal knee-length spring trench coat over a muted terracotta crewneck knit and dark chocolate skirt. New pose: standing turned three-quarters, looking back toward viewer, holding a CLOSED deep-brown umbrella by its curved handle at one side, free hand lightly touching coat lapel. Quiet closed-mouth smile, calm and natural. Umbrella stays within sprite frame. No rain or scenery; transparent sprite.",
+      "reference": "assets/illustrations/seoyeon-default.png",
+      "transparent_background": true
+    },
+    {
+      "id": "jiwoo-casual",
+      "character": "jiwoo",
+      "kind": "sprite",
+      "title": "지우의 쉬는 날",
+      "background": "alley",
+      "outfit": "linen",
+      "prompt": "Use case: identity-preserve. Asset for the Korean contemporary literary-romance visual novel \"너에게 닿는 계절\".\nInput image1 is the approved CHARACTER IDENTITY reference. Preserve this EXACT adult face, eye shape, nose, jaw, skin tone, hairstyle/color and natural body proportions. The cast has already been refined: do not exaggerate faces, necks, shoulders or muscles, and do not turn different people into the same generic model.\nKeep the polished warm hand-drawn2D visual-novel art with delicate linework, subtle painterly-cel shading, natural fabric texture and finely drawn hair. New pose and outfit as specified below. Natural anatomically correct hands, restrained believable expressions. Original character design; no named artist imitation. No lettering, logos, signatures, collage or multiple versions.\n\nFormat: ONE isolated character sprite, portrait2:3,1024x1536 preferred, genuine fully transparent alpha background. Eye-level, head through upper thighs, complete hair and both shoulders/arms inside clear transparent side margins. Bottom-center anchor. No scenery, ground, card or colored haze outside silhouette. Warm soft upper-left key light, fine cool shadows. The pose must differ clearly from the reference's idle standing pose.\nYoon Jiwoo,28: keep her broad round cheerful adult face, amber eyes, short light-chestnut bob, robust athletic arms and natural torso WITHOUT enlargement. New outfit: pale sage short-sleeved linen overshirt worn open over a simple off-white t-shirt, warm sand straight trousers, small plain crossbody bag. New pose: relaxed one hip shifted, one hand raised in a friendly wave beside her shoulder with all five fingers plausible, the other hand casually resting on bag strap; broad friendly natural smile. No apron or coffee props.",
+      "reference": "assets/illustrations/jiwoo-default.png",
+      "transparent_background": true
+    },
+    {
+      "id": "jiwoo-running",
+      "character": "jiwoo",
+      "kind": "sprite",
+      "title": "러닝을 마친 지우",
+      "background": "riverside",
+      "outfit": "running",
+      "prompt": "Use case: identity-preserve. Asset for the Korean contemporary literary-romance visual novel \"너에게 닿는 계절\".\nInput image1 is the approved CHARACTER IDENTITY reference. Preserve this EXACT adult face, eye shape, nose, jaw, skin tone, hairstyle/color and natural body proportions. The cast has already been refined: do not exaggerate faces, necks, shoulders or muscles, and do not turn different people into the same generic model.\nKeep the polished warm hand-drawn2D visual-novel art with delicate linework, subtle painterly-cel shading, natural fabric texture and finely drawn hair. New pose and outfit as specified below. Natural anatomically correct hands, restrained believable expressions. Original character design; no named artist imitation. No lettering, logos, signatures, collage or multiple versions.\n\nFormat: ONE isolated character sprite, portrait2:3,1024x1536 preferred, genuine fully transparent alpha background. Eye-level, head through upper thighs, complete hair and both shoulders/arms inside clear transparent side margins. Bottom-center anchor. No scenery, ground, card or colored haze outside silhouette. Warm soft upper-left key light, fine cool shadows. The pose must differ clearly from the reference's idle standing pose.\nYoon Jiwoo,28: same round face, amber eyes and short light-chestnut bob, sturdy athletic but ordinary adult build; do not add bodybuilder muscles. New outfit: muted terracotta lightweight zip running jacket over cream athletic shirt, straight dark-navy running pants; ordinary modest sportswear. New pose: just finished a run, one hand holds a small reusable water bottle low, other forearm brushes hair back from temple with elbow gently out, shoulders relaxed, warm slightly breathless smile. Frame all arms/hair within margins, no sweat graphics.",
+      "reference": "assets/illustrations/jiwoo-default.png",
+      "transparent_background": true
+    },
+    {
+      "id": "harin-cinema",
+      "character": "harin",
+      "kind": "sprite",
+      "title": "윤서극장의 하린",
+      "background": "cinema",
+      "outfit": "cinema",
+      "prompt": "Use case: identity-preserve. Asset for the Korean contemporary literary-romance visual novel \"너에게 닿는 계절\".\nInput image1 is the approved CHARACTER IDENTITY reference. Preserve this EXACT adult face, eye shape, nose, jaw, skin tone, hairstyle/color and natural body proportions. The cast has already been refined: do not exaggerate faces, necks, shoulders or muscles, and do not turn different people into the same generic model.\nKeep the polished warm hand-drawn2D visual-novel art with delicate linework, subtle painterly-cel shading, natural fabric texture and finely drawn hair. New pose and outfit as specified below. Natural anatomically correct hands, restrained believable expressions. Original character design; no named artist imitation. No lettering, logos, signatures, collage or multiple versions.\n\nFormat: ONE isolated character sprite, portrait2:3,1024x1536 preferred, genuine fully transparent alpha background. Eye-level, head through upper thighs, complete hair and both shoulders/arms inside clear transparent side margins. Bottom-center anchor. No scenery, ground, card or colored haze outside silhouette. Warm soft upper-left key light, fine cool shadows. The pose must differ clearly from the reference's idle standing pose.\nJung Harin,26: exact approved v3 naturally slim feminine adult body, gently oval face, normal neck, medium almond gray eyes, black jaw-length bob and round glasses. New outfit: charcoal theater-work cardigan over warm ivory blouse, muted dark plum straight skirt; simple blank small name badge. New pose: leaning forward slightly with one hand extended holding two plain unlettered movie ticket stubs, other hand near cardigan pocket. Reserved tiny friendly smile, not severe. No notebook or tote in hand, no cinema scenery.",
+      "reference": "assets/illustrations/harin-default.png",
+      "transparent_background": true
+    },
+    {
+      "id": "harin-fieldwork",
+      "character": "harin",
+      "kind": "sprite",
+      "title": "현장 조사 중인 하린",
+      "background": "alley",
+      "outfit": "fieldwork",
+      "prompt": "Use case: identity-preserve. Asset for the Korean contemporary literary-romance visual novel \"너에게 닿는 계절\".\nInput image1 is the approved CHARACTER IDENTITY reference. Preserve this EXACT adult face, eye shape, nose, jaw, skin tone, hairstyle/color and natural body proportions. The cast has already been refined: do not exaggerate faces, necks, shoulders or muscles, and do not turn different people into the same generic model.\nKeep the polished warm hand-drawn2D visual-novel art with delicate linework, subtle painterly-cel shading, natural fabric texture and finely drawn hair. New pose and outfit as specified below. Natural anatomically correct hands, restrained believable expressions. Original character design; no named artist imitation. No lettering, logos, signatures, collage or multiple versions.\n\nFormat: ONE isolated character sprite, portrait2:3,1024x1536 preferred, genuine fully transparent alpha background. Eye-level, head through upper thighs, complete hair and both shoulders/arms inside clear transparent side margins. Bottom-center anchor. No scenery, ground, card or colored haze outside silhouette. Warm soft upper-left key light, fine cool shadows. The pose must differ clearly from the reference's idle standing pose.\nJung Harin,26: exactly same approved v3 softly feminine oval face and NORMAL slim adult proportions, black bob and round glasses. New outfit: lightweight muted khaki jacket over an ivory crewneck shirt, dark indigo straight jeans; small canvas crossbody field bag. New pose: holding a small open plain field notebook at chest level in left hand and pencil in right, pausing from writing to look toward viewer with one eyebrow just gently raised in curiosity. Arms separated naturally, notebook blank with no legible writing. No extreme thinness, long neck or stern face.",
+      "reference": "assets/illustrations/harin-default.png",
+      "transparent_background": true
+    },
+    {
+      "id": "doyoon-office",
+      "character": "doyoon",
+      "kind": "sprite",
+      "title": "설계실의 도윤",
+      "background": "home_evening",
+      "outfit": "shirt",
+      "prompt": "Use case: identity-preserve. Asset for the Korean contemporary literary-romance visual novel \"너에게 닿는 계절\".\nInput image1 is the approved CHARACTER IDENTITY reference. Preserve this EXACT adult face, eye shape, nose, jaw, skin tone, hairstyle/color and natural body proportions. The cast has already been refined: do not exaggerate faces, necks, shoulders or muscles, and do not turn different people into the same generic model.\nKeep the polished warm hand-drawn2D visual-novel art with delicate linework, subtle painterly-cel shading, natural fabric texture and finely drawn hair. New pose and outfit as specified below. Natural anatomically correct hands, restrained believable expressions. Original character design; no named artist imitation. No lettering, logos, signatures, collage or multiple versions.\n\nFormat: ONE isolated character sprite, portrait2:3,1024x1536 preferred, genuine fully transparent alpha background. Eye-level, head through upper thighs, complete hair and both shoulders/arms inside clear transparent side margins. Bottom-center anchor. No scenery, ground, card or colored haze outside silhouette. Warm soft upper-left key light, fine cool shadows. The pose must differ clearly from the reference's idle standing pose.\nKang Doyoon,29: exactly approved v3 gentle handsome face, normal jaw, normal neck and balanced lean adult build; NOT the exaggerated muscular version. Neat black parted hair, brown eyes. New outfit: pale blue-gray button-up shirt with sleeves rolled to forearms, charcoal tailored trousers, simple dark belt. No coat or drawing tube. New pose: one forearm supports a slim sketchboard against waist while other holds pencil slightly raised as if explaining an idea; calm attentive gaze and subtle reassuring smile. Board has faint abstract nonlegible architectural lines. Natural ordinary forearms and hands, no bodybuilder mass.",
+      "reference": "assets/illustrations/doyoon-default.png",
+      "transparent_background": true
+    },
+    {
+      "id": "doyoon-weekend",
+      "character": "doyoon",
+      "kind": "sprite",
+      "title": "주말 산책의 도윤",
+      "background": "riverside",
+      "outfit": "weekend",
+      "prompt": "Use case: identity-preserve. Asset for the Korean contemporary literary-romance visual novel \"너에게 닿는 계절\".\nInput image1 is the approved CHARACTER IDENTITY reference. Preserve this EXACT adult face, eye shape, nose, jaw, skin tone, hairstyle/color and natural body proportions. The cast has already been refined: do not exaggerate faces, necks, shoulders or muscles, and do not turn different people into the same generic model.\nKeep the polished warm hand-drawn2D visual-novel art with delicate linework, subtle painterly-cel shading, natural fabric texture and finely drawn hair. New pose and outfit as specified below. Natural anatomically correct hands, restrained believable expressions. Original character design; no named artist imitation. No lettering, logos, signatures, collage or multiple versions.\n\nFormat: ONE isolated character sprite, portrait2:3,1024x1536 preferred, genuine fully transparent alpha background. Eye-level, head through upper thighs, complete hair and both shoulders/arms inside clear transparent side margins. Bottom-center anchor. No scenery, ground, card or colored haze outside silhouette. Warm soft upper-left key light, fine cool shadows. The pose must differ clearly from the reference's idle standing pose.\nKang Doyoon,29: preserve exact v3 softer adult face and naturally proportioned modestly broad shoulders, no square exaggerated jaw or huge neck. New outfit: soft light stone-gray fine-knit crewneck sweater, dark indigo straight jeans; folded navy light jacket draped over one forearm, no shirt collar or coat worn. New pose: turned three-quarters, one hand gently gesturing toward a place out of frame at waist height, free arm carrying folded jacket; relaxed warm closed-mouth smile. Natural lean adult torso, no massive chest or arms.",
+      "reference": "assets/illustrations/doyoon-default.png",
+      "transparent_background": true
+    },
+    {
+      "id": "seoyeon-reading",
+      "character": "seoyeon",
+      "kind": "scene",
+      "title": "목요 낭독회의 서연",
+      "background": "bookstore_reading",
+      "outfit": "reading",
+      "prompt": "Use case: identity-preserve. Asset for the Korean contemporary literary-romance visual novel \"너에게 닿는 계절\".\nInput image1 is the approved CHARACTER IDENTITY reference. Preserve this EXACT adult face, eye shape, nose, jaw, skin tone, hairstyle/color and natural body proportions. The cast has already been refined: do not exaggerate faces, necks, shoulders or muscles, and do not turn different people into the same generic model.\nKeep the polished warm hand-drawn2D visual-novel art with delicate linework, subtle painterly-cel shading, natural fabric texture and finely drawn hair. New pose and outfit as specified below. Natural anatomically correct hands, restrained believable expressions. Original character design; no named artist imitation. No lettering, logos, signatures, collage or multiple versions.\n\nFormat: ONE finished narrative scene illustration, LANDSCAPE16:9,1536x864 preferred, opaque detailed environmental background. Eye-level cinematic medium-wide frame, naturally include body/pose/environment, with the main face fully visible and carefully matching the identity reference. Compose important faces and hands in upper and middle two-thirds, with less busy lower quarter for a game dialogue box overlay. ONE identifiable cast member only, no extra foreground characters.\nHan Seoyeon,27 with exact approved petite softly rounded build and gentle face, long chestnut low ponytail and brass clip. New outfit: muted dusty-rose blouse with sleeves loosely cuffed and dark warm-brown skirt, an ivory cardigan draped over her chair. She is SEATED at a small wooden reading table holding an open book, briefly looking up toward viewer with a tender thoughtful smile. Intimate independent bookstore at night: warm table lamp upper left, softly detailed shelves, small vases of plain leaves, one empty wooden chair in foreground turned toward her; dark rainy window with distant street bokeh, quietly welcoming literary atmosphere. No visible book lettering, no signs. Not a portrait cutout; full coherent room scene.",
+      "reference": "assets/illustrations/seoyeon-default.png",
+      "transparent_background": false
+    },
+    {
+      "id": "jiwoo-roasting",
+      "character": "jiwoo",
+      "kind": "scene",
+      "title": "지우의 새벽 로스팅",
+      "background": "cafe",
+      "outfit": "roasting",
+      "prompt": "Use case: identity-preserve. Asset for the Korean contemporary literary-romance visual novel \"너에게 닿는 계절\".\nInput image1 is the approved CHARACTER IDENTITY reference. Preserve this EXACT adult face, eye shape, nose, jaw, skin tone, hairstyle/color and natural body proportions. The cast has already been refined: do not exaggerate faces, necks, shoulders or muscles, and do not turn different people into the same generic model.\nKeep the polished warm hand-drawn2D visual-novel art with delicate linework, subtle painterly-cel shading, natural fabric texture and finely drawn hair. New pose and outfit as specified below. Natural anatomically correct hands, restrained believable expressions. Original character design; no named artist imitation. No lettering, logos, signatures, collage or multiple versions.\n\nFormat: ONE finished narrative scene illustration, LANDSCAPE16:9,1536x864 preferred, opaque detailed environmental background. Eye-level cinematic medium-wide frame, naturally include body/pose/environment, with the main face fully visible and carefully matching the identity reference. Compose important faces and hands in upper and middle two-thirds, with less busy lower quarter for a game dialogue box overlay. ONE identifiable cast member only, no extra foreground characters.\nYoon Jiwoo,28 with approved broad round face, warm amber eyes, short light-chestnut bob and sturdy ordinary athletic body. New outfit: pale honey cotton work shirt with sleeves rolled and dark coffee apron tied at waist. She is LEANING sideways against cafe work counter, carefully holding a small metal coffee-bean sample scoop in one hand, other palm open beside a shallow tray of beans; focused expression turning into a slight grin toward viewer. Small cafe before opening: cool blue early-dawn windows contrasted with warm overhead task light upper left, a compact metal roaster behind her, burlap sack and cups, calm cozy early-morning working moment. Unlettered objects, no logos or writing.",
+      "reference": "assets/illustrations/jiwoo-default.png",
+      "transparent_background": false
+    },
+    {
+      "id": "harin-credits",
+      "character": "harin",
+      "kind": "scene",
+      "title": "하린과 엔딩 크레디트",
+      "background": "cinema",
+      "outfit": "movie",
+      "prompt": "Use case: identity-preserve. Asset for the Korean contemporary literary-romance visual novel \"너에게 닿는 계절\".\nInput image1 is the approved CHARACTER IDENTITY reference. Preserve this EXACT adult face, eye shape, nose, jaw, skin tone, hairstyle/color and natural body proportions. The cast has already been refined: do not exaggerate faces, necks, shoulders or muscles, and do not turn different people into the same generic model.\nKeep the polished warm hand-drawn2D visual-novel art with delicate linework, subtle painterly-cel shading, natural fabric texture and finely drawn hair. New pose and outfit as specified below. Natural anatomically correct hands, restrained believable expressions. Original character design; no named artist imitation. No lettering, logos, signatures, collage or multiple versions.\n\nFormat: ONE finished narrative scene illustration, LANDSCAPE16:9,1536x864 preferred, opaque detailed environmental background. Eye-level cinematic medium-wide frame, naturally include body/pose/environment, with the main face fully visible and carefully matching the identity reference. Compose important faces and hands in upper and middle two-thirds, with less busy lower quarter for a game dialogue box overlay. ONE identifiable cast member only, no extra foreground characters.\nJung Harin,26, approved v3 softly oval adult face and naturally slim NORMAL proportions, black jaw-length bob and clear round glasses. New outfit: soft muted burgundy cardigan over ivory top, dark charcoal trousers, canvas bag on adjacent seat. She is SEATED naturally in a red upholstered vintage cinema chair, hands relaxed together on lap, turning slightly toward viewer with a small quietly moved smile. Empty single-screen vintage theater after a screening; cool soft projector/screen light from upper left, warm amber aisle lamps and fading rows of red seats, subtle grain-free painterly atmosphere. No visible projected words or credits, just luminous screen light; no other people. Keep her healthy, youthful26, gentle and intelligent, not severe or elongated.",
+      "reference": "assets/illustrations/harin-default.png",
+      "transparent_background": false
+    },
+    {
+      "id": "doyoon-sketch",
+      "character": "doyoon",
+      "kind": "scene",
+      "title": "강변에서 스케치하는 도윤",
+      "background": "riverside",
+      "outfit": "sketch",
+      "prompt": "Use case: identity-preserve. Asset for the Korean contemporary literary-romance visual novel \"너에게 닿는 계절\".\nInput image1 is the approved CHARACTER IDENTITY reference. Preserve this EXACT adult face, eye shape, nose, jaw, skin tone, hairstyle/color and natural body proportions. The cast has already been refined: do not exaggerate faces, necks, shoulders or muscles, and do not turn different people into the same generic model.\nKeep the polished warm hand-drawn2D visual-novel art with delicate linework, subtle painterly-cel shading, natural fabric texture and finely drawn hair. New pose and outfit as specified below. Natural anatomically correct hands, restrained believable expressions. Original character design; no named artist imitation. No lettering, logos, signatures, collage or multiple versions.\n\nFormat: ONE finished narrative scene illustration, LANDSCAPE16:9,1536x864 preferred, opaque detailed environmental background. Eye-level cinematic medium-wide frame, naturally include body/pose/environment, with the main face fully visible and carefully matching the identity reference. Compose important faces and hands in upper and middle two-thirds, with less busy lower quarter for a game dialogue box overlay. ONE identifiable cast member only, no extra foreground characters.\nKang Doyoon,29 with approved v3 gentle handsome face and balanced natural adult proportions, neat black hair. New outfit: pale stone-gray fine-knit sweater and navy trousers; light navy jacket folded beside him. He is SEATED on a wooden riverside bench, one ankle naturally forward, sketchbook resting on knees and pencil in one hand, momentarily pausing to look toward viewer with a small warm smile. Yunseo riverside at spring late-afternoon golden hour: calm water, simple walking path, cherry blossom trees with a few light petals, low urban bridge in soft distance. Sun upper left, unhurried ordinary weekend, cinematic inviting composition. No huge shoulders/chest/jaw, no extra people, no visible writing.",
+      "reference": "assets/illustrations/doyoon-default.png",
+      "transparent_background": false
+    },
+    {
+      "id": "seoyeon-happy",
+      "character": "seoyeon",
+      "kind": "expression",
+      "expression": "happy",
+      "title": "서연 happy",
+      "prompt": "Use case: identity-preserve. Input image1 is the EDIT TARGET and exact identity lock: approved Han Seoyeon27 from \"너에게 닿는 계절\". Change ONLY facial expression to: A warm restrained happy smile: lips slightly parted or gently curved, outer eyes pleasantly softened. Adult, understated joy.\nKeep her exact face outline and bone structure, small gently downturned brown eyes, normal adult anatomy and approved petite soft build. Keep the same head position and angle, low brown ponytail, brass hairclip, cream cardigan and ivory blouse, book, both hands, all body proportions, clothing folds, canvas framing, warm upper-left lighting and detailed2D illustration. The result must align to the reference at head, shoulders and hands when overlaid. Do not change posture, head size, face shape, hair or clothing.1024x1536 portrait, genuine alpha transparency identical to source. No backdrop, lettering, symbols or extra objects. ONE portrait only.",
+      "reference": "assets/illustrations/seoyeon-default.png",
+      "transparent_background": true
+    },
+    {
+      "id": "seoyeon-shy",
+      "character": "seoyeon",
+      "kind": "expression",
+      "expression": "shy",
+      "title": "서연 shy",
+      "prompt": "Use case: identity-preserve. Input image1 is the EDIT TARGET and exact identity lock: approved Han Seoyeon27 from \"너에게 닿는 계절\". Change ONLY facial expression to: Shy and quietly flustered: gaze slightly down and aside, faint cheek blush, tiny closed-mouth smile, subtly raised inner eyebrows.\nKeep her exact face outline and bone structure, small gently downturned brown eyes, normal adult anatomy and approved petite soft build. Keep the same head position and angle, low brown ponytail, brass hairclip, cream cardigan and ivory blouse, book, both hands, all body proportions, clothing folds, canvas framing, warm upper-left lighting and detailed2D illustration. The result must align to the reference at head, shoulders and hands when overlaid. Do not change posture, head size, face shape, hair or clothing.1024x1536 portrait, genuine alpha transparency identical to source. No backdrop, lettering, symbols or extra objects. ONE portrait only.",
+      "reference": "assets/illustrations/seoyeon-default.png",
+      "transparent_background": true
+    },
+    {
+      "id": "seoyeon-surprised",
+      "character": "seoyeon",
+      "kind": "expression",
+      "expression": "surprised",
+      "title": "서연 surprised",
+      "prompt": "Use case: identity-preserve. Input image1 is the EDIT TARGET and exact identity lock: approved Han Seoyeon27 from \"너에게 닿는 계절\". Change ONLY facial expression to: Genuine restrained surprise: eyebrows raised, eyes slightly wider, lips small softly parted. No cartoon symbols or dramatic deformation.\nKeep her exact face outline and bone structure, small gently downturned brown eyes, normal adult anatomy and approved petite soft build. Keep the same head position and angle, low brown ponytail, brass hairclip, cream cardigan and ivory blouse, book, both hands, all body proportions, clothing folds, canvas framing, warm upper-left lighting and detailed2D illustration. The result must align to the reference at head, shoulders and hands when overlaid. Do not change posture, head size, face shape, hair or clothing.1024x1536 portrait, genuine alpha transparency identical to source. No backdrop, lettering, symbols or extra objects. ONE portrait only.",
+      "reference": "assets/illustrations/seoyeon-default.png",
+      "transparent_background": true
+    },
+    {
+      "id": "seoyeon-worried",
+      "character": "seoyeon",
+      "kind": "expression",
+      "expression": "worried",
+      "title": "서연 worried",
+      "prompt": "Use case: identity-preserve. Input image1 is the EDIT TARGET and exact identity lock: approved Han Seoyeon27 from \"너에게 닿는 계절\". Change ONLY facial expression to: Concerned: slightly drawn-together brows with raised inner corners, attentive uneasy eyes, gently pressed lips. Do not smile.\nKeep her exact face outline and bone structure, small gently downturned brown eyes, normal adult anatomy and approved petite soft build. Keep the same head position and angle, low brown ponytail, brass hairclip, cream cardigan and ivory blouse, book, both hands, all body proportions, clothing folds, canvas framing, warm upper-left lighting and detailed2D illustration. The result must align to the reference at head, shoulders and hands when overlaid. Do not change posture, head size, face shape, hair or clothing.1024x1536 portrait, genuine alpha transparency identical to source. No backdrop, lettering, symbols or extra objects. ONE portrait only.",
+      "reference": "assets/illustrations/seoyeon-default.png",
+      "transparent_background": true
+    },
+    {
+      "id": "seoyeon-sad",
+      "character": "seoyeon",
+      "kind": "expression",
+      "expression": "sad",
+      "title": "서연 sad",
+      "prompt": "Use case: identity-preserve. Input image1 is the EDIT TARGET and exact identity lock: approved Han Seoyeon27 from \"너에게 닿는 계절\". Change ONLY facial expression to: Quietly sad: downward gaze, slightly heavy eyelids, gently lowered mouth corners, vulnerable but composed. No smile or tears streaming.\nKeep her exact face outline and bone structure, small gently downturned brown eyes, normal adult anatomy and approved petite soft build. Keep the same head position and angle, low brown ponytail, brass hairclip, cream cardigan and ivory blouse, book, both hands, all body proportions, clothing folds, canvas framing, warm upper-left lighting and detailed2D illustration. The result must align to the reference at head, shoulders and hands when overlaid. Do not change posture, head size, face shape, hair or clothing.1024x1536 portrait, genuine alpha transparency identical to source. No backdrop, lettering, symbols or extra objects. ONE portrait only.",
+      "reference": "assets/illustrations/seoyeon-default.png",
+      "transparent_background": true
+    },
+    {
+      "id": "seoyeon-angry",
+      "character": "seoyeon",
+      "kind": "expression",
+      "expression": "angry",
+      "title": "서연 angry",
+      "prompt": "Use case: identity-preserve. Input image1 is the EDIT TARGET and exact identity lock: approved Han Seoyeon27 from \"너에게 닿는 계절\". Change ONLY facial expression to: Firmly displeased: subtly lowered brows, direct serious eyes, closed firm mouth, dignity and quiet boundary setting. No smile, no snarling.\nKeep her exact face outline and bone structure, small gently downturned brown eyes, normal adult anatomy and approved petite soft build. Keep the same head position and angle, low brown ponytail, brass hairclip, cream cardigan and ivory blouse, book, both hands, all body proportions, clothing folds, canvas framing, warm upper-left lighting and detailed2D illustration. The result must align to the reference at head, shoulders and hands when overlaid. Do not change posture, head size, face shape, hair or clothing.1024x1536 portrait, genuine alpha transparency identical to source. No backdrop, lettering, symbols or extra objects. ONE portrait only.",
+      "reference": "assets/illustrations/seoyeon-default.png",
+      "transparent_background": true
+    },
+    {
+      "id": "seoyeon-affectionate",
+      "character": "seoyeon",
+      "kind": "expression",
+      "expression": "affectionate",
+      "title": "서연 affectionate",
+      "prompt": "Use case: identity-preserve. Input image1 is the EDIT TARGET and exact identity lock: approved Han Seoyeon27 from \"너에게 닿는 계절\". Change ONLY facial expression to: Tender affectionate gaze: softened eyelids, warm gentle closed-mouth smile, subtle healthy blush, composed mature intimacy.\nKeep her exact face outline and bone structure, small gently downturned brown eyes, normal adult anatomy and approved petite soft build. Keep the same head position and angle, low brown ponytail, brass hairclip, cream cardigan and ivory blouse, book, both hands, all body proportions, clothing folds, canvas framing, warm upper-left lighting and detailed2D illustration. The result must align to the reference at head, shoulders and hands when overlaid. Do not change posture, head size, face shape, hair or clothing.1024x1536 portrait, genuine alpha transparency identical to source. No backdrop, lettering, symbols or extra objects. ONE portrait only.",
+      "reference": "assets/illustrations/seoyeon-default.png",
+      "transparent_background": true
+    }
+  ]
+}

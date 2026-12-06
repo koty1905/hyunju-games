@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { EXPRESSIONS } from "../../shared/schema";
 import type { Presentation } from "../../engine/state";
-import { bgUrl, charUrl } from "../lib/assets";
+import { bgUrl, portraitUrl, stageIllustration } from "../lib/assets";
 import { RainCanvas } from "./RainCanvas";
 
 // 카메라 연출: 배경과 인물의 확대·이동
@@ -37,11 +37,12 @@ export function Stage({ p, dimmed = false, shift = false }: { p: Presentation; d
   const cam = CAMERA[p.camera];
   const rain = p.weather === "rain";
   const showRain = rain && EXTERIOR(p.background);
+  const illustration = stageIllustration(p);
 
   return (
     <div className="absolute inset-0 overflow-hidden bg-[#1d1820]" aria-hidden>
       <div className="stage-layer absolute inset-0" style={{ transform: cam.bg, filter: `blur(${cam.blur}px)${dimmed ? " brightness(0.75)" : ""}` }}>
-        {layers.map((l, i) => (
+        {illustration ? <img key={illustration} src={illustration} alt="" draggable={false} className="bg-fade-enter absolute inset-0 h-full w-full object-cover" /> : layers.map((l, i) => (
           <img
             key={l.key}
             src={bgUrl(l.id)}
@@ -53,7 +54,7 @@ export function Stage({ p, dimmed = false, shift = false }: { p: Presentation; d
       </div>
       {rain && !showRain && <WindowRainTint />}
       <div className="pointer-events-none absolute inset-0" style={{ background: LIGHT[p.timeOfDay] }} />
-      {p.character && <Character id={p.character} p={p} transform={`${shift ? "translateX(-22%) " : ""}${cam.ch}`} />}
+      {p.character && !illustration && <Character id={p.character} p={p} transform={`${shift ? "translateX(-22%) " : ""}${cam.ch}`} />}
       {showRain && <RainCanvas intensity={1} />}
       <div className="pointer-events-none absolute inset-0" style={{ boxShadow: "inset 0 0 160px rgb(20 10 20 / 0.45)" }} />
       {dip > 0 && <div key={dip} className="dip pointer-events-none absolute inset-0 bg-black" />}
@@ -67,7 +68,7 @@ function WindowRainTint() {
 }
 
 function Character({ id, p, transform }: { id: string; p: Presentation; transform: string }) {
-  const urls = useMemo(() => EXPRESSIONS.map((e) => [e, charUrl(id, e)] as const), [id]);
+  const urls = useMemo(() => EXPRESSIONS.map((e) => [e, portraitUrl(id, e, p.background)] as const), [id, p.background]);
   return (
     <div className="stage-layer pointer-events-none absolute inset-x-0 bottom-0 flex h-full justify-center" style={{ transform }}>
       <div key={id} className="sprite-enter relative h-[104%] translate-y-[2%]">
