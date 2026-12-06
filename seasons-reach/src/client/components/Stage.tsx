@@ -3,6 +3,7 @@ import { EXPRESSIONS } from "../../shared/schema";
 import type { Presentation } from "../../engine/state";
 import { bgUrl, portraitUrl, stageIllustration } from "../lib/assets";
 import { RainCanvas } from "./RainCanvas";
+import { Foreground } from "./SceneDepth";
 
 // 카메라 연출: 배경과 인물의 확대·이동
 const CAMERA = {
@@ -41,7 +42,7 @@ export function Stage({ p, dimmed = false, shift = false }: { p: Presentation; d
 
   return (
     <div className="absolute inset-0 overflow-hidden bg-[#1d1820]" aria-hidden>
-      <div className="stage-layer absolute inset-0" style={{ transform: cam.bg, filter: `blur(${cam.blur}px)${dimmed ? " brightness(0.75)" : ""}` }}>
+      <div className="depth-back"><div className="stage-layer absolute inset-0" style={{ transform: cam.bg, filter: `blur(${cam.blur}px)${dimmed ? " brightness(0.75)" : ""}` }}>
         {illustration ? <img key={illustration} src={illustration} alt="" draggable={false} className="bg-fade-enter absolute inset-0 h-full w-full object-cover" /> : layers.map((l, i) => (
           <img
             key={l.key}
@@ -51,10 +52,11 @@ export function Stage({ p, dimmed = false, shift = false }: { p: Presentation; d
             className={`absolute inset-0 h-full w-full object-cover ${i === layers.length - 1 && l.key > 0 ? "bg-fade-enter" : ""}`}
           />
         ))}
-      </div>
+      </div></div>
       {rain && !showRain && <WindowRainTint />}
       <div className="pointer-events-none absolute inset-0" style={{ background: LIGHT[p.timeOfDay] }} />
-      {p.character && !illustration && <Character id={p.character} p={p} transform={`${shift ? "translateX(-22%) " : ""}${cam.ch}`} />}
+      {p.character && !illustration && <div className="depth-actor"><Character id={p.character} p={p} transform={`${shift ? "translateX(-22%) " : ""}${cam.ch}`} /></div>}
+      <Foreground background={p.background} />
       {showRain && <RainCanvas intensity={1} />}
       <div className="pointer-events-none absolute inset-0" style={{ boxShadow: "inset 0 0 160px rgb(20 10 20 / 0.45)" }} />
       {dip > 0 && <div key={dip} className="dip pointer-events-none absolute inset-0 bg-black" />}

@@ -42,6 +42,7 @@ export type SkipMode = "off" | "toggle" | "hold";
 
 interface Store {
   stack: Screen[];
+  dailyMomentId: string | null;
   slotsMode: "continue" | "save";
   game: GameState | null;
   settings: Settings;
@@ -60,7 +61,7 @@ interface Store {
   skip: SkipMode;
 
   init(): Promise<void>;
-  push(screen: Screen): void;
+  push(screen: Screen, dailyMomentId?: string): void;
   pop(): void;
   reset(screen: Screen): void;
   newGame(name: string, job: string): void;
@@ -198,6 +199,7 @@ export const useGame = create<Store>((set, get) => {
 
   return {
     stack: ["title"],
+    dailyMomentId: null,
     slotsMode: "continue",
     game: null,
     settings: DEFAULT_SETTINGS,
@@ -224,9 +226,9 @@ export const useGame = create<Store>((set, get) => {
       set({ settings, global, seen: new Set(global.seenLines), server, ready: true });
     },
 
-    push(screen) {
+    push(screen, dailyMomentId) {
       if (top(get().stack) === screen) return;
-      set({ stack: [...get().stack, screen], auto: false, skip: "off" });
+      set({ stack: [...get().stack, screen], dailyMomentId: dailyMomentId ?? null, auto: false, skip: "off" });
     },
     pop() {
       const stack = get().stack;

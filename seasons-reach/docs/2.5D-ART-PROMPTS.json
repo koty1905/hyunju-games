@@ -1,0 +1,177 @@
+{
+  "tool": "OpenAI image_gen (built-in)",
+  "styleReference": "서연의 2번 입체 렌더풍 시안. 기존 승인 인물과 의상은 같은 장면의 PNG 원화를 참조했다.",
+  "backgrounds": [
+    {
+      "id": "bg-bookstore_evening",
+      "prompt": "Use case: stylized-concept. Produce ONE wide 16:9 opaque empty environment background plate for a premium Korean romance game, matching the tactile cinematic stylized 3D rendering, rich materials and physical lighting in the reference. Do not include ANY character or portrait, even if a person is in the reference; use the reference only for environment/style. The independent bookshop shown in the reference, shortly before closing in a rainy Korean spring evening. Match the amber pendant lamps, warm wood, book bindings, low shelves, rain beading on the left window and front counter. Eye level spacious interior shot with room for a standing character. Keep a clean midground for a superimposed character. Medium-wide natural lens, architectural perspective, dimensional surfaces, subtle depth of field and clear silhouettes at small sizes, restrained color and high production finish. Edge-to-edge landscape, no typography, UI, collage, watermark or legible words."
+    },
+    {
+      "id": "bg-bookstore_counter",
+      "prompt": "Use case: stylized-concept. Produce ONE wide 16:9 opaque empty environment background plate for a premium Korean romance game, matching the tactile cinematic stylized 3D rendering, rich materials and physical lighting in the reference. Do not include ANY character or portrait, even if a person is in the reference; use the reference only for environment/style. Close view from the customer's side of the SAME Korean independent bookshop in the reference, facing its honey-colored wooden counter. A ceramic tea cup, a stack of books, a few handwritten recommendation cards too small to read, rain-softened side window; front-facing mid-shot composition. Warm interior, dusk. Keep a clean midground for a superimposed character. Medium-wide natural lens, architectural perspective, dimensional surfaces, subtle depth of field and clear silhouettes at small sizes, restrained color and high production finish. Edge-to-edge landscape, no typography, UI, collage, watermark or legible words."
+    },
+    {
+      "id": "bg-bookstore_reading",
+      "prompt": "Use case: stylized-concept. Produce ONE wide 16:9 opaque empty environment background plate for a premium Korean romance game, matching the tactile cinematic stylized 3D rendering, rich materials and physical lighting in the reference. Do not include ANY character or portrait, even if a person is in the reference; use the reference only for environment/style. The very same bookshop, quieter and more open for a small Thursday evening reading. A low table with an open book and THREE empty mismatched wooden chairs, especially one empty chair in warm light near center. Rain-softened window. A tender, restrained atmosphere in which a missed promise would also feel believable. Keep a clean midground for a superimposed character. Medium-wide natural lens, architectural perspective, dimensional surfaces, subtle depth of field and clear silhouettes at small sizes, restrained color and high production finish. Edge-to-edge landscape, no typography, UI, collage, watermark or legible words."
+    },
+    {
+      "id": "bg-bookstore_night",
+      "prompt": "Use case: stylized-concept. Produce ONE wide 16:9 opaque empty environment background plate for a premium Korean romance game, matching the tactile cinematic stylized 3D rendering, rich materials and physical lighting in the reference. Do not include ANY character or portrait, even if a person is in the reference; use the reference only for environment/style. The same Korean independent bookstore from the reference, seen after closing later at night. Room nearly dark, shelves on right and a small reading lamp still on by the counter on left, cool blue wet glass and amber pool of light. No person present. Keep a clean midground for a superimposed character. Medium-wide natural lens, architectural perspective, dimensional surfaces, subtle depth of field and clear silhouettes at small sizes, restrained color and high production finish. Edge-to-edge landscape, no typography, UI, collage, watermark or legible words."
+    },
+    {
+      "id": "bg-street_rain",
+      "prompt": "Use case: stylized-concept. Produce ONE wide 16:9 opaque empty environment background plate for a premium Korean romance game, matching the tactile cinematic stylized 3D rendering, rich materials and physical lighting in the reference. Do not include ANY character or portrait, even if a person is in the reference; use the reference only for environment/style. Exterior approach to a narrow Korean neighborhood bookstore at rainy twilight. One warmly lit and inviting shopfront, textured wood door on the right, wet charcoal paving, blue-grey overhead sky, sloping alley beyond. Camera at street level under an awning, footpath visible. Quiet contemporary Korea, no people or legible signage. Keep a clean midground for a superimposed character. Medium-wide natural lens, architectural perspective, dimensional surfaces, subtle depth of field and clear silhouettes at small sizes, restrained color and high production finish. Edge-to-edge landscape, no typography, UI, collage, watermark or legible words."
+    },
+    {
+      "id": "bg-street_night",
+      "prompt": "Use case: stylized-concept. Produce ONE wide 16:9 opaque empty environment background plate for a premium Korean romance game, matching the tactile cinematic stylized 3D rendering, rich materials and physical lighting in the reference. Do not include ANY character or portrait, even if a person is in the reference; use the reference only for environment/style. Korean neighborhood street outside the warm wood-trimmed independent bookstore at night after the rain has eased. Wet asphalt and golden reflection, lone streetlamp, blue-indigo evening, planters by the door, side street leading away. Gentle quiet end of a date. Empty. Keep a clean midground for a superimposed character. Medium-wide natural lens, architectural perspective, dimensional surfaces, subtle depth of field and clear silhouettes at small sizes, restrained color and high production finish. Edge-to-edge landscape, no typography, UI, collage, watermark or legible words."
+    },
+    {
+      "id": "bg-alley",
+      "prompt": "Use case: stylized-concept. Produce ONE wide 16:9 opaque empty environment background plate for a premium Korean romance game, matching the tactile cinematic stylized 3D rendering, rich materials and physical lighting in the reference. Do not include ANY character or portrait, even if a person is in the reference; use the reference only for environment/style. Small Korean university neighborhood alley on a mild spring afternoon, old narrow plaster and warm brick shopfronts, green and terracotta awnings, pale flowering branch on a corner, tactile paving and an open pedestrian lane. View down the street, realistic human scale and layered depth, absolutely no people. Signs are abstract and out of focus. Keep a clean midground for a superimposed character. Medium-wide natural lens, architectural perspective, dimensional surfaces, subtle depth of field and clear silhouettes at small sizes, restrained color and high production finish. Edge-to-edge landscape, no typography, UI, collage, watermark or legible words."
+    },
+    {
+      "id": "bg-cafe",
+      "prompt": "Use case: stylized-concept. Produce ONE wide 16:9 opaque empty environment background plate for a premium Korean romance game, matching the tactile cinematic stylized 3D rendering, rich materials and physical lighting in the reference. Do not include ANY character or portrait, even if a person is in the reference; use the reference only for environment/style. Neighborhood Korean cafe in golden late-afternoon side light. A wide window on left, espresso counter and grinder, honey oak shelves, small glass vases and clean tables, a little green tile. View from a regular's seat with open space to stand behind the near table. No people. Keep a clean midground for a superimposed character. Medium-wide natural lens, architectural perspective, dimensional surfaces, subtle depth of field and clear silhouettes at small sizes, restrained color and high production finish. Edge-to-edge landscape, no typography, UI, collage, watermark or legible words."
+    },
+    {
+      "id": "bg-cinema",
+      "prompt": "Use case: stylized-concept. Produce ONE wide 16:9 opaque empty environment background plate for a premium Korean romance game, matching the tactile cinematic stylized 3D rendering, rich materials and physical lighting in the reference. Do not include ANY character or portrait, even if a person is in the reference; use the reference only for environment/style. Inside the box office lobby of a cherished single-screen 1978 cinema in Korea, a curved ticket counter in dark wood, brass fixtures, red velvet curtain, art-deco lamps, blurred abstract movie poster frames and doors to an auditorium with burgundy seats. No audience, no people. Keep a clean midground for a superimposed character. Medium-wide natural lens, architectural perspective, dimensional surfaces, subtle depth of field and clear silhouettes at small sizes, restrained color and high production finish. Edge-to-edge landscape, no typography, UI, collage, watermark or legible words."
+    },
+    {
+      "id": "bg-riverside",
+      "prompt": "Use case: stylized-concept. Produce ONE wide 16:9 opaque empty environment background plate for a premium Korean romance game, matching the tactile cinematic stylized 3D rendering, rich materials and physical lighting in the reference. Do not include ANY character or portrait, even if a person is in the reference; use the reference only for environment/style. Walkway by a quiet Korean city river, broad river on the left, warm spring light, pink cherry branches overhead, stone embankment and wood bench off to the side. Paved pedestrian path leads into distance through fresh grass. Calm welcoming lighting, no people. Keep a clean midground for a superimposed character. Medium-wide natural lens, architectural perspective, dimensional surfaces, subtle depth of field and clear silhouettes at small sizes, restrained color and high production finish. Edge-to-edge landscape, no typography, UI, collage, watermark or legible words."
+    },
+    {
+      "id": "bg-home_evening",
+      "prompt": "Use case: stylized-concept. Produce ONE wide 16:9 opaque empty environment background plate for a premium Korean romance game, matching the tactile cinematic stylized 3D rendering, rich materials and physical lighting in the reference. Do not include ANY character or portrait, even if a person is in the reference; use the reference only for environment/style. A modest contemporary Korean apartment in an older villa, intimate warm evening, an orderly desk by a window looking over a river bridge, book and pencil on desk, pale walls and a floor lamp, a neatly folded cardigan on a chair. Quiet reflection at home, eye-level camera near the doorway, cozy and personal. No people. Keep a clean midground for a superimposed character. Medium-wide natural lens, architectural perspective, dimensional surfaces, subtle depth of field and clear silhouettes at small sizes, restrained color and high production finish. Edge-to-edge landscape, no typography, UI, collage, watermark or legible words."
+    }
+  ],
+  "sheets": [
+    {
+      "id": "seoyeon",
+      "reference": [
+        "seoyeon-default.png",
+        "seoyeon-recommend.png",
+        "seoyeon-rain.png",
+        "seoyeon-3d-style.png"
+      ],
+      "prompt": "Use case: style-transfer. Production wardrobe sprite atlas for a Korean romance video game. One single wide horizontal transparent artboard, exactly THREE separate full-length character cutouts SIDE BY SIDE on equal thirds (centers 1/6, 1/2, 5/6 width). All three are the SAME 27-year-old petite softly rounded Korean woman, warm chestnut low side ponytail and gold barrette. Reference images 1/2/3 give the EXACT wardrobe, pose, gesture, props and facial identity for each respective column, left to right. Extend each down to believable matching shoes. Ref 4 provides the target rendered medium and studio lighting only. Premium sculpted 3D game stills, rounded modeled eyelids, defined nose planes, soft skin scattering, strand highlights, physically textured clothing, natural adult anatomy. Preserve the individual face, head size, body type, skin tone and proportions. Each look must have its own gesture as in its source. Show head to toes of each figure, matching scale and baseline, small margins top and bottom, plenty of transparent space between columns. No scenery, signs, ground planes, lettering, labels, border, gradient or background. Clean alpha. No shadows outside silhouettes.",
+      "looks": [
+        "seoyeon-default",
+        "seoyeon-recommend",
+        "seoyeon-rain"
+      ]
+    },
+    {
+      "id": "jiwoo",
+      "reference": [
+        "jiwoo-default.png",
+        "jiwoo-casual.png",
+        "jiwoo-running.png",
+        "seoyeon-3d-style.png"
+      ],
+      "prompt": "Use case: style-transfer. Production wardrobe sprite atlas for a Korean romance video game. One single wide horizontal transparent artboard, exactly THREE separate full-length character cutouts SIDE BY SIDE on equal thirds (centers 1/6, 1/2, 5/6 width). All three are the SAME 28-year-old Korean woman with a warmly rounded face, short wavy honey-brown bob and strong compact athletic build. Reference images 1/2/3 give the EXACT wardrobe, pose, gesture, props and facial identity for each respective column, left to right. Extend each down to believable matching shoes. Ref 4 provides the target rendered medium and studio lighting only. Premium sculpted 3D game stills, rounded modeled eyelids, defined nose planes, soft skin scattering, strand highlights, physically textured clothing, natural adult anatomy. Preserve the individual face, head size, body type, skin tone and proportions. Each look must have its own gesture as in its source. Show head to toes of each figure, matching scale and baseline, small margins top and bottom, plenty of transparent space between columns. No scenery, signs, ground planes, lettering, labels, border, gradient or background. Clean alpha. No shadows outside silhouettes.",
+      "looks": [
+        "jiwoo-default",
+        "jiwoo-casual",
+        "jiwoo-running"
+      ]
+    },
+    {
+      "id": "harin",
+      "reference": [
+        "harin-default.png",
+        "harin-cinema.png",
+        "harin-fieldwork.png",
+        "seoyeon-3d-style.png"
+      ],
+      "prompt": "Use case: style-transfer. Production wardrobe sprite atlas for a Korean romance video game. One single wide horizontal transparent artboard, exactly THREE separate full-length character cutouts SIDE BY SIDE on equal thirds (centers 1/6, 1/2, 5/6 width). All three are the SAME 26-year-old Korean woman, balanced delicate adult features, natural jaw and neck, dark chin length bob and thin round glasses; ordinary slim build, gentle proportions. Reference images 1/2/3 give the EXACT wardrobe, pose, gesture, props and facial identity for each respective column, left to right. Extend each down to believable matching shoes. Ref 4 provides the target rendered medium and studio lighting only. Premium sculpted 3D game stills, rounded modeled eyelids, defined nose planes, soft skin scattering, strand highlights, physically textured clothing, natural adult anatomy. Preserve the individual face, head size, body type, skin tone and proportions. Each look must have its own gesture as in its source. Show head to toes of each figure, matching scale and baseline, small margins top and bottom, plenty of transparent space between columns. No scenery, signs, ground planes, lettering, labels, border, gradient or background. Clean alpha. No shadows outside silhouettes.",
+      "looks": [
+        "harin-default",
+        "harin-cinema",
+        "harin-fieldwork"
+      ]
+    },
+    {
+      "id": "doyoon",
+      "reference": [
+        "doyoon-default.png",
+        "doyoon-office.png",
+        "doyoon-weekend.png",
+        "seoyeon-3d-style.png"
+      ],
+      "prompt": "Use case: style-transfer. Production wardrobe sprite atlas for a Korean romance video game. One single wide horizontal transparent artboard, exactly THREE separate full-length character cutouts SIDE BY SIDE on equal thirds (centers 1/6, 1/2, 5/6 width). All three are the SAME 29-year-old Korean man, natural medium build, gently defined jaw and ordinary shoulders, neat dark hair; understated adult proportions. Reference images 1/2/3 give the EXACT wardrobe, pose, gesture, props and facial identity for each respective column, left to right. Extend each down to believable matching shoes. Ref 4 provides the target rendered medium and studio lighting only. Premium sculpted 3D game stills, rounded modeled eyelids, defined nose planes, soft skin scattering, strand highlights, physically textured clothing, natural adult anatomy. Preserve the individual face, head size, body type, skin tone and proportions. Each look must have its own gesture as in its source. Show head to toes of each figure, matching scale and baseline, small margins top and bottom, plenty of transparent space between columns. No scenery, signs, ground planes, lettering, labels, border, gradient or background. Clean alpha. No shadows outside silhouettes.",
+      "looks": [
+        "doyoon-default",
+        "doyoon-office",
+        "doyoon-weekend"
+      ]
+    },
+    {
+      "id": "seoyeon-reading",
+      "reference": [
+        "seoyeon-reading.png",
+        "seoyeon-3d-style.png"
+      ],
+      "prompt": "Use case: style-transfer. Render this exact wide cinematic Korean romance game scene (ref 1) as high quality physically shaded stylized 3D, matching the rendering medium of ref 2. Preserve ref 1 subject identity, natural adult facial proportions and build, wardrobe, action, expression, composition and every important environmental cue. The second image is a rendering style guide only. Sculpted adult features, subtle subsurface skin, modeled cloth folds, warm global illumination, detailed environment. Single finished landscape 16:9 scene, edge-to-edge opaque. No text, UI or lettering."
+    },
+    {
+      "id": "jiwoo-roasting",
+      "reference": [
+        "jiwoo-roasting.png",
+        "seoyeon-3d-style.png"
+      ],
+      "prompt": "Use case: style-transfer. Render this exact wide cinematic Korean romance game scene (ref 1) as high quality physically shaded stylized 3D, matching the rendering medium of ref 2. Preserve ref 1 subject identity, natural adult facial proportions and build, wardrobe, action, expression, composition and every important environmental cue. The second image is a rendering style guide only. Sculpted adult features, subtle subsurface skin, modeled cloth folds, warm global illumination, detailed environment. Single finished landscape 16:9 scene, edge-to-edge opaque. No text, UI or lettering."
+    },
+    {
+      "id": "harin-credits",
+      "reference": [
+        "harin-credits.png",
+        "seoyeon-3d-style.png"
+      ],
+      "prompt": "Use case: style-transfer. Render this exact wide cinematic Korean romance game scene (ref 1) as high quality physically shaded stylized 3D, matching the rendering medium of ref 2. Preserve ref 1 subject identity, natural adult facial proportions and build, wardrobe, action, expression, composition and every important environmental cue. The second image is a rendering style guide only. Sculpted adult features, subtle subsurface skin, modeled cloth folds, warm global illumination, detailed environment. Single finished landscape 16:9 scene, edge-to-edge opaque. No text, UI or lettering."
+    },
+    {
+      "id": "doyoon-sketch",
+      "reference": [
+        "doyoon-sketch.png",
+        "seoyeon-3d-style.png"
+      ],
+      "prompt": "Use case: style-transfer. Render this exact wide cinematic Korean romance game scene (ref 1) as high quality physically shaded stylized 3D, matching the rendering medium of ref 2. Preserve ref 1 subject identity, natural adult facial proportions and build, wardrobe, action, expression, composition and every important environmental cue. The second image is a rendering style guide only. Sculpted adult features, subtle subsurface skin, modeled cloth folds, warm global illumination, detailed environment. Single finished landscape 16:9 scene, edge-to-edge opaque. No text, UI or lettering."
+    },
+    {
+      "id": "landmarks",
+      "reference": [],
+      "prompt": "Use case: stylized-concept. Game asset atlas on TRANSPARENT BACKGROUND. EXACTLY SIX isolated miniature architectural dioramas in precisely aligned equal cells, three columns by two rows, centers of each cell. A premium isometric city-building game set in a Korean spring neighborhood at magical blue hour, warm glowing windows, sculpted handcrafted roof tiles, subtly textured plaster, wood, copper, stone and foliage. All six in the same orthographic perspective looking diagonally down from 32 degrees, front and right side visible. Each object has its own tiny diamond plinth. Wide clear gutters between all cutouts, all objects fully inside their individual rectangle. Top row left to right: 1 intimate two-floor independent bookshop with emerald awning and front window full of books, 2 corner bakery cafe with terracotta striped awning and round cafe table, 3 riverside park pavilion with blooming pink cherry tree and wooden bench (no building). Bottom row left to right: 4 small old university street with two narrow colorful Korean shopfronts, 5 vintage 1978 single-screen movie theater with crimson marquee and vertical gold lightbulbs, 6 pale sage three-story brick home and balcony with potted plants. Distinct shapes, soft occlusion, cinematic lighting, jewel-like detail. No letters, signage text, labels, grid lines, cast shadows crossing cell boundaries, people, scenery beyond each island or background. Wide landscape 3:2 texture atlas."
+    },
+    {
+      "id": "faces-0",
+      "prompt": "Use case: identity-preserve. Create a wide transparent game character expression sprite atlas of FOUR individual waist-up portraits of the exact SAME adult Han Seoyeon in one horizontal row. Render the 3D model shown in ref 1 (face, hair, brass clip, cream cable-knit cardigan worn open over ivory blouse tucked into terracotta skirt); refs 2 onward show her facial expressions left to right. Match the visibly three dimensional premium romance game render in ref 1, gentle studio lighting, dimensional facial planes, knitted fabric, realistic adult proportions. Her face stays softly oval and petite. Each portrait has IDENTICAL camera, scale, outfit, pose and head position, hands resting together at waist; change only expression. Left-to-right emotions: default, happy, shy, affectionate. Frame from crown through hips in every cell, centered exactly at 12.5, 37.5, 62.5 and 87.5 percent of total image width. Full head and sides inside each cell, generous clear space between adjacent silhouettes. No book, other props, text, labels, outlines, background or lines separating cells. True clean alpha, one wide landscape sprite sheet."
+    },
+    {
+      "id": "faces-1",
+      "prompt": "Use case: identity-preserve. Create a wide transparent game character expression sprite atlas of FOUR individual waist-up portraits of the exact SAME adult Han Seoyeon in one horizontal row. Render the 3D model shown in ref 1 (face, hair, brass clip, cream cable-knit cardigan worn open over ivory blouse tucked into terracotta skirt); refs 2 onward show her facial expressions left to right. Match the visibly three dimensional premium romance game render in ref 1, gentle studio lighting, dimensional facial planes, knitted fabric, realistic adult proportions. Her face stays softly oval and petite. Each portrait has IDENTICAL camera, scale, outfit, pose and head position, hands resting together at waist; change only expression. Left-to-right emotions: surprised, worried, sad, angry. Frame from crown through hips in every cell, centered exactly at 12.5, 37.5, 62.5 and 87.5 percent of total image width. Full head and sides inside each cell, generous clear space between adjacent silhouettes. No book, other props, text, labels, outlines, background or lines separating cells. True clean alpha, one wide landscape sprite sheet."
+    },
+    {
+      "id": "stride-seoyeon",
+      "prompt": "Production transparent walking animation sheet for an isometric Korean romance game. Use ONLY the first (leftmost) character and outfit from the reference, seoyeon. One adult person in this SAME outfit in every frame, same face, build, hair, accessories, natural Korean adult proportions, same sculpted 3D rendering. Lay out SIX full body sprites on a perfectly regular THREE-column, TWO-row grid. Generous transparent gutters on both axes and around edges; shoes on same relative baseline in every cell. Each figure head to shoes and identical scale. Row one: three-quarter FRONT view walking towards screen RIGHT, frame 1 left leg steps forward, frame 2 legs passing each other, frame 3 right leg steps forward. Row two: three-quarter BACK view walking AWAY to screen RIGHT, same three distinct footfalls with a natural arm swing. Feet separated, grounded, unhurried stroll. Transparent genuine alpha background, no baselines, ground, cast shadows, drops or letters. 3 columns and 2 rows only."
+    },
+    {
+      "id": "stride-jiwoo",
+      "prompt": "Production transparent walking animation sheet for an isometric Korean romance game. Use ONLY the first (leftmost) character and outfit from the reference, jiwoo. One adult person in this SAME outfit in every frame, same face, build, hair, accessories, natural Korean adult proportions, same sculpted 3D rendering. Lay out SIX full body sprites on a perfectly regular THREE-column, TWO-row grid. Generous transparent gutters on both axes and around edges; shoes on same relative baseline in every cell. Each figure head to shoes and identical scale. Row one: three-quarter FRONT view walking towards screen RIGHT, frame 1 left leg steps forward, frame 2 legs passing each other, frame 3 right leg steps forward. Row two: three-quarter BACK view walking AWAY to screen RIGHT, same three distinct footfalls with a natural arm swing. Feet separated, grounded, unhurried stroll. Transparent genuine alpha background, no baselines, ground, cast shadows, drops or letters. 3 columns and 2 rows only."
+    },
+    {
+      "id": "stride-harin",
+      "prompt": "Production transparent walking animation sheet for an isometric Korean romance game. Use ONLY the first (leftmost) character and outfit from the reference, harin. One adult person in this SAME outfit in every frame, same face, build, hair, accessories, natural Korean adult proportions, same sculpted 3D rendering. Lay out SIX full body sprites on a perfectly regular THREE-column, TWO-row grid. Generous transparent gutters on both axes and around edges; shoes on same relative baseline in every cell. Each figure head to shoes and identical scale. Row one: three-quarter FRONT view walking towards screen RIGHT, frame 1 left leg steps forward, frame 2 legs passing each other, frame 3 right leg steps forward. Row two: three-quarter BACK view walking AWAY to screen RIGHT, same three distinct footfalls with a natural arm swing. Feet separated, grounded, unhurried stroll. Transparent genuine alpha background, no baselines, ground, cast shadows, drops or letters. 3 columns and 2 rows only."
+    },
+    {
+      "id": "stride-doyoon",
+      "prompt": "Production transparent walking animation sheet for an isometric Korean romance game. Use ONLY the first (leftmost) character and outfit from the reference, doyoon. One adult person in this SAME outfit in every frame, same face, build, hair, accessories, natural Korean adult proportions, same sculpted 3D rendering. Lay out SIX full body sprites on a perfectly regular THREE-column, TWO-row grid. Generous transparent gutters on both axes and around edges; shoes on same relative baseline in every cell. Each figure head to shoes and identical scale. Row one: three-quarter FRONT view walking towards screen RIGHT, frame 1 left leg steps forward, frame 2 legs passing each other, frame 3 right leg steps forward. Row two: three-quarter BACK view walking AWAY to screen RIGHT, same three distinct footfalls with a natural arm swing. Feet separated, grounded, unhurried stroll. Transparent genuine alpha background, no baselines, ground, cast shadows, drops or letters. 3 columns and 2 rows only."
+    },
+    {
+      "id": "streetscape",
+      "prompt": "Use case: stylized-concept. A transparent atlas of FOUR isolated environment props for the isometric spring city in the reference. Precisely regular 2 columns by 2 rows, generous completely empty gutters. Same charming detailed softly lit miniature materials and orthographic camera as the reference. Top left: one single gracefully spreading cherry tree with full pale blush canopy, visible textured trunk and small tuft of grass at base, whole tree. Top right: a slender Korean neighborhood iron streetlight with an elegant curved arm and ONE glowing warm amber lantern, whole pole and foot. Bottom left: a little wooden slatted street bench with short side flower planter, empty. Bottom right: a small round lush green ornamental street tree, entire trunk and leaves. NO buildings, buildings underneath objects, islands, plinths, street, people, text, shadows extending beyond each isolated object's own footprint, cast shadow backgrounds or labels. Transparent clear alpha right around each prop, all four whole including tops and bottoms, equal cells and clean wide white-space gutters showing through. Slightly elevated diagonal isometric view. Actual premium 3D rendered warm wooden surfaces and soft occlusion, spring breeze at sunset."
+    }
+  ]
+}

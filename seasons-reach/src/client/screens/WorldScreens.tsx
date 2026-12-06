@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { CHARACTER_IDS, type CharacterId } from "../../shared/schema";
 import { CHARACTERS } from "../../data/characters";
-import { EPISODES, LOCATIONS, SEASON_LABEL, WEEKDAY_LABEL, getLocation } from "../../data/world";
+import { EPISODES, SEASON_LABEL, WEEKDAY_LABEL, getLocation } from "../../data/world";
 import { getScenario } from "../../data/scenario";
 import { describeAttitude, STAGE_LABEL } from "../../engine/relationship";
 import { whereIs } from "../../engine/schedule";
@@ -12,9 +12,13 @@ import { bgUrl, CG, charUrl } from "../lib/assets";
 import { Header, Shell } from "./MenuScreens";
 import { useAutoFocus } from "../lib/input";
 
+import { CityWalk } from "../components/CityWalk";
+
+const DAILY_VISIT: Record<string, string> = { bookstore: "seoyeon-recommend", cafe: "jiwoo-roasting", riverside: "doyoon-sketch", alley: "harin-fieldwork", cinema: "harin-credits" };
+
 const WEATHER_LABEL = { clear: "맑음", rain: "비", cloudy: "흐림", snow: "눈" } as const;
 
-export function CityMapScreen() {
+export function CityMapScreen({ active }: { active: boolean }) {
   const s = useGame();
   const g = s.game!;
   const [sel, setSel] = useState<string>("bookstore");
@@ -24,44 +28,22 @@ export function CityMapScreen() {
   const episode = EPISODES[0];
   const rootRef = useAutoFocus<HTMLDivElement>();
   return (
-    <div className="flex h-full w-full flex-col bg-[#1d1820] md:flex-row" data-testid="map" data-screen-root ref={rootRef}>
-      <div className="relative w-full md:h-full md:flex-1">
-        <div className="relative aspect-video w-full md:absolute md:inset-0 md:aspect-auto">
-          <img src={bgUrl("map")} alt="윤서시 지도" className="absolute inset-0 h-full w-full object-cover" />
-          {LOCATIONS.map((l) => {
-            const people = here.filter((h) => h.w.locationId === l.id);
-            const active = l.id === sel;
-            return (
-              <button
-                key={l.id}
-                data-testid={`pin-${l.id}`}
-                onClick={() => setSel(l.id)}
-                className="absolute -translate-x-1/2 -translate-y-full"
-                style={{ left: `${l.map.x}%`, top: `${l.map.y}%` }}
-              >
-                <span className={`flex items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-1 text-[12px] shadow-md md:text-[13px] ${active ? "bg-rose text-white" : "bg-white/95 text-ink"}`}>
-                  {l.id === "bookstore" && <span className="h-2 w-2 animate-pulse rounded-full bg-[#e0715e]" />}
-                  {l.name.replace(/독립서점 |카페 /, "")}
-                  {people.length > 0 && <span className="rounded-full bg-black/10 px-1.5">{people.length}</span>}
-                </span>
-                <span className={`mx-auto block h-3 w-0.5 ${active ? "bg-rose" : "bg-white"}`} />
-              </button>
-            );
-          })}
-          <div className="absolute left-3 top-3 rounded-xl bg-black/50 px-3 py-2 text-[13px] text-white backdrop-blur" data-testid="clock">
-            {SEASON_LABEL[g.clock.season]} · {g.clock.day + 1}일째 ({WEEKDAY_LABEL[g.clock.weekday]}) {g.clock.hour}시 · {WEATHER_LABEL[g.clock.weather]}
+    <div className="city-screen" data-testid="map" data-screen-root={active || undefined} ref={rootRef}>
+      <div className="city-left">
+        <header className="city-heading">
+          <div><h1>윤서시 산책 지도</h1>
+            <p data-testid="clock">{SEASON_LABEL[g.clock.season]} · {g.clock.day + 1}일째 ({WEEKDAY_LABEL[g.clock.weekday]}) {g.clock.hour}시 · {WEATHER_LABEL[g.clock.weather]}</p>
           </div>
-          <button onClick={() => s.reset("title")} className="absolute right-3 top-3 rounded-full bg-black/50 px-3 py-1.5 text-[13px] text-white">
-            타이틀
-          </button>
-        </div>
+          <button onClick={() => s.reset("title")}>타이틀</button>
+        </header>
+        <CityWalk selected={sel} onSelect={setSel} />
       </div>
-      <aside className="flex w-full flex-col gap-3 overflow-y-auto bg-paper p-4 md:h-full md:w-96">
+      <aside className="city-place flex w-full flex-col gap-3 bg-paper p-5">
         <h2 className="font-serif text-xl font-bold text-ink">{loc.name}</h2>
         <p className="font-serif text-[14px] leading-relaxed text-[#6a5560]">{loc.description}</p>
         <div className="rounded-xl bg-white/70 p-3">
-          <p className="mb-1 text-[12px] text-[#9a8a90]">지금 이곳에 있는 사람</p>
-          {here.filter((h) => h.w.locationId === sel).length === 0 && <p className="text-[13px] text-[#9a8a90]">아무도 없다</p>}
+          <p className="mb-1 text-[12px] text-[#816e76]">이 시간의 본편 일정</p>
+          {here.filter((h) => h.w.locationId === sel).length === 0 && <p className="text-[13px] text-[#816e76]">예정된 만남이 없다</p>}
           {here
             .filter((h) => h.w.locationId === sel)
             .map((h) => (
@@ -77,8 +59,9 @@ export function CityMapScreen() {
             <span className="block text-[13px] text-white/75">{g.ending ? "이번 화의 이야기는 끝났습니다 · 결말 다시 보기" : started ? "이야기 이어 가기" : episode.summary}</span>
           </button>
         ) : (
-          <p className="rounded-xl bg-white/60 p-3 text-[13px] text-[#8a7a80]">이번 이야기에서는 아직 갈 수 없는 곳입니다. 다음 에피소드에서 열립니다.</p>
+          <p className="rounded-xl bg-white/60 p-3 text-[13px] text-[#8a7a80]">이 장소의 본편 에피소드는 준비 중입니다.</p>
         )}
+        {DAILY_VISIT[sel] && <button className="btn-focus rounded-xl border border-[#cdb9a6] bg-white/70 px-4 py-3 text-left text-sm text-ink" onClick={() => s.push("daily", DAILY_VISIT[sel])} data-testid="visit-daily">이곳의 하루 만나기 →</button>}
         <details className="rounded-xl bg-white/60 p-3 text-[13px] text-ink">
           <summary className="cursor-pointer">계절별 에피소드</summary>
           {(["spring", "summer", "autumn", "winter"] as const).map((season) => (

@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "너에게 닿는 계절 — AI 자유 대화를 결합한 2D 비주얼 노벨 프로토타입",
+  "description": "너에게 닿는 계절 — AI 자유 대화를 결합한 2.5D 비주얼 노벨 프로토타입",
   "scripts": {
     "dev": "node scripts/dev.mjs",
     "dev:client": "vite",

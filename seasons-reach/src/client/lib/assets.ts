@@ -1,5 +1,5 @@
 /// <reference types="vite/client" />
-// 기본 배경은 manifest, 확정된 PNG 인물·장면은 아래의 일러스트 경로를 사용한다.
+// 배포 하위 경로를 기준으로 무대, 인물, 지도 텍스처를 찾는다.
 import type { Expression } from "../../shared/schema";
 import type { Presentation } from "../../engine/state";
 
@@ -19,7 +19,13 @@ export async function loadManifest(): Promise<Manifest> {
   return manifest;
 }
 
+const renderedBackgrounds = new Set([
+  "bookstore_evening", "bookstore_counter", "bookstore_reading", "bookstore_night",
+  "street_rain", "street_night", "alley", "cafe", "cinema", "riverside", "home_evening",
+]);
+
 export function bgUrl(id: string): string {
+  if (renderedBackgrounds.has(id)) return illustrationUrl("bg-" + id);
   return base + (manifest?.backgrounds[id] ?? `assets/backgrounds/${id}.svg`);
 }
 
@@ -30,7 +36,7 @@ export function charUrl(id: string, expr: Expression): string {
 }
 
 export function illustrationUrl(id: string): string {
-  return `${base}assets/illustrations/${id}.png`;
+  return `${base}assets/rendered/${id}.webp`;
 }
 
 // 차분한 대화에서만 추천·외출 자세를 쓰고, 갈등 장면에서는 해당 표정을 우선한다.

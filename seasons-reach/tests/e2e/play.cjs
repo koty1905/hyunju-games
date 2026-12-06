@@ -109,7 +109,7 @@ async function desktopFullRun(browser) {
   await page.locator('[data-testid="map"]').waitFor();
   check(await page.locator('[data-testid="clock"]').innerText().then((t) => t.includes("화")), "도시 지도에 게임 시계 표시");
   await page.locator('[data-testid="pin-cafe"]').click();
-  check(await page.getByText("아직 갈 수 없는 곳").isVisible(), "다른 장소는 다음 에피소드로 잠겨 있음");
+  check(await page.getByText("이 장소의 본편 에피소드는 준비 중입니다.").isVisible(), "카페 산책과 본편 에피소드 구별");
   await page.locator('[data-testid="pin-bookstore"]').click();
   await shot(page, "03-map");
   await page.locator('[data-testid="start-episode"]').click();
