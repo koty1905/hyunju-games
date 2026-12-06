@@ -1,0 +1,390 @@
+{
+ "version": 1,
+ "player": {
+  "name": "민준",
+  "job": "교사"
+ },
+ "clock": {
+  "day": 0,
+  "weekday": 2,
+  "hour": 20,
+  "season": "spring",
+  "weather": "rain"
+ },
+ "scenarioId": "seoyeon-spring-1",
+ "nodeId": "free1",
+ "freeTalk": {
+  "nodeId": "free1",
+  "turns": 2,
+  "ended": false
+ },
+ "pending": null,
+ "relationships": {
+  "seoyeon": {
+   "characterId": "seoyeon",
+   "stats": {
+    "attraction": 17,
+    "trust": 25,
+    "intimacy": 12,
+    "excitement": 3,
+    "conflict": 0
+   },
+   "relationshipStage": "acquaintance",
+   "sharedMemories": [
+    {
+     "id": "mem-seoyeon-mwrsinlw-0",
+     "characterId": "seoyeon",
+     "content": "민준 씨의 직업: 교사",
+     "importance": 5,
+     "emotionalValence": 0.2,
+     "timestamp": 1795349131268,
+     "sourceEventId": "seoyeon-spring-1:free1:fact-job-교사",
+     "recallConditions": [
+      "job",
+      "교사"
+     ],
+     "tier": "mid",
+     "occurrences": 1
+    },
+    {
+     "id": "mem-seoyeon-mwrsinm0-1",
+     "characterId": "seoyeon",
+     "content": "가볍게 나눈 이야기: 낭독회, 일 이야기",
+     "importance": 3,
+     "emotionalValence": 0.3,
+     "timestamp": 1795349131272,
+     "sourceEventId": "summary:seoyeon-spring-1:free1",
+     "recallConditions": [
+      "낭독회",
+      "일"
+     ],
+     "tier": "mid",
+     "occurrences": 1
+    },
+    {
+     "id": "mem-seoyeon-mwrsinm0-2",
+     "characterId": "seoyeon",
+     "content": "민준이 \"목요일 낭독회, 저도 꼭 갈게요.\"라고 약속했다",
+     "importance": 7,
+     "emotionalValence": 0.5,
+     "timestamp": 1795349131272,
+     "sourceEventId": "seoyeon-spring-1:free1:promise-reading-club",
+     "recallConditions": [
+      "약속",
+      "낭독회",
+      "목요일"
+     ],
+     "tier": "mid",
+     "occurrences": 1
+    }
+   ],
+   "unresolvedConflicts": [],
+   "promises": [
+    {
+     "id": "promise-reading-club",
+     "characterId": "seoyeon",
+     "content": "목요일 저녁 낭독회에 오기",
+     "status": "pending",
+     "madeAt": 1795349131272,
+     "dueEpisode": "spring-2"
+    }
+   ],
+   "knownFacts": [
+    {
+     "key": "player.job",
+     "value": "교사",
+     "source": "player",
+     "learnedAt": 1795349131268
+    }
+   ],
+   "boundaries": [],
+   "storyFlags": {
+    "first_impression": "thanks",
+    "photo_taken": true,
+    "book_choice": "card",
+    "introduced": true,
+    "tea": "yes"
+   },
+   "actCounts": {
+    "thanks": 2,
+    "ask_about_her_work": 1,
+    "compliment": 1,
+    "agreement": 1,
+    "self_disclosure": 2,
+    "book_talk": 1,
+    "promise": 1
+   },
+   "journal": [
+    {
+     "at": 1795349131272,
+     "text": "목요 낭독회에 오겠다는 약속을 기억해 두었다"
+    }
+   ]
+  },
+  "jiwoo": {
+   "characterId": "jiwoo",
+   "stats": {
+    "attraction": 10,
+    "trust": 20,
+    "intimacy": 0,
+    "excitement": 0,
+    "conflict": 0
+   },
+   "relationshipStage": "stranger",
+   "sharedMemories": [],
+   "unresolvedConflicts": [],
+   "promises": [],
+   "knownFacts": [],
+   "boundaries": [],
+   "storyFlags": {},
+   "actCounts": {},
+   "journal": []
+  },
+  "harin": {
+   "characterId": "harin",
+   "stats": {
+    "attraction": 10,
+    "trust": 20,
+    "intimacy": 0,
+    "excitement": 0,
+    "conflict": 0
+   },
+   "relationshipStage": "stranger",
+   "sharedMemories": [],
+   "unresolvedConflicts": [],
+   "promises": [],
+   "knownFacts": [],
+   "boundaries": [],
+   "storyFlags": {},
+   "actCounts": {},
+   "journal": []
+  },
+  "doyoon": {
+   "characterId": "doyoon",
+   "stats": {
+    "attraction": 10,
+    "trust": 20,
+    "intimacy": 0,
+    "excitement": 0,
+    "conflict": 0
+   },
+   "relationshipStage": "stranger",
+   "sharedMemories": [],
+   "unresolvedConflicts": [],
+   "promises": [],
+   "knownFacts": [],
+   "boundaries": [],
+   "storyFlags": {},
+   "actCounts": {},
+   "journal": []
+  }
+ },
+ "log": [
+  {
+   "speaker": "narration",
+   "text": "삼월 마지막 주 화요일 저녁. 집으로 가는 길에 비가 쏟아지기 시작했다. 우산은 없었다.",
+   "at": 1795349131263
+  },
+  {
+   "speaker": "narration",
+   "text": "골목 끝에 불이 켜진 작은 가게가 보였다. 나무 간판에 '문장 사이'라고 적혀 있다.",
+   "at": 1795349131263
+  },
+  {
+   "speaker": "narration",
+   "text": "문을 열자 작은 종소리가 났다. 종이 냄새와 노란 조명. 빗소리가 한 겹 멀어졌다.",
+   "at": 1795349131263
+  },
+  {
+   "speaker": "character",
+   "characterId": "seoyeon",
+   "text": "어서 오세요. …비 많이 오죠? 우산꽂이는 문 옆에 있어요.",
+   "expression": "neutral",
+   "at": 1795349131263
+  },
+  {
+   "speaker": "narration",
+   "text": "카운터 너머에서 크림색 카디건을 입은 사람이 고개를 들었다. 손에는 만년필이, 앞에는 작은 카드 더미가 놓여 있다.",
+   "at": 1795349131263
+  },
+  {
+   "speaker": "character",
+   "characterId": "seoyeon",
+   "text": "아, 우산이 없으시구나. 아홉 시에 문을 닫긴 하는데, 그 전까지는 편하게 계셔도 돼요.",
+   "expression": "worried",
+   "at": 1795349131263
+  },
+  {
+   "speaker": "player",
+   "text": "감사합니다. 비 그칠 때까지만 신세 질게요.",
+   "at": 1795349131264
+  },
+  {
+   "speaker": "character",
+   "characterId": "seoyeon",
+   "text": "신세는요. 비 피하러 오신 분들 덕에 먹고사는 서점이에요. …농담이에요. 반쯤은요.",
+   "expression": "happy",
+   "at": 1795349131266
+  },
+  {
+   "speaker": "narration",
+   "text": "서가 사이를 천천히 걸었다. 책마다 작은 카드가 꽂혀 있다. 손으로 쓴 글씨다.",
+   "at": 1795349131266
+  },
+  {
+   "speaker": "narration",
+   "text": "한 시집 앞에서 걸음이 멈췄다. 『어떤 비는 오래 내린다』. 카드에는 이렇게 적혀 있었다.",
+   "at": 1795349131266
+  },
+  {
+   "speaker": "narration",
+   "text": "「우산을 접는 법을 배운 날, 나는 젖는 법도 배웠다.」 ― 37쪽을 읽고 나면, 오늘은 집까지 천천히 걸어가 보세요.",
+   "at": 1795349131266
+  },
+  {
+   "speaker": "narration",
+   "text": "문장이 좋아서, 나도 모르게 휴대폰을 꺼내 카드를 사진으로 찍었다. 찰칵, 작은 소리가 났다.",
+   "at": 1795349131266
+  },
+  {
+   "speaker": "narration",
+   "text": "어느새 그녀가 서가 끝에 서 있었다. 책을 정리하던 손이 잠깐 멈춰 있었다.",
+   "at": 1795349131266
+  },
+  {
+   "speaker": "character",
+   "characterId": "seoyeon",
+   "text": "그 시집, 오늘 같은 날 고르시는 분이 많아요.",
+   "expression": "neutral",
+   "at": 1795349131266
+  },
+  {
+   "speaker": "player",
+   "text": "카드 글이 좋아서요. 이거 직접 쓰신 거예요?",
+   "at": 1795349131266
+  },
+  {
+   "speaker": "character",
+   "characterId": "seoyeon",
+   "text": "네… 제가 써요. 읽고 나서 남는 한 문장만 적어요. 길게 쓰면 책보다 제 말이 더 많아지니까요.",
+   "expression": "shy",
+   "at": 1795349131267
+  },
+  {
+   "speaker": "character",
+   "characterId": "seoyeon",
+   "text": "저는 한서연이에요. 이 서점을 맡고 있어요. 원래는 이모 가게였는데, 작년에 넘겨받았어요.",
+   "expression": "neutral",
+   "at": 1795349131267
+  },
+  {
+   "speaker": "player",
+   "text": "민준이에요. …비 덕분에 들어왔어요.",
+   "at": 1795349131267
+  },
+  {
+   "speaker": "character",
+   "characterId": "seoyeon",
+   "text": "민준 씨. 그럼 비한테 고마워해야겠네요.",
+   "expression": "happy",
+   "at": 1795349131267
+  },
+  {
+   "speaker": "narration",
+   "text": "창밖의 비는 그칠 기미가 없었다. 서연이 카운터 쪽을 돌아보았다.",
+   "at": 1795349131267
+  },
+  {
+   "speaker": "character",
+   "characterId": "seoyeon",
+   "text": "차 한 잔 드릴까요? 손님 없는 저녁엔 저도 혼자 마시기 심심해서요.",
+   "expression": "neutral",
+   "at": 1795349131267
+  },
+  {
+   "speaker": "player",
+   "text": "좋아요, 감사합니다.",
+   "at": 1795349131267
+  },
+  {
+   "speaker": "narration",
+   "text": "카운터 옆 작은 탁자에 찻잔 두 개가 놓였다. 보리차 냄새가 났다.",
+   "at": 1795349131268
+  },
+  {
+   "speaker": "character",
+   "characterId": "seoyeon",
+   "text": "그리고 혹시 몰라서 말씀드리면… 목요일 저녁마다 여기서 작은 낭독회를 해요. 다섯 명쯤 오는 조용한 모임이에요.",
+   "expression": "shy",
+   "at": 1795349131268
+  },
+  {
+   "speaker": "character",
+   "characterId": "seoyeon",
+   "text": "그럼… 비 그칠 때까지 이야기나 해요. 손님 이야기 듣는 거, 사실 이 일에서 제일 좋아하는 부분이에요.",
+   "expression": "happy",
+   "at": 1795349131268
+  },
+  {
+   "speaker": "player",
+   "text": "저는 교사예요.",
+   "at": 1795349131268
+  },
+  {
+   "speaker": "character",
+   "characterId": "seoyeon",
+   "text": "교사시구나. 아이들 목소리를 하루 종일 들으셨겠네요. 여기는 조용해서 다행이에요.",
+   "expression": "happy",
+   "at": 1795349131272
+  },
+  {
+   "speaker": "player",
+   "text": "목요일 낭독회, 저도 꼭 갈게요.",
+   "at": 1795349131272
+  },
+  {
+   "speaker": "character",
+   "characterId": "seoyeon",
+   "text": "정말요? 그럼 목요일 일곱 시예요. 자리는 하나 남겨 둘게요. …오신다고 했으니까요.",
+   "expression": "happy",
+   "at": 1795349131272
+  }
+ ],
+ "presentation": {
+  "background": "bookstore_counter",
+  "timeOfDay": "evening",
+  "weather": "rain",
+  "character": "seoyeon",
+  "expression": "happy",
+  "gesture": "nod",
+  "gestureSeq": 12,
+  "emotion": "pleased",
+  "camera": "close",
+  "transition": "fade"
+ },
+ "flags": {
+  "__title": "봄 · 1화 — 비 오는 저녁, 문장 사이",
+  "reading_club_mentioned": true
+ },
+ "album": [
+  "cg_card",
+  "cg_tea"
+ ],
+ "endingsSeen": [],
+ "ending": null,
+ "sceneTags": [
+  "tea"
+ ],
+ "createdAt": 1795349131263,
+ "updatedAt": 1795349131268,
+ "playTimeMs": 0,
+ "debug": [
+  "[choice] \"감사합니다. 비 그칠 때까지만 신세 질게요.\" → thanks Δ attraction+1 trust+1",
+  "[choice] \"카드 글이 좋아서요. 이거 직접 쓰신 거예요?\" → ask_about_her_work,compliment Δ attraction+2 trust+1 intimacy+3",
+  "[choice] \"좋아요, 감사합니다.\" → thanks,agreement Δ attraction+1 trust+1 intimacy+1",
+  "[free] \"저는 교사예요.\" → self_disclosure Δ trust+1 intimacy+2",
+  "[local] AI 제안 intimacy+1",
+  "[free] \"목요일 낭독회, 저도 꼭 갈게요.\" → book_talk,promise,self_disclosure Δ attraction+3 trust+1 intimacy+5 excitement+2",
+  "[local] AI 제안 excitement+1"
+ ]
+}

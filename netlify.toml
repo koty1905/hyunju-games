@@ -1,4 +1,16 @@
-# 이 저장소가 게임 사이트(hyunju-games)다. 빌드할 것은 없고, 게임 파일만 _site로 모아 그대로 배포한다.
+# 이 저장소가 게임 사이트(hyunju-games)다. 게임 파일을 _site로 모아 배포하고, 너에게 닿는 계절만 빌드한다.
 [build]
   command = "sh build.sh"
   publish = "_site"
+  functions = "_functions"
+
+[build.environment]
+  # 너에게 닿는 계절의 Vite 8은 Node 20.19 이상이 필요하다
+  NODE_VERSION = "22"
+
+# 너에게 닿는 계절의 대화 API. GET은 상태 확인, POST는 대화 생성.
+[[redirects]]
+  from = "/seasons-reach/api/*"
+  to = "/.netlify/functions/seasons-dialogue"
+  status = 200
+  force = true

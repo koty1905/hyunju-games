@@ -1,0 +1,64 @@
+{
+  "characters": {
+    "seoyeon": {
+      "neutral": "assets/characters/seoyeon/neutral.svg",
+      "happy": "assets/characters/seoyeon/happy.svg",
+      "shy": "assets/characters/seoyeon/shy.svg",
+      "surprised": "assets/characters/seoyeon/surprised.svg",
+      "worried": "assets/characters/seoyeon/worried.svg",
+      "sad": "assets/characters/seoyeon/sad.svg",
+      "angry": "assets/characters/seoyeon/angry.svg",
+      "affectionate": "assets/characters/seoyeon/affectionate.svg"
+    },
+    "jiwoo": {
+      "neutral": "assets/characters/jiwoo/neutral.svg",
+      "happy": "assets/characters/jiwoo/happy.svg",
+      "shy": "assets/characters/jiwoo/shy.svg",
+      "surprised": "assets/characters/jiwoo/surprised.svg",
+      "worried": "assets/characters/jiwoo/worried.svg",
+      "sad": "assets/characters/jiwoo/sad.svg",
+      "angry": "assets/characters/jiwoo/angry.svg",
+      "affectionate": "assets/characters/jiwoo/affectionate.svg"
+    },
+    "harin": {
+      "neutral": "assets/characters/harin/neutral.svg",
+      "happy": "assets/characters/harin/happy.svg",
+      "shy": "assets/characters/harin/shy.svg",
+      "surprised": "assets/characters/harin/surprised.svg",
+      "worried": "assets/characters/harin/worried.svg",
+      "sad": "assets/characters/harin/sad.svg",
+      "angry": "assets/characters/harin/angry.svg",
+      "affectionate": "assets/characters/harin/affectionate.svg"
+    },
+    "doyoon": {
+      "neutral": "assets/characters/doyoon/neutral.svg",
+      "happy": "assets/characters/doyoon/happy.svg",
+      "shy": "assets/characters/doyoon/shy.svg",
+      "surprised": "assets/characters/doyoon/surprised.svg",
+      "worried": "assets/characters/doyoon/worried.svg",
+      "sad": "assets/characters/doyoon/sad.svg",
+      "angry": "assets/characters/doyoon/angry.svg",
+      "affectionate": "assets/characters/doyoon/affectionate.svg"
+    }
+  },
+  "backgrounds": {
+    "bookstore_evening": "assets/backgrounds/bookstore_evening.svg",
+    "bookstore_night": "assets/backgrounds/bookstore_night.svg",
+    "bookstore_reading": "assets/backgrounds/bookstore_reading.svg",
+    "bookstore_counter": "assets/backgrounds/bookstore_counter.svg",
+    "street_rain": "assets/backgrounds/street_rain.svg",
+    "street_night": "assets/backgrounds/street_night.svg",
+    "home_evening": "assets/backgrounds/home_evening.svg",
+    "cafe": "assets/backgrounds/cafe.svg",
+    "riverside": "assets/backgrounds/riverside.svg",
+    "alley": "assets/backgrounds/alley.svg",
+    "cinema": "assets/backgrounds/cinema.svg",
+    "map": "assets/backgrounds/map.svg"
+  },
+  "sheets": {
+    "seoyeon": "assets/characters/seoyeon/sheet.svg",
+    "jiwoo": "assets/characters/jiwoo/sheet.svg",
+    "harin": "assets/characters/harin/sheet.svg",
+    "doyoon": "assets/characters/doyoon/sheet.svg"
+  }
+}
