@@ -5,11 +5,15 @@ import { DAILY_MOMENTS, type DailyMoment } from "../../data/daily";
 import { bgUrl, illustrationUrl } from "../lib/assets";
 import { useGame } from "../store/game";
 import { Header, Shell } from "./MenuScreens";
+import { Foreground, useSceneDepth } from "../components/SceneDepth";
 
 export function DailyScreen() {
   const pop = useGame((s) => s.pop);
-  const [character, setCharacter] = useState<CharacterId>("seoyeon");
-  const [index, setIndex] = useState(0);
+  const depth = useSceneDepth();
+  const startId = useGame((s) => s.dailyMomentId);
+  const start = DAILY_MOMENTS.find((m) => m.id === startId) ?? DAILY_MOMENTS[0];
+  const [character, setCharacter] = useState<CharacterId>(start.character);
+  const [index, setIndex] = useState(() => DAILY_MOMENTS.filter((m) => m.character === start.character).indexOf(start));
   const moments = DAILY_MOMENTS.filter((m) => m.character === character);
   const moment = moments[index];
   return (
@@ -32,16 +36,17 @@ export function DailyScreen() {
         </div>
         <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_240px]">
           <section className="overflow-hidden rounded-3xl border border-white/15 bg-paper shadow-2xl">
-            <div className="relative aspect-[16/10] overflow-hidden bg-[#393138]" data-testid="daily-stage" data-art={moment.art}>
+            <div {...depth} className="relative aspect-[16/10] overflow-hidden bg-[#393138]" data-testid="daily-stage" data-art={moment.art}>
               {moment.kind === "scene" ? (
-                <img key={moment.art} src={illustrationUrl(moment.art)} alt={`${CHARACTERS[character].name}, ${moment.title}`} className="fade-in h-full w-full object-cover" />
+                <div className="depth-back"><img key={moment.art} src={illustrationUrl(moment.art)} alt={`${CHARACTERS[character].name}, ${moment.title}`} className="fade-in h-full w-full object-cover" /></div>
               ) : (
                 <>
-                  <img src={bgUrl(moment.background)} alt="" className="absolute inset-0 h-full w-full object-cover" />
+                  <div className="depth-back"><img src={bgUrl(moment.background)} alt="" className="absolute inset-0 h-full w-full object-cover" /></div>
                   <div className="absolute inset-0 bg-[#33222b]/10" />
-                  <img key={moment.art} src={illustrationUrl(moment.art)} alt={`${CHARACTERS[character].name}, ${moment.outfit}`} className="sprite-enter absolute -bottom-[14%] left-1/2 h-[122%] max-w-none -translate-x-1/2" />
+                  <div className="depth-actor"><img key={moment.art} src={illustrationUrl(moment.art)} alt={`${CHARACTERS[character].name}, ${moment.outfit}`} className="sprite-enter absolute -bottom-[14%] left-1/2 h-[112%] max-w-none -translate-x-1/2" /></div>
                 </>
               )}
+              <Foreground background={moment.background} />
               <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#211c22]/65 to-transparent" />
               <p className="absolute bottom-4 left-5 text-[12px] tracking-wide text-white/90">{moment.place} <span className="mx-2 text-white/40">/</span>{moment.time}</p>
             </div>

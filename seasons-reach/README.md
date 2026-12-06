@@ -1,6 +1,6 @@
 # 너에게 닿는 계절
 
-현실적인 성인 연애를 다루는 2D 비주얼 노벨 프로토타입입니다. 정해진 선택지와 AI 자유 대화를 결합했습니다.
+현실적인 성인 연애를 다루는 2.5D 비주얼 노벨 프로토타입입니다. 정해진 선택지와 AI 자유 대화를 결합했습니다. 새 게임을 시작하면 윤서시 산책 지도가 열립니다. 네 인물 중 한 명을 고르고 길이나 장소를 누르거나 방향키로 걸어 보세요. 서점에서는 봄 1화를 시작할 수 있습니다.
 이번 버전은 서연을 중심으로 한 봄 1화 「비 오는 저녁, 문장 사이」를 처음부터 엔딩까지 플레이할 수 있습니다.
 
 [awesome-gamedev-agent-skills](https://github.com/koty1905/awesome-gamedev-agent-skills)의 스킬(visual-novel, save-systems, game-ui-ux, input-systems, game-feel, audio-design, create-game-assets)로 다시 점검하고 다듬었습니다. 무엇을 바꿨는지는 [`docs/SKILLS-APPLIED.md`](docs/SKILLS-APPLIED.md)에 있습니다.

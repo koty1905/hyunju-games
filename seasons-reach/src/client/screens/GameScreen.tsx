@@ -10,6 +10,7 @@ import { FreeTalkPanel } from "../components/FreeTalkPanel";
 import { FxLayer } from "../components/FxLayer";
 import { useGame } from "../store/game";
 import { usePortrait } from "../lib/usePortrait";
+import { useSceneDepth } from "../components/SceneDepth";
 import { charUrl } from "../lib/assets";
 import { trapTab, useAutoFocus } from "../lib/input";
 import { emit } from "../lib/events";
@@ -40,6 +41,7 @@ export function GameScreen() {
   const sc = getScenario(g.scenarioId);
   const node = getNode(sc, g.nodeId);
   const portrait = usePortrait();
+  const depth = useSceneDepth();
   const [title, setTitle] = useState<string | null>(null);
   const line = currentLine(g);
   const overlay = s.stack[s.stack.length - 1] !== "game";
@@ -167,6 +169,7 @@ export function GameScreen() {
   return (
     <div className="relative flex h-full w-full flex-col items-center justify-center bg-[#1d1820]" data-testid="game" data-screen-root={overlay ? undefined : true}>
       <div
+        {...depth}
         className={portrait ? "relative w-full flex-[0_0_48%]" : "relative aspect-video w-full max-h-full"}
         style={portrait ? undefined : { maxWidth: "calc(100vh * 16 / 9)" }}
       >

@@ -5,7 +5,7 @@ Netlify 사이트 `hyunju-games`(https://hyunju-games.netlify.app)로 배포되�
 
 ## 비주얼 노벨
 
-- [seasons-reach](seasons-reach/) — 너에게 닿는 계절: AI 자유 대화를 결합한 2D 비주얼 노벨 (서연 봄 1화). React와 Vite로 만들었고, `build.sh`가 화면을 `/seasons-reach/`에, 대화 API를 Netlify 함수 `seasons-dialogue`에 빌드합니다. AI 대화에는 이 Netlify 프로젝트의 환경 변수 `ANTHROPIC_API_KEY`와 `GAME_CODE`(게임 암호)가 필요하며, 없으면 오프라인 응답기로 플레이합니다. 자세한 내용은 `seasons-reach/README.md`를 보세요.
+- [seasons-reach](seasons-reach/) — 너에게 닿는 계절: AI 자유 대화를 결합한 2.5D 비주얼 노벨 (서연 봄 1화). React와 Vite로 만들었고, `build.sh`가 화면을 `/seasons-reach/`에, 대화 API를 Netlify 함수 `seasons-dialogue`에 빌드합니다. AI 대화에는 이 Netlify 프로젝트의 환경 변수 `ANTHROPIC_API_KEY`와 `GAME_CODE`(게임 암호)가 필요하며, 없으면 오프라인 응답기로 플레이합니다. 자세한 내용은 `seasons-reach/README.md`를 보세요.
 
 ## 고전 게임
 

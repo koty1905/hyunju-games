@@ -1,5 +1,66 @@
 @import "tailwindcss";
 
+/* The story camera still frames the shot. These outer layers respond to the viewer. */
+[data-depth-scene] { touch-action: pan-y pinch-zoom; }
+.depth-back, .depth-actor, .depth-front {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transition: transform 160ms ease-out;
+}
+.depth-back { inset: -1.7%; transform: translate(calc(var(--look-x, 0) * -0.65%), calc(var(--look-y, 0) * -0.65%)); }
+.depth-actor { transform: translate(calc(var(--look-x, 0) * 1.2%), calc(var(--look-y, 0) * 0.8%)); }
+.depth-front { inset: -2.5%; transform: translate(calc(var(--look-x, 0) * 2%), calc(var(--look-y, 0) * 1.8%)); overflow: hidden; }
+.near-books { position: absolute; left: -2%; bottom: -8%; height: 32%; width: 12%; display: flex; align-items: end; gap: 3%; filter: blur(3px); opacity: .8; transform: rotate(-9deg); }
+.near-books i { height: 83%; width: 22%; border-radius: 4px; background: linear-gradient(90deg,#302c33,#64514a 76%,#45383c); border-top: 4px solid #9b8470; }
+.near-books i:nth-child(2) { height: 100%; background: linear-gradient(90deg,#30393a,#56605c); }
+.near-books i:nth-child(3) { height: 68%; transform: rotate(-12deg); }
+.near-window { position: absolute; right: -2%; top: -3%; height: 110%; width: 5%; filter: blur(4px); opacity: .46; background: linear-gradient(90deg,#51404a,#261f29 65%,#967a6a); transform: rotate(1deg); }
+.near-leaves { position: absolute; top: -3%; left: -2%; width: 16%; height: 22%; filter: blur(4px); opacity: .54; transform: rotate(-18deg); }
+.near-leaves i { display: block; width: 70%; height: 23%; background: #354843; border-radius: 0 95%; transform: rotate(14deg); }
+.near-leaves i:nth-child(2) { width: 85%; transform: rotate(-8deg); }
+.near-leaves i:last-child { width: 48%; }
+
+.city-screen { display: grid; grid-template-columns: minmax(0,1fr) minmax(265px,29%); height: 100%; overflow: hidden; background: #302c38; }
+.city-left { min-width: 0; overflow-y: auto; display: flex; flex-direction: column; color: #fff4e4; background: radial-gradient(ellipse at 48% 43%,#645660 0%,#493e4b 48%,#302b37 88%); }
+.city-heading { display: flex; justify-content: space-between; align-items: flex-start; padding: clamp(16px,3vw,46px) clamp(16px,3.5vw,52px) 0; }
+.city-heading h1 { font: 700 clamp(21px,2.5vw,35px)/1.25 var(--font-serif); letter-spacing: -.04em; }
+.city-heading p { font-size: 13px; margin-top: 8px; color: #e8caba; }
+.city-heading button, .city-arrows button { border: 1px solid #ffffff40; border-radius: 12px; background: #332d39; color: #f5e7da; }
+.city-heading button { padding: 8px 15px; font-size: 13px; }
+.city-explore { width: 100%; margin: auto; padding-block: 5px 24px; }
+.city-map-scroll { overflow: auto; scrollbar-width: thin; }
+.city-board { position: relative; margin: auto; width: min(100%,1100px); aspect-ratio: 800 / 510; }
+.city-board.city-zoomed { width: 144%; max-width: none; }
+.city-board > svg { width: 100%; height: 100%; display: block; }
+.city-building, .city-board > svg { cursor: pointer; }
+.city-pin { position: absolute; translate: -50% -75%; white-space: nowrap; background: #372f39f5; color: #fff2df; border: 1px solid #c2a690; padding: 3px 10px; border-radius: 20px; font: 600 clamp(10px,1vw,13px)/1.4 var(--font-sans); box-shadow: 0 2px 5px #44323a40; }
+.city-pin[aria-pressed="true"] { background: #ffe2ac; border-color: #fff0d3; color: #593d36; }
+.city-pin::after { content: ""; position: absolute; inset: -6px -3px; }
+.city-controls { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px 25px; padding-inline: 12px; }
+.city-walkers, .city-arrows { display: flex; align-items: center; gap: 5px; }
+.city-walkers button { display: flex; align-items: center; gap: 5px; border: 1px solid #86767c; border-radius: 22px; background: #3a323c; padding: 3px 10px 3px 3px; font-size: 13px; min-height: 38px; }
+.city-walkers button[aria-pressed="true"] { color: #513c39; background: #f5dec4; border-color: #f5dec4; }
+.city-walkers img { width: 26px; height: 29px; object-fit: cover; object-position: center top; border-radius: 50%; background: #b5a296; }
+.city-arrows button { width: 36px; height: 36px; }
+.city-help { text-align: center; color: #e5d0c1; min-height: 1.5em; margin: 10px 0 0; font-size: 12px; }
+.city-place { overflow-y: auto; }
+@media (max-width: 767px) {
+  .city-screen { display: block; overflow-y: auto; }
+  .city-left, .city-place { overflow: visible; }
+  .city-explore { padding-block: 0 15px; }
+  .city-heading { padding-top: max(14px, env(safe-area-inset-top)); }
+  .city-pin { padding: 2px 6px; }
+  .city-controls { gap: 8px 12px; }
+  .city-arrows button { width: 44px; height: 44px; }
+  .city-walkers button { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .depth-back, .depth-actor, .depth-front { transform: none; transition: none; }
+}
+html[data-reduce-motion="true"] :is(.depth-back,.depth-actor,.depth-front) { transform: none; transition: none; }
+
+
 @theme {
   --font-serif: "Gowun Batang", "Noto Serif KR", "AppleMyungjo", serif;
   --font-sans: "Gowun Dodum", "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;

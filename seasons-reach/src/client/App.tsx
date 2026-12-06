@@ -72,10 +72,12 @@ export function App() {
   const current = top(stack);
   const base = [...stack].reverse().find((x) => !MODAL_SCREENS.includes(x)) ?? "title";
   const needsGame = base === "game" || base === "map" || base === "ending" || MODAL_SCREENS.includes(current);
-  const view = needsGame && !hasGame ? <TitleScreen /> : renderScreen(base);
+  const mapOpen = hasGame && stack.includes("map");
+  const view = needsGame && !hasGame ? <TitleScreen /> : base === "map" ? null : renderScreen(base);
 
   return (
     <div className="h-full w-full" data-screen={current}>
+      {mapOpen && <div className="h-full" hidden={base !== "map"}><CityMapScreen active={base === "map"} /></div>}
       {view}
       {hasGame && current === "menu" && <MenuModal />}
       {hasGame && current === "backlog" && <BacklogModal />}
@@ -154,8 +156,6 @@ function renderScreen(screen: Screen) {
       return <SlotsScreen />;
     case "setup":
       return <SetupScreen />;
-    case "map":
-      return <CityMapScreen />;
     case "game":
       return <GameScreen />;
     case "record":

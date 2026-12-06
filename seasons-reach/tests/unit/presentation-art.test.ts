@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { existsSync } from "node:fs";
 import { DAILY_MOMENTS } from "../../src/data/daily";
 import { CHARACTER_IDS, EXPRESSIONS } from "../../src/shared/schema";
-import { charUrl, illustrationUrl, portraitUrl, stageIllustration } from "../../src/client/lib/assets";
+import { bgUrl, charUrl, illustrationUrl, portraitUrl, stageIllustration } from "../../src/client/lib/assets";
 
 describe("상황별 일러스트", () => {
   it("갈등·슬픔을 웃는 추천 자세로 덮지 않는다", () => {
@@ -28,7 +28,7 @@ describe("상황별 일러스트", () => {
       expect(moments.filter((m) => m.kind === "scene")).toHaveLength(1);
       for (const m of moments) {
         expect(existsSync(`public${illustrationUrl(m.art)}`)).toBe(true);
-        expect(existsSync(`public/assets/backgrounds/${m.background}.svg`)).toBe(true);
+        expect(existsSync(`public${bgUrl(m.background)}`)).toBe(true);
         expect(m.lines.length).toBeGreaterThan(1);
         expect(m.choices.length).toBe(2);
         expect(m.choices.every((c) => c.reply.length > 0)).toBe(true);
