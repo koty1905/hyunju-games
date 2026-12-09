@@ -47,7 +47,7 @@ interface Store {
   settings: Settings;
   global: Global;
   seen: Set<string>;
-  server: { ok: boolean; provider?: string; model?: string | null; needsCode?: boolean };
+  server: { ok: boolean; provider?: string; model?: string | null; needsCode?: boolean; tts?: boolean };
   gameCode: string;
   busy: boolean;
   aiError: { message: string; retryable: boolean; badCode?: boolean } | null;

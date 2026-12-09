@@ -16,5 +16,6 @@ done
   npm ci --no-audit --no-fund
   VITE_BASE=/seasons-reach/ VITE_API_BASE=/seasons-reach/api npx vite build --outDir ../_site/seasons-reach --emptyOutDir
   FUNCTIONS_OUT=../_functions npx vite build --config vite.function.config.ts
+  FUNCTION=tts FUNCTIONS_OUT=../_functions npx vite build --config vite.function.config.ts
 )
 echo "배포할 파일 $(find _site -type f | wc -l)개"

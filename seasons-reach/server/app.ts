@@ -7,10 +7,12 @@ import { validateAIResponse, ValidationError } from "../src/engine/validator";
 import type { AIProvider } from "./providers";
 import { ProviderError } from "./providers";
 import { CODE_HEADER, codeMatches, requiredCode } from "./access";
+import { synthesize, TtsError, ttsConfig, type TtsConfig } from "./tts";
 
 export const MAX_BODY = 16 * 1024;
 const MAX_ATTEMPTS = 2;
 const RATE_LIMIT = 40; // 1분에 IP당 요청 수
+const TTS_RATE_LIMIT = 60; // 음성은 대사마다 부르므로 조금 넉넉하게
 
 const MIME: Record<string, string> = {
   ".html": "text/html; charset=utf-8",
@@ -84,18 +86,39 @@ export async function handleDialogue(
 // 암호가 틀리면 401. 클라이언트는 이 응답을 보고 암호 입력을 요청한다.
 export const BAD_CODE: DialogueResponse = { ok: false, provider: "", error: "게임 암호가 맞지 않습니다", retryable: false, code: "bad_code" };
 
-export function healthPayload(provider: AIProvider, code: string | null) {
-  return { ok: true, provider: provider.name, model: provider.model ?? null, needsCode: !!code };
+export function healthPayload(provider: AIProvider, code: string | null, tts = !!ttsConfig()) {
+  return { ok: true, provider: provider.name, model: provider.model ?? null, needsCode: !!code, tts };
 }
 
-export function createApp(provider: AIProvider, opts: { staticDir?: string; code?: string | null } = {}): Server {
+// 음성 생성 결과. 성공하면 WAV, 실패하면 JSON 오류. 게임은 음성 없이 계속 진행한다.
+export async function handleTts(
+  body: unknown,
+  cfg: TtsConfig | null,
+  opts: { timeoutMs?: number; fetchImpl?: typeof fetch } = {},
+): Promise<{ status: number; wav?: Buffer; error?: string }> {
+  if (!cfg) return { status: 503, error: "음성 기능이 설정되지 않았습니다" };
+  try {
+    const wav = await synthesize(body, cfg, { signal: AbortSignal.timeout(opts.timeoutMs ?? 25_000), fetchImpl: opts.fetchImpl });
+    return { status: 200, wav };
+  } catch (err) {
+    if (err instanceof TtsError) return { status: err.status, error: err.message };
+    return { status: 500, error: "음성 생성 중 오류" };
+  }
+}
+
+export function createApp(
+  provider: AIProvider,
+  opts: { staticDir?: string; code?: string | null; tts?: TtsConfig | null; ttsFetch?: typeof fetch } = {},
+): Server {
   const hits = new Map<string, { count: number; reset: number }>();
+  const ttsHits = new Map<string, { count: number; reset: number }>();
   const code = opts.code === undefined ? requiredCode() : opts.code;
+  const tts = opts.tts === undefined ? ttsConfig() : opts.tts;
   return createServer(async (req, res) => {
     const url = new URL(req.url ?? "/", "http://localhost");
     try {
       if (url.pathname === "/api/health") {
-        return send(res, 200, healthPayload(provider, code));
+        return send(res, 200, healthPayload(provider, code, !!tts));
       }
       if (url.pathname === "/api/dialogue") {
         if (req.method !== "POST") return send(res, 405, { ok: false, error: "POST only" });
@@ -114,6 +137,26 @@ export function createApp(provider: AIProvider, opts: { staticDir?: string; code
         }
         const { status, payload } = await handleDialogue(body, provider);
         return send(res, status, payload);
+      }
+      if (url.pathname === "/api/tts") {
+        if (req.method !== "POST") return send(res, 405, { ok: false, error: "POST only" });
+        const given = req.headers[CODE_HEADER];
+        if (!codeMatches(Array.isArray(given) ? given[0] : given, code)) return send(res, 401, { ...BAD_CODE, provider: "tts" });
+        const ip = req.socket.remoteAddress ?? "?";
+        const now = Date.now();
+        const h = ttsHits.get(ip);
+        if (!h || h.reset < now) ttsHits.set(ip, { count: 1, reset: now + 60_000 });
+        else if (++h.count > TTS_RATE_LIMIT) return send(res, 429, { ok: false, error: "음성 요청이 너무 많습니다" });
+        let body: unknown;
+        try {
+          body = JSON.parse(await readBody(req));
+        } catch {
+          return send(res, 400, { ok: false, error: "잘못된 요청 본문" });
+        }
+        const out = await handleTts(body, tts, { fetchImpl: opts.ttsFetch });
+        if (!out.wav) return send(res, out.status, { ok: false, error: out.error });
+        res.writeHead(200, { "content-type": "audio/wav", "cache-control": "private, max-age=86400" });
+        return res.end(out.wav);
       }
       if (url.pathname.startsWith("/api/")) return send(res, 404, { ok: false, error: "not found" });
 

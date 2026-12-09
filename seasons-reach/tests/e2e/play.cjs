@@ -22,12 +22,12 @@ async function shot(page, name) {
   if (SHOTS) await page.screenshot({ path: path.join(SHOTS, `${name}.png`) });
 }
 
-async function startServer() {
+async function startServer(port = PORT, extraEnv = {}) {
   const proc = spawn(process.execPath, [path.join(root, "node_modules/tsx/dist/cli.mjs"), "server/index.ts"], {
     cwd: root,
     detached: process.platform !== "win32",
     windowsHide: true,
-    env: { ...process.env, NODE_ENV: "production", AI_PROVIDER: "offline", API_PORT: String(PORT) },
+    env: { ...process.env, NODE_ENV: "production", AI_PROVIDER: "offline", API_PORT: String(port), ...extraEnv },
     stdio: ["ignore", "pipe", "inherit"],
   });
   await new Promise((resolve, reject) => {
@@ -84,8 +84,8 @@ async function lineText(page) {
   return prev;
 }
 
-async function newGame(page, name) {
-  await page.goto(BASE);
+async function newGame(page, name, base = BASE) {
+  await page.goto(base);
   await page.locator('[data-testid="new-game"]').click();
   await page.locator('[data-testid="name"]').fill(name);
   await page.locator('[data-testid="setup-start"]').click();
@@ -399,6 +399,77 @@ async function readerRun(browser) {
   await ctx.close();
 }
 
+// 가짜 Gemini TTS 서버: 받은 요청을 기록하고 0.4초짜리 사인파 PCM을 돌려준다
+function fakeGemini() {
+  const http = require("node:http");
+  const calls = [];
+  const rate = 24000;
+  const pcm = Buffer.alloc(rate * 0.4 * 2);
+  for (let i = 0; i < pcm.length / 2; i++) pcm.writeInt16LE(Math.round(Math.sin((i / rate) * 2 * Math.PI * 220) * 6000), i * 2);
+  const srv = http.createServer((req, res) => {
+    let body = "";
+    req.on("data", (d) => (body += d));
+    req.on("end", () => {
+      calls.push({ url: req.url, key: req.headers["x-goog-api-key"], body: JSON.parse(body || "{}") });
+      res.writeHead(200, { "content-type": "application/json" });
+      res.end(JSON.stringify({ candidates: [{ content: { parts: [{ inlineData: { mimeType: `audio/L16;codec=pcm;rate=${rate}`, data: pcm.toString("base64") } }] } }] }));
+    });
+  });
+  return { srv, calls };
+}
+
+async function voiceRun(browser) {
+  console.log("7) 인물 목소리 (가짜 Gemini TTS)");
+  const fake = fakeGemini();
+  await new Promise((r) => fake.srv.listen(0, r));
+  const port = PORT + 1;
+  const server = await startServer(port, { GEMINI_API_KEY: "fake-key", GEMINI_API_BASE: `http://127.0.0.1:${fake.srv.address().port}/v1beta/models`, GAME_CODE: "spring" });
+  const base = `http://localhost:${port}`;
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 720 } });
+  const page = await ctx.newPage();
+  const wavs = [];
+  page.on("response", (r) => r.url().endsWith("/api/tts") && wavs.push({ status: r.status(), type: r.headers()["content-type"] }));
+  try {
+    await page.goto(base);
+    await page.evaluate(() => localStorage.setItem("seasons-reach.game-code", "spring"));
+    await newGame(page, "다온", base);
+    await page.locator('[data-testid="start-episode"]').click();
+    let heard = false;
+    for (let i = 0; i < 40 && !heard; i++) {
+      await page.locator('[data-testid="textbox"]').click();
+      await page.waitForTimeout(150);
+      heard = await page.evaluate(() => window.__voiceStatus() === "playing");
+    }
+    check(heard, "인물 대사에서 목소리가 재생됨");
+    check(wavs.length > 0 && wavs.every((w) => w.status === 200 && w.type === "audio/wav"), `음성 응답 ${wavs.length}건이 모두 WAV`);
+    check(fake.calls.length > 0 && fake.calls.every((c) => c.key === "fake-key"), "API 키는 서버에서만 Gemini로 전달됨");
+    const voices = new Set(fake.calls.map((c) => c.body.generationConfig.speechConfig.voiceConfig.prebuiltVoiceConfig.voiceName));
+    check(voices.size === 1, `서연 대사는 한 목소리로 읽음 (${[...voices].join(", ")})`);
+    // 넘기면 이전 음성이 끊기고, 목소리를 끄면 더 부르지 않는다
+    await page.locator('[data-testid="btn-menu"]').click();
+    await page.getByRole("button", { name: "설정" }).click();
+    await page.locator('[data-testid="toggle-voice"]').click();
+    await page.locator('[data-testid="settings"]').waitFor();
+    await page.keyboard.press("Escape");
+    await page.keyboard.press("Escape");
+    await page.waitForTimeout(300);
+    const before = fake.calls.length;
+    let clicks = 0;
+    for (let i = 0; i < 12; i++) {
+      if (!(await page.locator('[data-testid="textbox"]').isVisible())) break;
+      await page.locator('[data-testid="textbox"]').click();
+      clicks++;
+      await page.waitForTimeout(120);
+    }
+    check(clicks >= 6 && fake.calls.length === before, `목소리를 끄면 음성을 요청하지 않음 (대사 ${clicks}번 넘김)`);
+  } finally {
+    await ctx.close();
+    fake.srv.close();
+    if (process.platform === "win32") server.kill();
+    else process.kill(-server.pid, "SIGTERM");
+  }
+}
+
 (async () => {
   const server = await startServer();
   const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
@@ -409,6 +480,7 @@ async function readerRun(browser) {
     await mobileRun(browser);
     await keyboardRun(browser);
     await readerRun(browser);
+    await voiceRun(browser);
   } catch (e) {
     failures++;
     console.error(e);

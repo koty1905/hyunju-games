@@ -60,12 +60,28 @@ export async function requestDialogue(req: DialogueRequest, attempts = 2): Promi
   throw last;
 }
 
-export async function checkHealth(): Promise<{ ok: boolean; provider?: string; model?: string | null; needsCode?: boolean }> {
+export async function checkHealth(): Promise<{ ok: boolean; provider?: string; model?: string | null; needsCode?: boolean; tts?: boolean }> {
   try {
     const res = await fetch(`${API_BASE}/health`, { signal: AbortSignal.timeout(6000) });
     if (!res.ok) return { ok: false };
     return await res.json();
   } catch {
     return { ok: false };
+  }
+}
+
+// 대사 음성(WAV). 실패하면 null을 돌려주고, 게임은 목소리 없이 진행한다.
+export async function requestSpeech(req: { characterId: string; text: string; expression?: string }, signal?: AbortSignal): Promise<ArrayBuffer | null> {
+  try {
+    const res = await fetch(`${API_BASE}/tts`, {
+      method: "POST",
+      headers: { "content-type": "application/json", "x-game-code": getGameCode() },
+      body: JSON.stringify(req),
+      signal: signal ?? AbortSignal.timeout(30_000),
+    });
+    if (!res.ok || !(res.headers.get("content-type") ?? "").includes("audio")) return null;
+    return await res.arrayBuffer();
+  } catch {
+    return null;
   }
 }

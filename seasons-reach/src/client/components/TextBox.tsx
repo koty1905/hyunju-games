@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { audio } from "../lib/audio";
+import { useVoiceStatus } from "../lib/voice";
 
 export interface Line {
   speaker: string | null;
@@ -58,11 +59,18 @@ export function TextBox({
   }, [done, speed, chars.length, voiced]);
 
   // 자동 진행: 글이 다 나온 뒤 길이에 비례해 기다린다. 선택지에서는 canAdvance가 false라 멈춘다.
+  // 목소리가 나오는 대사는 음성이 끝날 때까지 기다린 뒤 짧게 쉬고 넘긴다.
+  const voice = useVoiceStatus();
+  const spoke = useRef(false);
   useEffect(() => {
-    if (!auto || !done || !canAdvance) return;
-    const t = setTimeout(onAdvance, autoDelay + chars.length * 28);
+    spoke.current = false;
+  }, [key]);
+  if (voice === "playing") spoke.current = true;
+  useEffect(() => {
+    if (!auto || !done || !canAdvance || voice !== "idle") return;
+    const t = setTimeout(onAdvance, spoke.current ? 700 : autoDelay + chars.length * 28);
     return () => clearTimeout(t);
-  }, [auto, done, canAdvance, onAdvance, autoDelay, chars.length]);
+  }, [auto, done, canAdvance, onAdvance, autoDelay, chars.length, voice]);
 
   const doneRef = useRef(done);
   doneRef.current = done;
