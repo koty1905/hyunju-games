@@ -15,3 +15,5 @@ import { meter } from "./lib/audio";
 import { feel } from "./lib/feel";
 import { emit } from "./lib/events";
 (window as unknown as { __feel: unknown }).__feel = { feel, emit };
+import { voiceStatus } from "./lib/voice";
+(window as unknown as { __voiceStatus: typeof voiceStatus }).__voiceStatus = voiceStatus;

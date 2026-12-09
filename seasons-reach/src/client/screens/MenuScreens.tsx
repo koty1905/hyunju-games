@@ -244,7 +244,7 @@ export function SetupScreen() {
   );
 }
 
-const VOLUME_LABEL: Record<keyof Volumes, string> = { master: "전체", music: "음악", ambience: "환경음", sfx: "효과음", ui: "버튼 소리", voice: "타자 소리" };
+const VOLUME_LABEL: Record<keyof Volumes, string> = { master: "전체", music: "음악", ambience: "환경음", sfx: "효과음", ui: "버튼 소리", voice: "타자 소리", speech: "목소리" };
 
 export function SettingsScreen() {
   const s = useGame();
@@ -290,6 +290,19 @@ export function SettingsScreen() {
             value={st.aiEnabled}
             onChange={(v) => s.updateSettings({ aiEnabled: v })}
             testId="toggle-ai"
+          />
+          <Toggle
+            label="인물 목소리 (Gemini TTS)"
+            hint={
+              !s.server.tts
+                ? "서버에 음성 기능이 설정되지 않아 목소리 없이 진행합니다"
+                : s.server.needsCode && !s.gameCode
+                  ? "아래에 암호를 입력하면 인물 대사를 목소리로 들을 수 있습니다"
+                  : "인물 대사를 Gemini 음성으로 읽어 줍니다. 문장마다 서버를 호출합니다"
+            }
+            value={st.voiceEnabled}
+            onChange={(v) => s.updateSettings({ voiceEnabled: v })}
+            testId="toggle-voice"
           />
           {s.server.needsCode && (
             <div className="flex flex-col gap-1" data-testid="code-settings">

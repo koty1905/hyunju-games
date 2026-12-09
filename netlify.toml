@@ -8,6 +8,13 @@
   # 너에게 닿는 계절의 Vite 8은 Node 20.19 이상이 필요하다
   NODE_VERSION = "22"
 
+# 너에게 닿는 계절의 대사 음성(Gemini TTS). 아래 대화 API 규칙보다 먼저 와야 한다.
+[[redirects]]
+  from = "/seasons-reach/api/tts"
+  to = "/.netlify/functions/seasons-tts"
+  status = 200
+  force = true
+
 # 너에게 닿는 계절의 대화 API. GET은 상태 확인, POST는 대화 생성.
 [[redirects]]
   from = "/seasons-reach/api/*"

@@ -1,5 +1,5 @@
 // 절차적 사운드 엔진 (audio-design 스킬).
-// - 버스: Master ← Music ← MusicDuck, SFX, Ambience, UI, Voice. 설정 슬라이더는 버스 이득만 바꾼다.
+// - 버스: Master ← Music ← MusicDuck, SFX, Ambience, UI, Voice(타자음), Speech(Gemini TTS 대사 음성). 설정 슬라이더는 버스 이득만 바꾼다.
 // - 슬라이더 값은 제곱해 이득으로 쓰고, 0이면 완전히 끈다.
 // - 대사가 타이핑되는 동안 MusicDuck 버스를 낮춰 음악이 대사 아래로 물러나게 한다(플레이어의 음악 설정은 건드리지 않는다).
 // - 음악은 분위기(mood)마다 화음 진행이 있고, 분위기 전환은 다음 마디 경계에서 교차 페이드한다.
@@ -17,6 +17,7 @@ interface Bus {
   ambience: GainNode;
   ui: GainNode;
   voice: GainNode;
+  speech: GainNode;
 }
 
 const midi = (n: number) => 440 * Math.pow(2, (n - 69) / 12);
@@ -61,11 +62,11 @@ export function buildBuses(ctx: Ctx): Bus {
   limiter.release.value = 0.25;
   limiter.connect(ctx.destination);
   const g = () => ctx.createGain();
-  const b: Bus = { master: g(), music: g(), musicDuck: g(), sfx: g(), ambience: g(), ui: g(), voice: g() };
+  const b: Bus = { master: g(), music: g(), musicDuck: g(), sfx: g(), ambience: g(), ui: g(), voice: g(), speech: g() };
   b.master.connect(limiter);
   b.music.connect(b.musicDuck);
   b.musicDuck.connect(b.master);
-  for (const k of ["sfx", "ambience", "ui", "voice"] as const) b[k].connect(b.master);
+  for (const k of ["sfx", "ambience", "ui", "voice", "speech"] as const) b[k].connect(b.master);
   return b;
 }
 
@@ -80,6 +81,7 @@ export function applyVolumes(ctx: Ctx, b: Bus, v: Volumes) {
   set(b.ambience, v.ambience);
   set(b.ui, v.ui);
   set(b.voice, v.voice);
+  set(b.speech, v.speech ?? 0.9);
 }
 
 function noiseBuffer(ctx: Ctx, seconds = 2): AudioBuffer {
@@ -266,6 +268,7 @@ class AudioEngine {
   private wantedMood: string | null = null;
   private ambience: { weather: string; exterior: boolean } | null = null;
   private lastBlip = 0;
+  private speechSrc: AudioBufferSourceNode | null = null;
 
   get ready() {
     return !!this.ctx && this.ctx.state === "running";
@@ -352,8 +355,58 @@ class AudioEngine {
     this.bus.musicDuck.gain.setTargetAtTime(active ? 0.56 : 1, t, active ? 0.05 : 0.35);
   }
 
+  // 대사 음성(WAV 바이트)을 재생한다. 새 대사가 오면 이전 음성은 짧게 줄이고 멈춘다.
+  // 재생이 끝나면 resolve, 다른 음성에 밀려나도 resolve 한다.
+  async decode(bytes: ArrayBuffer): Promise<AudioBuffer | null> {
+    if (!this.ctx) return null;
+    try {
+      return await this.ctx.decodeAudioData(bytes.slice(0));
+    } catch {
+      return null;
+    }
+  }
+
+  playSpeech(buf: AudioBuffer): Promise<void> {
+    this.stopSpeech();
+    if (!this.ctx || !this.bus) return Promise.resolve();
+    const ctx = this.ctx;
+    const src = ctx.createBufferSource();
+    const env = ctx.createGain();
+    src.buffer = buf;
+    src.connect(env).connect(this.bus.speech);
+    this.speechSrc = src;
+    this.duck(true);
+    return new Promise((resolve) => {
+      src.onended = () => {
+        env.disconnect();
+        if (this.speechSrc === src) {
+          this.speechSrc = null;
+          this.duck(false);
+        }
+        resolve();
+      };
+      src.start();
+    });
+  }
+
+  stopSpeech() {
+    const src = this.speechSrc;
+    if (!src || !this.ctx) return;
+    this.speechSrc = null;
+    try {
+      src.stop(this.ctx.currentTime + 0.04);
+    } catch {
+      // 이미 멈춘 소스
+    }
+    this.duck(false);
+  }
+
+  get speaking() {
+    return !!this.speechSrc;
+  }
+
   blip() {
-    if (!this.ctx || !this.bus) return;
+    if (!this.ctx || !this.bus || this.speechSrc) return;
     const t = this.ctx.currentTime;
     if (t - this.lastBlip < 0.075) return;
     this.lastBlip = t;
@@ -383,7 +436,7 @@ export async function meter(seconds = 20, mood = "rain", volumes?: Volumes) {
   const rate = 44100;
   const ctx = new OfflineAudioContext(2, rate * seconds, rate);
   const bus = buildBuses(ctx);
-  applyVolumes(ctx, bus, volumes ?? { master: 0.8, music: 0.6, sfx: 0.8, ambience: 0.7, ui: 0.6, voice: 0.5 });
+  applyVolumes(ctx, bus, volumes ?? { master: 0.8, music: 0.6, sfx: 0.8, ambience: 0.7, ui: 0.6, voice: 0.5, speech: 0.9 });
   const noise = noiseBuffer(ctx);
   const rain = rainLayer(ctx, bus.ambience, noise, true);
   rain.gain.gain.value = rain.level;

@@ -13,6 +13,7 @@ import { usePortrait } from "../lib/usePortrait";
 import { charUrl } from "../lib/assets";
 import { trapTab, useAutoFocus } from "../lib/input";
 import { emit } from "../lib/events";
+import { prefetchVoice, speak, stopVoice, type SpeechLine } from "../lib/voice";
 
 export function speakerLabel(g: GameState, id: keyof typeof CHARACTERS) {
   const c = CHARACTERS[id];
@@ -26,6 +27,35 @@ function currentLine(g: GameState): Line {
   if (t.speaker === "player") return { speaker: g.player.name, text: t.text, color: "#6f80a6", kind: "player" };
   const id = t.characterId ?? "seoyeon";
   return { speaker: speakerLabel(g, id), text: t.text, color: CHARACTERS[id].palette.primary, kind: "character" };
+}
+
+// 지금 대사의 음성 요청. 인물 대사만 읽는다(내레이션과 주인공 대사는 읽지 않는다).
+function speechFor(g: GameState): SpeechLine | null {
+  const t = g.log.at(-1);
+  if (!t || t.speaker !== "character" || !t.text.trim()) return null;
+  return { characterId: t.characterId ?? "seoyeon", text: t.text, expression: t.expression ?? g.presentation.expression };
+}
+
+// 다음 대사가 무대 연출만 거쳐 곧바로 이어지는 인물 대사라면 미리 음성을 받아 둔다.
+// 분기·효과·선택지를 거치면 무엇이 나올지 확정되지 않으므로 받지 않는다(불필요한 호출을 막는다).
+function nextSpeech(g: GameState): SpeechLine | null {
+  const sc = getScenario(g.scenarioId);
+  const node = getNode(sc, g.nodeId);
+  if (node.type !== "say") return null;
+  let cur = node.next;
+  let expression = g.presentation.expression;
+  for (let i = 0; i < 6; i++) {
+    const n = getNode(sc, cur);
+    if (n.type === "stage") {
+      if (n.set.expression) expression = n.set.expression;
+      cur = n.next;
+      continue;
+    }
+    if (n.type !== "say" || n.speaker === "narration" || n.speaker === "player") return null;
+    const text = resolveText(n.text, g);
+    return text.trim() ? { characterId: n.speaker, text, expression: n.expression ?? expression } : null;
+  }
+  return null;
 }
 
 // 현재 화면에서 고를 수 있는 선택지 (키보드 숫자 키와 게임패드가 함께 쓴다)
@@ -54,6 +84,22 @@ export function GameScreen() {
     const t = setTimeout(() => setTitle(null), 3000);
     return () => clearTimeout(t);
   }, [titleFlag]);
+
+  // 인물 목소리: 서버에 음성 기능이 있고, 암호가 필요하면 입력되어 있을 때만 부른다. 건너뛰는 중에는 읽지 않는다.
+  const voiceOn = s.settings.voiceEnabled && !!s.server.tts && (!s.server.needsCode || !!s.gameCode);
+  const speech = voiceOn && s.skip === "off" ? speechFor(g) : null;
+  const speechKey = speech ? `${g.log.length}\u0000${speech.text}` : `${g.log.length}`;
+  useEffect(() => {
+    if (!speech) {
+      stopVoice();
+      return;
+    }
+    void speak(speech);
+    const next = nextSpeech(g);
+    if (next) prefetchVoice(next);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [speechKey]);
+  useEffect(() => () => stopVoice(), []);
 
   const advance = useCallback(() => useGame.getState().advance(), []);
   const isSay = node.type === "say";

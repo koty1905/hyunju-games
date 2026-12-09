@@ -27,6 +27,7 @@ export interface Volumes {
   ambience: number;
   ui: number;
   voice: number;
+  speech: number;
 }
 
 export interface Settings {
@@ -35,6 +36,7 @@ export interface Settings {
   textScale: number; // 글자 크기 배율 1~2
   skipUnseen: boolean; // false면 읽은 문장만 건너뛴다
   aiEnabled: boolean;
+  voiceEnabled: boolean; // Gemini TTS 대사 음성 (서버에 GEMINI_API_KEY가 있고 암호가 맞을 때만 동작)
   devMode: boolean;
   shake: number; // 화면 흔들림 세기 0~1
   reduceFlash: boolean;
@@ -48,11 +50,12 @@ export const DEFAULT_SETTINGS: Settings = {
   textScale: 1,
   skipUnseen: false,
   aiEnabled: true,
+  voiceEnabled: true,
   devMode: false,
   shake: 0.7,
   reduceFlash: false,
   reduceMotion: false,
-  volumes: { master: 0.8, music: 0.6, sfx: 0.8, ambience: 0.7, ui: 0.6, voice: 0.5 },
+  volumes: { master: 0.8, music: 0.6, sfx: 0.8, ambience: 0.7, ui: 0.6, voice: 0.5, speech: 0.9 },
 };
 
 export interface Global {

@@ -33,7 +33,9 @@ AI 자유 대화를 쓰려면 `.env.example`을 참고해 서버 환경 변수�
 | `AI_PROVIDER` | `anthropic` 또는 `offline`. 지정하지 않으면 키가 있을 때 `anthropic`, 없으면 `offline` |
 | `CLAUDE_MODEL` | 기본 `claude-opus-5-5` |
 | `API_PORT` | 기본 `8787` |
-| `GAME_CODE` | 설정하면 AI 대화에 이 암호가 필요합니다 |
+| `GAME_CODE` | 설정하면 AI 대화와 인물 목소리에 이 암호가 필요합니다 |
+| `GEMINI_API_KEY` | 있으면 Gemini TTS로 인물 대사를 목소리로 읽습니다. 브라우저에는 노출되지 않습니다. |
+| `GEMINI_TTS_MODEL` | 기본 `gemini-2.5-flash-preview-tts`. 더 새로운 TTS 모델이 나오면 이 값만 바꿉니다. |
 
 API 키가 없어도 게임은 끝까지 플레이됩니다. 이때 자유 대화는 규칙 기반 오프라인 응답기가 맡습니다.
 
@@ -45,7 +47,8 @@ API 키가 없어도 게임은 끝까지 플레이됩니다. 이때 자유 대�
 
 - 화면: `VITE_BASE=/seasons-reach/ VITE_API_BASE=/seasons-reach/api npx vite build`로 `_site/seasons-reach/`에 빌드
 - 대화 함수: `vite.function.config.ts`가 `_functions/seasons-dialogue.mjs` 한 파일로 묶는다
-- `netlify.toml`의 리디렉션이 `/seasons-reach/api/*`를 이 함수로 보낸다 (Node 22)
+- 음성 함수: `FUNCTION=tts`로 같은 설정을 다시 빌드해 `_functions/seasons-tts.mjs`를 만든다
+- `netlify.toml`의 리디렉션이 `/seasons-reach/api/tts`는 음성 함수로, 나머지 `/seasons-reach/api/*`는 대화 함수로 보낸다 (Node 22)
 
 `hyunju-games` 프로젝트의 **Project configuration → Environment variables**에 다음을 넣고 다시 배포합니다.
 
@@ -54,10 +57,15 @@ API 키가 없어도 게임은 끝까지 플레이됩니다. 이때 자유 대�
 | `ANTHROPIC_API_KEY` | `sk-ant-...` | AI 대화에 필수 |
 | `GAME_CODE` | 게임 암호 (예: `spring2026`) | 강력 권장 |
 | `CLAUDE_MODEL` | 기본 `claude-opus-5-5` | 선택 |
+| `GEMINI_API_KEY` | Google AI Studio에서 발급한 키 | 인물 목소리에 필수 |
+| `GEMINI_TTS_MODEL` | 기본 `gemini-2.5-flash-preview-tts` | 선택 |
 
 - 처음 열면 시작 화면에 "설정에서 암호를 입력하세요"가 보입니다. 설정 화면의 **AI 대화 암호**에 `GAME_CODE`를 넣으면 그 브라우저에 기억됩니다.
 - 암호를 넣지 않았거나 틀리면 오프라인 응답기로 대화가 이어집니다. 게임은 끝까지 플레이할 수 있습니다.
 - 주소와 암호를 아는 사람은 누구나 그 API 키로 대화할 수 있습니다. 이 용도의 키를 따로 만들고 월 사용 한도를 걸어 두세요.
+- 목소리는 인물 대사에만 붙습니다(내레이션과 주인공 대사는 읽지 않습니다). 인물별 목소리는 서연 `Achernar`, 지우 `Laomedeia`, 하린 `Erinome`, 도윤 `Alnilam`이고, 말투 지시와 장면의 표정을 함께 보냅니다(`server/tts.ts`).
+- 대사 한 줄마다 Gemini를 한 번 부릅니다. 같은 대사는 브라우저가 기억해 다시 부르지 않고, 다음 대사가 확정되어 있으면 미리 받아 둡니다. 설정의 **인물 목소리** 토글로 끌 수 있고, **목소리** 음량은 따로 조절합니다.
+- 음성 생성이 실패하거나 늦으면 목소리 없이 그대로 진행합니다. 자동 진행은 목소리가 끝날 때까지 기다리되, 8초가 지나면 기다리지 않습니다.
 - Netlify 함수에는 실행 시간 제한이 있어서, 함수는 재시도 없이 약 24초까지만 기다립니다. 늦어지면 화면에 "다시 시도"와 "AI 없이 이어 가기"가 나옵니다.
 
 ## 검사
@@ -69,7 +77,7 @@ npm run build && npm run e2e   # 실제 브라우저로 첫 화면부터 엔딩�
 SKILLS_DIR=<awesome-gamedev-agent-skills 경로> npm run assets:qa   # 그림 에셋 검사 (create-game-assets 스킬의 스크립트)
 ```
 
-종단 간 검사는 여섯 가지 흐름을 확인합니다: 데스크톱으로 엔딩까지, 저장 후 다시 시작, AI 연결 끊김, 휴대폰 터치로 엔딩까지, 키보드만으로 진행(포커스, 백로그, 퀵세이브, 글자 크기), 읽은 문장 건너뛰기와 화면 흔들림 복귀·소리 크기 측정.
+종단 간 검사는 일곱 가지 흐름을 확인합니다: 데스크톱으로 엔딩까지, 저장 후 다시 시작, AI 연결 끊김, 휴대폰 터치로 엔딩까지, 키보드만으로 진행(포커스, 백로그, 퀵세이브, 글자 크기), 읽은 문장 건너뛰기와 화면 흔들림 복귀·소리 크기 측정, 가짜 Gemini 서버를 이용한 인물 목소리 재생.
 
 ## 시스템 구조
 
